@@ -1,0 +1,67 @@
+name: Refresh & deploy GEMS
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  issues:
+    types: [opened, labeled]
+permissions:
+  contents: write
+  issues: read
+  pages: write
+  id-token: write
+concurrency:
+  group: gems-pages
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.event_name != 'issues' || github.event.issue.author_association == 'OWNER' || (github.event.action == 'labeled' && github.event.label.name == 'approved')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          node --check site/app.js
+      - name: Discover and merge games
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "issues" ]; then
+            python3 scripts/update.py --skip-discovery
+          else
+            python3 scripts/update.py
+          fi
+      - name: Persist catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data/games.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GEMS catalog"
+            git push origin HEAD:main
+          fi
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

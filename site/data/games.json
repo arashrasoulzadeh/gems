@@ -1,0 +1,215 @@
+{
+  "updatedAt": null,
+  "discoveryStatus": "not-run",
+  "games": [
+    {
+      "id": "yarn.ynot.games",
+      "title": "Yarn Planet",
+      "creator": "Maker Jackie",
+      "description": "Explore a tiny hand-drawn world and bring its color back with trails of yarn.",
+      "playUrl": "https://yarn.ynot.games/",
+      "evidenceUrl": "https://github.com/makerjackie/yarn-planet#about--简介",
+      "models": [
+        "Claude Opus 5.5",
+        "Claude Sonnet 5.5"
+      ],
+      "tools": [
+        "Claude Code",
+        "Three.js"
+      ],
+      "genre": "Adventure",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": true,
+      "sourceUrl": "https://github.com/makerjackie/yarn-planet",
+      "license": "MIT",
+      "stars": 29
+    },
+    {
+      "id": "starknightt.github.io/wave-ride",
+      "title": "Wave Ride",
+      "creator": "Prasenjit Nayak",
+      "description": "Surf through a giant wave alongside dolphins in a procedural ocean.",
+      "playUrl": "https://starknightt.github.io/wave-ride/",
+      "evidenceUrl": "https://github.com/StarKnightt/wave-ride",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [
+        "Claude Code",
+        "Three.js",
+        "WebGPU"
+      ],
+      "genre": "Simulation",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": true,
+      "sourceUrl": "https://github.com/StarKnightt/wave-ride",
+      "license": "MIT",
+      "stars": 22
+    },
+    {
+      "id": "cocolitocollective.itch.io/sky-patent",
+      "title": "Sky Patent",
+      "creator": "Cocolito Collective",
+      "description": "Design a chalk-drawn aircraft, fly missions and upgrade your blueprint with recovered parts.",
+      "playUrl": "https://cocolitocollective.itch.io/sky-patent",
+      "evidenceUrl": "https://itch.io/jam/jamference-ai-game-jam-hack-2/rate/5196780",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "tools": [
+        "Claude Code",
+        "JavaScript"
+      ],
+      "genre": "Action",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": true,
+      "recognition": "#1 Fun, Jamference Hack 2"
+    },
+    {
+      "id": "turn-and-burn.p1x.in",
+      "title": "Turn & Burn",
+      "creator": "w84death",
+      "description": "A small browser racing game built with ChatGPT.",
+      "playUrl": "https://turn-and-burn.p1x.in/",
+      "evidenceUrl": "https://github.com/w84death/turn-and-burn",
+      "models": [
+        "GPT (version unspecified)"
+      ],
+      "tools": [
+        "ChatGPT"
+      ],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/w84death/turn-and-burn",
+      "license": "MIT",
+      "stars": 1
+    },
+    {
+      "id": "project-origin-gold.vercel.app",
+      "title": "Project Origin",
+      "creator": "Ethan Lim",
+      "description": "A pixel RPG about an obsolete robot recovering the building blocks of artificial intelligence.",
+      "playUrl": "https://project-origin-gold.vercel.app/",
+      "evidenceUrl": "https://github.com/ETHAN071104/PROJECT-ORIGIN#development--ai-disclosure",
+      "models": [
+        "GPT-5.6"
+      ],
+      "tools": [
+        "Codex",
+        "React",
+        "TypeScript"
+      ],
+      "genre": "RPG",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/ETHAN071104/PROJECT-ORIGIN",
+      "stars": 0
+    },
+    {
+      "id": "hermes2507.github.io/which-chess-legend",
+      "title": "Which Chess Legend?",
+      "creator": "Santiago Renteria",
+      "description": "Play a full chess match and discover which famous player's style matches yours.",
+      "playUrl": "https://hermes2507.github.io/which-chess-legend/",
+      "evidenceUrl": "https://github.com/hermes2507/which-chess-legend",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [
+        "Claude Code",
+        "JavaScript"
+      ],
+      "genre": "Strategy",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/hermes2507/which-chess-legend",
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "id": "grand-tech-auto-sf.vercel.app",
+      "title": "Grand Tech Auto: San Francisco",
+      "creator": "Tanmay Kallakuri",
+      "description": "Explore a social open world built around real San Francisco streets and AI citizens.",
+      "playUrl": "https://grand-tech-auto-sf.vercel.app/",
+      "evidenceUrl": "https://github.com/TanmayKallakuri/gta-sf",
+      "models": [
+        "Gemini 4 Argon"
+      ],
+      "tools": [],
+      "genre": "Simulation",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/TanmayKallakuri/gta-sf"
+    },
+    {
+      "id": "gamesbyai.github.io/jiggle-kings",
+      "title": "Jiggle Kings",
+      "creator": "GamesByAI",
+      "description": "Team up as wobbly jelly kings in a toy-filled co-op survival arena.",
+      "playUrl": "https://gamesbyai.github.io/jiggle-kings/",
+      "evidenceUrl": "https://github.com/gamesbyai/jiggle-kings",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "tools": [
+        "Claude Code",
+        "Three.js",
+        "Rapier"
+      ],
+      "genre": "Action",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false
+    },
+    {
+      "id": "daapo.itch.io/my-dear",
+      "title": "My Dear",
+      "creator": "Daapo",
+      "description": "Tend a garden with your dog in a story about what success really means.",
+      "playUrl": "https://daapo.itch.io/my-dear",
+      "evidenceUrl": "https://itch.io/jam/jamference-ai-game-jam-hack-5/rate/5490415",
+      "models": [
+        "GPT (version unspecified)",
+        "Claude (version unspecified)"
+      ],
+      "tools": [
+        "Codex",
+        "Gemini",
+        "ImageGen"
+      ],
+      "genre": "Adventure",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false
+    },
+    {
+      "id": "korusagi.itch.io/shoreshot",
+      "title": "Shoreshot",
+      "creator": "Korusagi",
+      "description": "Build a pixel-art island village and challenge rival castles in online archery battles.",
+      "playUrl": "https://korusagi.itch.io/shoreshot",
+      "evidenceUrl": "https://itch.io/jam/jamference-ai-game-jam-hack-2/rate/5169180",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [
+        "HTML5 Canvas",
+        "JavaScript"
+      ],
+      "genre": "Strategy",
+      "origin": "manual",
+      "addedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "recognition": "#7 Overall, Jamference Hack 2"
+    }
+  ]
+}
