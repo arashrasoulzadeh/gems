@@ -91,14 +91,15 @@ jobs:
           GEMS_URL: https://meetarash.ir/gems/
           CHROME_PATH: /usr/bin/google-chrome
         run: node tests/browser.mjs
-      - name: Audit live homepage (mobile and desktop)
+      - name: Audit live homepages (English mobile/desktop and Persian mobile)
         run: |
           mkdir -p reports
           FLAGS="--headless=new --no-sandbox --disable-dev-shm-usage"
           npx lighthouse https://meetarash.ir/gems/ --quiet --chrome-flags="$FLAGS" --output=json --output-path=reports/mobile.json --only-categories=performance,accessibility,best-practices,seo
           npx lighthouse https://meetarash.ir/gems/ --quiet --chrome-flags="$FLAGS" --preset=desktop --output=json --output-path=reports/desktop.json --only-categories=performance,accessibility,best-practices,seo
+          npx lighthouse https://meetarash.ir/gems/fa/ --quiet --chrome-flags="$FLAGS" --output=json --output-path=reports/fa-mobile.json --only-categories=performance,accessibility,best-practices,seo
       - name: Report performance
-        run: python3 scripts/report_performance.py reports/mobile.json reports/desktop.json --minimum 95
+        run: python3 scripts/report_performance.py reports/mobile.json reports/desktop.json reports/fa-mobile.json --minimum 95
       - uses: actions/upload-artifact@v4
         if: always()
         with:

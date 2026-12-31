@@ -64,7 +64,7 @@ export function indexGame(game) {
   return {
     ...game,
     searchText: [
-      game.title, game.creator, game.description, game.genre, game.subgenre,
+      game.title, game.creator, game.description, game.genre, game.subgenre, game.localizedSearch,
       host(game), game.language, ...models(game), ...tools(game),
     ].filter(Boolean).join(' ').toLowerCase(),
     hostName: host(game),

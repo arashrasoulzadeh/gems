@@ -1,4 +1,5 @@
 import {safeUrl, models, host, usefulDescription} from './catalog.mjs';
+import {t, num} from './i18n.mjs';
 
 export const $ = selector => document.querySelector(selector);
 
@@ -31,7 +32,7 @@ export function updateBookmark(button, saved) {
   button.textContent = active ? '♥' : '♡';
   button.setAttribute('aria-pressed', String(active));
   button.setAttribute('aria-label',
-    (active ? 'Remove from' : 'Add to') + ' saved games: ' + button.dataset.title);
+    t(active ? 'Remove from saved games: {title}' : 'Add to saved games: {title}', {title:button.dataset.title}));
 }
 
 // A single observer for all cards. No third-party image requests on initial page paint.
@@ -77,7 +78,7 @@ function makeCover(game, saved) {
   cover.dataset.genre = game.genre || 'Other';
   if (safeUrl(game.imageUrl)) {
     const img = element('img', 'game-preview');
-    img.alt = game.title + ' preview';
+    img.alt = t('{title} preview', {title:game.title});
     img.width = 640;
     img.height = 400;
     img.decoding = 'async';
@@ -86,8 +87,8 @@ function makeCover(game, saved) {
     cover.append(img);
   }
   cover.append(
-    element('span', 'cover-label', game.imageUrl ? 'Preview' : 'No preview'),
-    element('span', 'genre', game.genre || 'Other'),
+    element('span', 'cover-label', t(game.imageUrl ? 'Preview' : 'No preview')),
+    element('span', 'genre', t(game.genre || 'Other')),
   );
   const button = element('button', 'bookmark');
   button.type = 'button';
@@ -101,7 +102,7 @@ function makeCover(game, saved) {
 function makeTags(game) {
   const tags = element('div', 'tags');
   for (const model of models(game).length ? models(game) : ['Model unspecified']) {
-    tags.append(element('span', 'tag model', model));
+    tags.append(element('span', 'tag model', t(model)));
   }
   const tool = game.engine || game.tools?.[0];
   if (tool) tags.append(element('span', 'tag', tool));
@@ -113,13 +114,13 @@ function makeMetadata(game) {
   const website = external(host(game) + ' ↗', game.playUrl, 'host');
   if (website) meta.append(website);
   const stats = [];
-  if (Number.isInteger(game.stars)) stats.push('★ ' + game.stars.toLocaleString());
-  if (Number.isInteger(game.forks)) stats.push('⑂ ' + game.forks.toLocaleString());
+  if (Number.isInteger(game.stars)) stats.push('★ ' + num(game.stars));
+  if (Number.isInteger(game.forks)) stats.push('⑂ ' + num(game.forks));
   if (stats.length) {
     const label = stats.join(' · ');
     const metric = external(label, game.repoUrl || game.sourceUrl, 'stats') ||
       element('span', 'stats', label);
-    metric.title = 'Repository stars and forks (not game ratings)';
+    metric.title = t('Repository stars and forks (not game ratings)');
     meta.append(metric);
   }
   return meta;
@@ -130,17 +131,20 @@ export function makeCard(game, saved) {
   card.dataset.entryId = game.id;
   const body = element('div', 'card-body');
   const title = element('h3', 'card-title');
+  title.dir = 'auto';
   title.append(detail(game, game.title));
-  body.append(title, element('div', 'creator', game.creator || 'Unknown creator'));
+  const creator = element('div', 'creator', t(game.creator || 'Unknown creator'));
+  creator.dir = 'auto';
+  body.append(title, creator);
   const description = usefulDescription(game);
   if (description) body.append(element('p', 'desc', description));
   body.append(makeTags(game), makeMetadata(game));
 
   const actions = element('div', 'actions');
   for (const action of [
-    external('▶ Play', game.playUrl, 'btn primary'),
-    external('⌘ Source', game.sourceUrl, 'btn secondary'),
-    detail(game, 'Details', 'btn secondary details'),
+    external(t('▶ Play'), game.playUrl, 'btn primary'),
+    external(t('⌘ Source'), game.sourceUrl, 'btn secondary'),
+    detail(game, t('Details'), 'btn secondary details'),
   ]) if (action) actions.append(action);
   body.append(actions);
   card.append(makeCover(game, saved), body);
@@ -162,9 +166,9 @@ export function renderCards(grid, games, saved, mode, limit) {
   releasePreviews(grid);
   const fragment = document.createDocumentFragment();
   if (!visible.length) {
-    fragment.append(element('p', 'empty', mode === 'saved'
+    fragment.append(element('p', 'empty', t(mode === 'saved'
       ? 'No matching saved games. Tap a heart to save a game.'
-      : 'No matching games. Try clearing filters.'));
+      : 'No matching games. Try clearing filters.')));
   } else {
     for (const game of visible) fragment.append(makeCard(game, saved));
   }

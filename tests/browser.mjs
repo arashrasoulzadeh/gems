@@ -92,8 +92,34 @@ try {
   await page.goto(base, {waitUntil:'domcontentloaded'});
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   assert.equal(overflow, false, 'mobile horizontal overflow');
+  for (const [lang, dir, heading] of [
+    ['fa', 'rtl', 'هوش مصنوعی'],
+    ['ar', 'rtl', 'الذكاء الاصطناعي'],
+    ['es', 'ltr', 'Creados con IA'],
+    ['tr', 'ltr', 'Yapay zekâyla'],
+  ]) {
+    await page.goto(base + lang + '/', {waitUntil:'domcontentloaded'});
+    assert.equal(await page.locator('html').getAttribute('lang'), lang);
+    assert.equal(await page.locator('html').getAttribute('dir'), dir);
+    assert.ok((await page.locator('h1').innerText()).includes(heading));
+    assert.equal(await page.locator('#grid .card').count(), 12);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, lang + ' mobile horizontal overflow');
+    if (dir === 'rtl') {
+      assert.match(await page.locator('body').evaluate(el => getComputedStyle(el).fontFamily), /Vazirmatn/);
+      assert.ok((await context.request.get(base + 'fonts/Vazirmatn.woff2')).ok());
+    }
+    await page.locator('[data-filter="video"]').click();
+    await waitForResults();
+    assert.match(page.url(), /collection=video/);
+    assert.ok(await page.locator('#grid .card').count() > 0);
+    await page.locator('.language-menu summary').click();
+    await page.locator('[data-language="en"]').click();
+    await page.waitForURL(url => url.pathname === new URL(base).pathname && url.searchParams.get('collection') === 'video');
+    await waitForResults();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  }
   assert.deepEqual(errors, []);
-  console.log('Browser tests passed: lazy data, saved games, filters, URL, pagination, detail, static directory, SEO resources, mobile layout.');
+  console.log('Browser tests passed: lazy data, saved games, filters, URL, pagination, detail, static directory, SEO resources, mobile layout, five locales and preserved cross-language filters.');
 } finally {
   await browser.close();
 }

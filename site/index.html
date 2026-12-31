@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-catalog="<!-- BROWSE_URL -->">
+<html lang="en" dir="ltr" data-catalog="<!-- BROWSE_URL -->">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,6 +15,8 @@
   <link rel="stylesheet" href="style.css">
   <title>GEMS — Discover AI-built games</title>
   <!-- SEO -->
+  <!-- HREFLANG -->
+  <!-- FONT -->
 </head>
 <body>
   <header class="top">
@@ -28,6 +30,7 @@
         <a href="https://github.com/arashrasoulzadeh/gems" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
+        <!-- LANGUAGE_MENU -->
         <button type="button" id="nav-saved" class="btn secondary">♡ Saved</button>
         <button type="button" class="btn primary" data-submit>＋ Submit game</button>
       </div>
@@ -209,9 +212,9 @@
         <label>Creator<input name="creator" maxlength="100" placeholder="Developer or studio"></label>
         <label>Genre
           <select name="genre">
-            <option>Other</option><option>Action</option><option>Adventure</option><option>Simulation</option>
-            <option>Strategy</option><option>Racing</option><option>RPG</option><option>Puzzle</option>
-            <option>Sports</option><option>Arcade</option>
+            <option value="Other">Other</option><option value="Action">Action</option><option value="Adventure">Adventure</option><option value="Simulation">Simulation</option>
+            <option value="Strategy">Strategy</option><option value="Racing">Racing</option><option value="RPG">RPG</option><option value="Puzzle">Puzzle</option>
+            <option value="Sports">Sports</option><option value="Arcade">Arcade</option>
           </select>
         </label>
       </div>
@@ -221,6 +224,7 @@
       <button class="btn primary full" type="submit">Continue to GitHub ↗</button>
     </form>
   </dialog>
+  <!-- LOCALE_DATA -->
   <script src="app.js" type="module"></script>
 </body>
 </html>

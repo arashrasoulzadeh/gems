@@ -12,6 +12,7 @@ from build import (
 )
 from render import browse_record, card, filter_options, game_schema, jsonld, PAGE_SIZE
 from common import ROOT, normalize
+from i18n import LANGUAGES, TRANSLATIONS, DESCRIPTIONS, localized_description, tr
 
 
 class TestBuild(unittest.TestCase):
@@ -48,6 +49,15 @@ class TestBuild(unittest.TestCase):
         self.assertIn('width="640" height="400"', output)
         self.assertIn('aria-pressed="false"', output)
 
+    def test_locale_dictionary_completeness(self):
+        keys = set(TRANSLATIONS["fa"])
+        for lang in ("fa", "ar", "es", "tr"):
+            self.assertEqual(set(TRANSLATIONS[lang]), keys)
+            self.assertTrue(all(TRANSLATIONS[lang].values()))
+        for descriptions in DESCRIPTIONS.values():
+            self.assertEqual(set(descriptions), {"fa", "ar", "es", "tr"})
+        self.assertNotEqual(localized_description(self.sample(), "fa"), localized_description(self.sample(), "ar"))
+
     def test_build_and_seo_for_each_game(self):
         games = [self.sample(i) for i in range(35)]
         with tempfile.TemporaryDirectory() as directory:
@@ -76,7 +86,25 @@ class TestBuild(unittest.TestCase):
                 detail = output / "game" / game["slug"] / "index.html"
                 self.assertTrue(detail.exists())
                 self.assertIn("VideoGame", detail.read_text())
-            self.assertEqual(len(ElementTree.parse(output / "sitemap.xml").getroot()), len(games) + 4)
+            self.assertEqual(len(ElementTree.parse(output / "sitemap.xml").getroot()), (len(games) + 2) * len(LANGUAGES) + 2)
+            for lang, (_, direction) in LANGUAGES.items():
+                root = output if lang == "en" else output / lang
+                localized = (root / "index.html").read_text()
+                self.assertIn(f'<html lang="{lang}" dir="{direction}"', localized)
+                self.assertIn(tr("Great games.", lang), localized)
+                self.assertEqual(localized.count('<article class="card"'), PAGE_SIZE)
+                self.assertEqual(localized.count('rel="alternate" hreflang='), 6)
+                self.assertEqual('as="font"' in localized, direction == "rtl")
+                browse_path = re.search(r'data-catalog="([^"]+)"', localized).group(1)
+                self.assertEqual(len(json.loads((root / browse_path).read_text())["games"]), len(games))
+                detail = (root / "game" / games[0]["slug"] / "index.html").read_text()
+                self.assertIn(f'lang="{lang}" dir="{direction}"', detail)
+                if lang != "en":
+                    self.assertIn(tr("Playable {genre} game built with AI.", lang, genre=tr("Puzzle", lang)), detail)
+                self.assertTrue((root / "all/index.html").exists())
+                self.assertLess(metrics["locales"][lang]["gzip"], HOME_GZIP_BUDGET)
+            self.assertTrue((output / "fonts/Vazirmatn.woff2").exists())
+            self.assertTrue((output / "fonts/OFL.txt").exists())
             self.assertEqual(ElementTree.parse(output / "feed.xml").getroot().tag, "rss")
             self.assertIn(games[0]["title"], (output / "llms-full.txt").read_text())
             # All module references point at hashed, existing production files.

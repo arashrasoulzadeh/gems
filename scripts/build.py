@@ -14,6 +14,7 @@ from render import (
     directory_page, esc, filter_options, href, jsonld, path,
 )
 from common import ROOT, https
+from i18n import (LANGUAGES, font_preload, hreflang, language_menu, locale_prefix, locale_url, localize_template, number, runtime_dictionary, tr, tx)
 
 # Budgets are uncompressed/gzip sizes, not simulated Lighthouse scores.
 HOME_HTML_BUDGET = 85_000
@@ -32,17 +33,19 @@ def build_assets(root):
     """Fingerprint the ES module dependency graph from leaves to entry point."""
     js_dir = root / "js"
     catalog = fingerprint(js_dir, "catalog.mjs", (js_dir / "catalog.mjs").read_bytes())
-    view_source = (js_dir / "view.mjs").read_text().replace("./catalog.mjs", "./" + catalog)
+    i18n = fingerprint(js_dir, "i18n.mjs", (js_dir / "i18n.mjs").read_bytes())
+    view_source = (js_dir / "view.mjs").read_text().replace("./catalog.mjs", "./" + catalog).replace("./i18n.mjs", "./" + i18n)
     view = fingerprint(js_dir, "view.mjs", view_source.encode())
     app_source = (root / "app.js").read_text()
     app_source = app_source.replace("./js/catalog.mjs", "./js/" + catalog)
     app_source = app_source.replace("./js/view.mjs", "./js/" + view)
+    app_source = app_source.replace("./js/i18n.mjs", "./js/" + i18n)
     app = fingerprint(root, "app.js", app_source.encode())
     css_source = (root / "style.css").read_text()
     # Source is formatted; remove only indentation and line breaks in the artifact.
     css = fingerprint(root, "style.css", "".join(line.strip() for line in css_source.splitlines()).encode())
     # Production only needs immutable, versioned assets.
-    for original in (root / "app.js", root / "style.css", js_dir / "catalog.mjs", js_dir / "view.mjs"):
+    for original in (root / "app.js", root / "style.css", js_dir / "catalog.mjs", js_dir / "view.mjs", js_dir / "i18n.mjs"):
         original.unlink()
     return app, css
 
@@ -55,9 +58,9 @@ def recommend_key(game):
     )
 
 
-def browse_index(root, games):
+def browse_index(root, games, lang="en"):
     content = json.dumps(
-        {"games": [browse_record(game) for game in games]},
+        {"games": [browse_record(game, lang) for game in games]},
         ensure_ascii=False, separators=(",", ":"),
     ).encode()
     size = len(gzip.compress(content))
@@ -67,47 +70,64 @@ def browse_index(root, games):
     return "data/" + name, size
 
 
-def build_home(root, data, games, app, css, browse):
+def build_home(root, template, data, games, app, css, browse, lang="en"):
     first = games[:PAGE_SIZE]
-    seo = jsonld(collection_schema(first, total=len(games)))
+    prefix = "" if lang == "en" else "../"
+    canonical = locale_url(lang)
+    seo = jsonld(collection_schema(first, total=len(games), url=canonical, lang=lang))
     image = next((game["imageUrl"] for game in games if https(game.get("imageUrl"))), None)
     if image:
         seo += f'<meta property="og:image" content="{href(image)}">'
-    updated = (data.get("updatedAt") or "Not yet refreshed").replace("T", " ").replace("Z", " UTC")
+    updated = data.get("updatedAt")
+    updated = updated.replace("T", " ").replace("Z", " UTC") if updated else tr("Not yet refreshed", lang)
     values = {
-        "SEO": seo,
-        "TOTAL": f"{len(games):,}",
-        "SOURCES": f"{sum(bool(game.get('sourceUrl')) for game in games):,}",
-        "MODELS": str(len({model for game in games for model in game["models"]})),
-        "IMAGES": f"{sum(bool(game.get('imageUrl')) for game in games):,}",
+        "SEO": seo, "HREFLANG": hreflang(), "FONT": font_preload(lang, prefix),
+        "LANGUAGE_MENU": language_menu(lang), "LOCALE_DATA": runtime_dictionary(lang),
+        "TOTAL": number(len(games), lang),
+        "SOURCES": number(sum(bool(game.get("sourceUrl")) for game in games), lang),
+        "MODELS": number(len({model for game in games for model in game["models"]}), lang),
+        "IMAGES": number(sum(bool(game.get("imageUrl")) for game in games), lang),
         "UPDATED": esc(updated),
-        "COUNT": f"{len(games):,} of {len(games):,} games",
-        "CARDS": "".join(card(game) for game in first),
-        "BROWSE_URL": browse,
+        "COUNT": tx("{shown} of {total} games", lang, shown=number(len(games), lang), total=number(len(games), lang)),
+        "CARDS": "".join(card(game, lang) for game in first),
+        "BROWSE_URL": prefix + browse,
         "MORE_HIDDEN": " hidden" if len(games) <= PAGE_SIZE else "",
-        **{"OPT:" + key: value for key, value in filter_options(games).items()},
+        **{"OPT:" + key: value for key, value in filter_options(games, lang).items()},
     }
-    index = root / "index.html"
-    text = index.read_text()
+    text = localize_template(template, lang)
+    text = text.replace('<html lang="en" dir="ltr"', f'<html lang="{lang}" dir="{LANGUAGES[lang][1]}"')
+    text = text.replace('href="' + BASE + '"', 'href="' + canonical + '"').replace('content="' + BASE + '"', 'content="' + canonical + '"')
+    for resource in ("data/games.json", "llms.txt", "llms-full.txt", "sitemap.xml", "feed.xml"):
+        text = text.replace('href="' + resource + '"', 'href="' + prefix + resource + '"')
     for key, value in values.items():
         text = text.replace("<!-- " + key + " -->", value)
-    text = text.replace('"app.js"', '"' + app + '"').replace('"style.css"', '"' + css + '"')
+    text = text.replace('"app.js"', '"' + prefix + app + '"').replace('"style.css"', '"' + prefix + css + '"')
     content = text.encode()
     compressed = len(gzip.compress(content))
     if len(content) > HOME_HTML_BUDGET or compressed > HOME_GZIP_BUDGET:
-        raise ValueError(f"Homepage exceeds budget: {len(content):,} bytes / {compressed:,} gzip")
+        raise ValueError(f"Homepage {lang} exceeds budget: {len(content):,} bytes / {compressed:,} gzip")
+    index = root / locale_prefix(lang) / "index.html"
+    index.parent.mkdir(parents=True, exist_ok=True)
     index.write_bytes(content)
     return len(content), compressed
 
 
 def build_indexes(root, games):
-    urls = [BASE, BASE + "all/"] + [absolute(game) for game in games]
-    urls += [BASE + "llms.txt", BASE + "llms-full.txt"]
+    routes = ["", "all/"] + [path(game) for game in games]
     namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
+    xhtml = "http://www.w3.org/1999/xhtml"
     ET.register_namespace("", namespace)
+    ET.register_namespace("xhtml", xhtml)
     sitemap = ET.Element(f"{{{namespace}}}urlset")
-    for url in urls:
-        ET.SubElement(ET.SubElement(sitemap, f"{{{namespace}}}url"), f"{{{namespace}}}loc").text = url
+    for route in routes:
+        for lang in LANGUAGES:
+            entry = ET.SubElement(sitemap, f"{{{namespace}}}url")
+            ET.SubElement(entry, f"{{{namespace}}}loc").text = locale_url(lang, route)
+            for alternate in LANGUAGES:
+                ET.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=alternate, href=locale_url(alternate, route))
+            ET.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang="x-default", href=locale_url("en", route))
+    for resource in ("llms.txt", "llms-full.txt"):
+        ET.SubElement(ET.SubElement(sitemap, f"{{{namespace}}}url"), f"{{{namespace}}}loc").text = BASE + resource
     ET.ElementTree(sitemap).write(root / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (root / "robots.txt").write_text(f"User-agent: *\nAllow: /gems/\nSitemap: {BASE}sitemap.xml\n")
 
@@ -172,22 +192,31 @@ def build(source, output):
     for game in games:
         if not game["slug"] or not all(c in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in game["slug"]):
             raise ValueError("Invalid game slug")
+    template = (output / "index.html").read_text()
     app, css = build_assets(output)
-    browse, browse_size = browse_index(output, games)
-    for game in games:
-        destination = output / path(game)
-        destination.mkdir(parents=True, exist_ok=True)
-        (destination / "index.html").write_text(detail_page(game, css), encoding="utf-8")
-    directory = output / "all"
-    directory.mkdir()
-    (directory / "index.html").write_text(directory_page(games, css), encoding="utf-8")
-    raw, zipped = build_home(output, data, games, app, css, browse)
+    locale_sizes = {}
+    for lang in LANGUAGES:
+        browse, browse_size = browse_index(output, games, lang)
+        language_root = output / locale_prefix(lang)
+        for game in games:
+            destination = language_root / path(game)
+            destination.mkdir(parents=True, exist_ok=True)
+            (destination / "index.html").write_text(detail_page(game, css, lang), encoding="utf-8")
+        directory = language_root / "all"
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / "index.html").write_text(directory_page(games, css, lang), encoding="utf-8")
+        raw, zipped = build_home(output, template, data, games, app, css, browse, lang)
+        locale_sizes[lang] = {"html": raw, "gzip": zipped, "browse_gzip": browse_size}
+    # Localization source files are not needed at runtime.
+    for filename in ("locales.json", "descriptions.json"):
+        (output / filename).unlink(missing_ok=True)
     # Machine-readable public JSON keeps every field but omits formatting whitespace.
     (output / "data/games.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     build_indexes(output, games)
     metrics = {
         "games": len(games), "initial_cards": min(PAGE_SIZE, len(games)),
-        "home_bytes": raw, "home_gzip_bytes": zipped, "browse_gzip_bytes": browse_size,
+        "home_bytes": locale_sizes["en"]["html"], "home_gzip_bytes": locale_sizes["en"]["gzip"],
+        "browse_gzip_bytes": locale_sizes["en"]["browse_gzip"], "locales": locale_sizes,
     }
     print("Build budgets:", json.dumps(metrics))
     return metrics

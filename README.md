@@ -32,6 +32,12 @@ python3 -m http.server 8000 --directory dist
 
 Open http://localhost:8000. To test: `python3 -m unittest discover -s scripts -p 'test_*.py'` and `node --test tests/catalog.test.mjs`.
 
+## Languages
+
+English remains at the root; Persian (`/fa/`), Arabic (`/ar/`), Spanish (`/es/`), and Turkish (`/tr/`) have fully static homepages, directories, and game pages. Every language has its own canonical URL and reciprocal hreflang links, including in the sitemap. Persian and Arabic use right-to-left layout and the locally hosted variable [Vazirmatn](https://github.com/rastikerdar/vazirmatn) font, licensed under the SIL Open Font License (see `site/fonts/OFL.txt`). Filters and saved games are shared when switching language.
+
+Edit `site/locales.json` for UI text and `site/descriptions.json` for translated editorial summaries. For new imports without a translated description, the localized detail page shows a factual genre summary and retains the original description; proper names, model identifiers, and links are never translated. No external translation API is required.
+
 ## Source attribution
 
 Each card links to creator documentation or a credited review/catalog source. The 14 links from [Adamental Gaming’s video](https://www.youtube.com/watch?v=xmTz2CjlRJ4) are included. No game files or original game assets are copied or hosted. Genre artwork is illustrative. Contact the owner via issues for corrections or removals.
@@ -69,4 +75,4 @@ node --test tests/catalog.test.mjs
 python3 scripts/build.py
 ```
 
-The build enforces gzip and HTML byte budgets. GitHub Actions also runs Chromium browser integration tests and Lighthouse against the deployed URL on pushes and manual dispatches, publishes the raw mobile/desktop reports as `lighthouse-live` artifacts, and flags a performance score below 95. The target is 100; a lab score is not a permanent guarantee and depends on network, device and test conditions. Scheduled catalog refreshes continue to run the unit tests and build budgets.
+The build enforces gzip and HTML byte budgets. GitHub Actions also runs Chromium browser integration tests and Lighthouse against the deployed URL on pushes and manual dispatches, publishes the raw English mobile/desktop and Persian mobile reports as `lighthouse-live` artifacts, and flags a performance score below 95. The target is 100; a lab score is not a permanent guarantee and depends on network, device and test conditions. Scheduled catalog refreshes continue to run the unit tests and build budgets.

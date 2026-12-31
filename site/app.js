@@ -3,6 +3,7 @@ import {
   indexGame, parseState, safeUrl, serializeState, validGame,
 } from './js/catalog.mjs';
 import {$, renderCards, updateBookmark, watchPreviews} from './js/view.mjs';
+import {t, num, bindLanguageLinks} from './js/i18n.mjs';
 
 const REPO = 'https://github.com/arashrasoulzadeh/gems';
 const grid = $('#grid');
@@ -38,13 +39,13 @@ function setMode(value) {
 
 function setView(list) {
   grid.classList.toggle('list', list);
-  $('#view').textContent = list ? '☰ List' : '▦ Grid';
+  $('#view').textContent = t(list ? '☰ List' : '▦ Grid');
   $('#view').setAttribute('aria-pressed', String(list));
   try { localStorage.setItem('gems.view', list ? 'list' : 'grid'); } catch {}
 }
 
 function updateSavedCount() {
-  $('#nav-saved').textContent = '♡ Saved' + (saved.size ? ' (' + saved.size + ')' : '');
+  $('#nav-saved').textContent = t('♡ Saved') + (saved.size ? ' (' + num(saved.size) + ')' : '');
   for (const button of grid.querySelectorAll('[data-game-id]')) updateBookmark(button, saved);
 }
 
@@ -83,20 +84,19 @@ async function render() {
     if (version !== requestVersion) return;
     const filters = getFilters();
     const results = filterGames(catalog, filters, mode, saved);
-    $('#count').textContent = results.length.toLocaleString() + ' of ' +
-      catalog.length.toLocaleString() + ' games';
+    $('#count').textContent = t('{shown} of {total} games', {shown:num(results.length), total:num(catalog.length)});
     renderCards(grid, results, saved, mode, limit);
     const remaining = Math.max(0, results.length - limit);
     $('#more').hidden = remaining === 0;
-    $('#more').textContent = 'Load more games (' + remaining.toLocaleString() + ' remaining)';
+    $('#more').textContent = t('Load more games ({n} remaining)', {n:num(remaining)});
     const active = FILTER_KEYS.filter(key =>
       key !== 'sort' && key !== 'search' && filters[key]).length;
-    $('#filter-count').textContent = active ? active + ' active' : '';
+    $('#filter-count').textContent = active ? t('{n} active', {n:num(active)}) : '';
     syncUrl(filters);
     feedback.textContent = '';
   } catch (error) {
     if (version === requestVersion) {
-      feedback.textContent = 'Could not load the full catalog. Try again or browse the complete directory.';
+      feedback.textContent = t('Could not load the full catalog. Try again or browse the complete directory.');
       console.error(error);
     }
   } finally {
@@ -157,9 +157,9 @@ function bindFilters() {
     syncUrl(getFilters());
     try {
       await navigator.clipboard.writeText(location.href);
-      feedback.textContent = 'Link copied.';
+      feedback.textContent = t('Link copied.');
     } catch {
-      feedback.textContent = 'Copy the URL from your address bar.';
+      feedback.textContent = t('Copy the URL from your address bar.');
     }
   });
   // Event delegation hydrates the server-rendered cards and every later card.
@@ -185,15 +185,15 @@ function bindSubmission() {
   $('#submission').addEventListener('submit', event => {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(event.target));
-    data.models = data.models.split(',').map(model => model.trim()).filter(Boolean);
+    data.models = data.models.split(/[,،]/).map(model => model.trim()).filter(Boolean);
     for (const field of ['playUrl', 'evidenceUrl', 'sourceUrl', 'imageUrl']) {
       if (data[field] && !safeUrl(data[field])) {
-        $('#form-error').textContent = 'Please use valid HTTPS links.';
+        $('#form-error').textContent = t('Please use valid HTTPS links.');
         return;
       }
     }
     if (!data.models.length) {
-      $('#form-error').textContent = 'Enter at least one credited model.';
+      $('#form-error').textContent = t('Enter at least one credited model.');
       return;
     }
     $('#form-error').textContent = '';
@@ -208,3 +208,4 @@ function bindSubmission() {
 bindFilters();
 bindSubmission();
 restoreState();
+bindLanguageLinks(() => serializeState(getFilters(), mode));
