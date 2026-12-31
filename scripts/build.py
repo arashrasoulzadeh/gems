@@ -113,9 +113,11 @@ def browse_index(root, games, lang="en"):
     return "data/" + name, size
 
 
-def build_home(root, template, data, games, app, css, browse, lang="en"):
+def build_home(root, template, data, games, app, css, browse, lang="en", optimized=None):
     first = games[:PAGE_SIZE]
     featured = select_featured(games)
+    optimized = optimized or {}
+    featured = [dict(game, imageUrl=optimized.get(game["id"], game.get("imageUrl"))) for game in featured]
     if featured and https(featured[0].get("imageUrl")):
         featured_image = featured[0]["imageUrl"]
     else:
@@ -184,7 +186,7 @@ def build_indexes(root, games):
 
     lines = [
         "# GEMS — AI games", "",
-        f"> {len(games)} playable games credited to AI development. Refreshed every six hours.", "",
+        f"> {len(games)} playable games credited to AI development. Refreshed daily.", "",
         f"- [Full catalog in Markdown]({BASE}catalog.md)",
         f"- [Video showcases]({BASE}showcase/)",
         f"- [Full AI index]({BASE}llms-full.txt)",
@@ -233,7 +235,42 @@ def build_indexes(root, games):
     ET.ElementTree(rss).write(root / "feed.xml", encoding="utf-8", xml_declaration=True)
 
 
-def build(source, output):
+def optimize_featured(root, games):
+    """Bound remote downloads and publish small same-origin WebP previews."""
+    from concurrent.futures import ThreadPoolExecutor
+    from io import BytesIO
+    from urllib.request import Request, urlopen
+    from PIL import Image, ImageOps
+    media = root / "media"
+    media.mkdir(exist_ok=True)
+    def convert(game):
+        url = game.get("imageUrl")
+        if not https(url):
+            return None
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "GEMS preview optimizer"}), timeout=8) as response:
+                raw = response.read(8_000_001)
+            if len(raw) > 8_000_000:
+                return None
+            with Image.open(BytesIO(raw)) as original:
+                if original.width * original.height > 25_000_000:
+                    return None
+                image = ImageOps.exif_transpose(original).convert("RGB")
+                image.thumbnail((960, 600))
+                out = BytesIO()
+                image.save(out, format="WEBP", quality=72, method=4)
+            content = out.getvalue()
+            name = hashlib.sha256(content).hexdigest()[:20] + ".webp"
+            (media / name).write_bytes(content)
+            return game["id"], BASE + "media/" + name
+        except Exception as error:
+            print("Preview optimization skipped:", game["id"], type(error).__name__)
+            return None
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return dict(item for item in pool.map(convert, select_featured(games)) if item)
+
+
+def build(source, output, optimize_media=False):
     """Never modify the checked-in templates or data."""
     source, output = Path(source).resolve(), Path(output).resolve()
     if source == output or source in output.parents or output in source.parents:
@@ -252,6 +289,7 @@ def build(source, output):
     video_file = output / "data/video-picks.json"
     groups = json.loads(video_file.read_text()) if video_file.exists() else []
     app, css, controls = build_assets(output)
+    optimized = optimize_featured(output, games) if optimize_media else {}
     locale_sizes = {}
     for lang in LANGUAGES:
         browse, browse_size = browse_index(output, games, lang)
@@ -272,7 +310,7 @@ def build(source, output):
         directory = language_root / "all"
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.html").write_text(directory_page(games, css, lang, controls), encoding="utf-8")
-        raw, zipped = build_home(output, template, data, games, app, css, browse, lang)
+        raw, zipped = build_home(output, template, data, games, app, css, browse, lang, optimized)
         locale_sizes[lang] = {"html": raw, "gzip": zipped, "browse_gzip": browse_size}
     # Localization source files are not needed at runtime.
     for filename in ("locales.json", "descriptions.json"):
@@ -292,5 +330,6 @@ def build(source, output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
+    parser.add_argument("--optimize-media", action="store_true")
     args = parser.parse_args()
-    build(ROOT / "site", args.output)
+    build(ROOT / "site", args.output, optimize_media=args.optimize_media)
