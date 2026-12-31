@@ -19,11 +19,13 @@ jobs:
   refresh:
     if: github.event_name != 'issues' || github.event.issue.author_association == 'OWNER' || (github.event.action == 'labeled' && github.event.label.name == 'approved')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Install catalog parser
+        run: python3 -c "import yaml" || python3 -m pip install PyYAML==6.0.3
       - name: Validate
         run: |
           python3 -m unittest discover -s scripts -p 'test_*.py'
@@ -32,7 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "issues" ] || { [ "$GITHUB_EVENT_NAME" = "push" ] && python3 -c 'import json,sys; sys.exit(not bool(json.load(open("site/data/games.json")).get("updatedAt")))'; }; then
+          if [ "$GITHUB_EVENT_NAME" = "issues" ] || [ "$GITHUB_EVENT_NAME" = "push" ]; then
             python3 scripts/update.py --skip-discovery
           else
             python3 scripts/update.py
@@ -48,22 +50,8 @@ jobs:
           fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Fingerprint frontend assets
-        run: |
-          python3 - <<'PYCODE'
-          from pathlib import Path
-          import hashlib
-          root=Path("site")
-          index=root/"index.html"
-          html=index.read_text()
-          for filename in ("app.js","style.css"):
-              src=root/filename
-              body=src.read_bytes()
-              hashed=f"{src.stem}.{hashlib.sha256(body).hexdigest()[:12]}{src.suffix}"
-              (root/hashed).write_bytes(body)
-              html=html.replace(f'"{filename}"',f'"{hashed}"')
-          index.write_text(html)
-          PYCODE
+      - name: Build crawlable static pages
+        run: python3 scripts/build.py
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:

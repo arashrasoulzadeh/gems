@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Refresh GEMS without executing anything from discovered repositories."""
-import argparse, datetime as dt, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import argparse, hashlib, datetime as dt, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 from html.parser import HTMLParser
 ROOT=Path(__file__).resolve().parents[1]
@@ -15,7 +15,7 @@ QUERIES=[
     '"made with ChatGPT" game in:description,readme stars:>=2',
     '"built with Codex" game in:description,readme stars:>=2',
     '"made with Gemini" game in:description,readme stars:>=2',
-    'topic:ai-generated topic:game stars:>=3',
+    'topic:ai-generated topic:game stars:>=2',
 ]
 CURATED=[('JackChen-me/awesome-gpt-6.3-astra-games','GPT-6.3 Astra'),('JackChen-me/awesome-claude-opus-5.6-games','Claude Opus 5.6')]
 GENRES={'action':'Action','shooter':'Action','survival':'Action','adventure':'Adventure','simulation':'Simulation','strategy':'Strategy','racing':'Racing','rpg':'RPG','puzzle':'Puzzle','sports':'Sports','arcade':'Arcade','platformer':'Arcade'}
@@ -47,11 +47,13 @@ def normalize(g,origin='manual'):
     play=https(g.get('playUrl'));evidence=https(g.get('evidenceUrl'));title=clean(g.get('title'),120)
     if not play or not evidence or not title:return None
     result={'id':key(play),'title':title,'creator':clean(g.get('creator'),100) or 'Unknown creator','description':clean(g.get('description')),'playUrl':play,'evidenceUrl':evidence,'models':strings(g.get('models')),'tools':strings(g.get('tools')),'genre':clean(g.get('genre'),40) or 'Other','origin':origin,'addedAt':clean(g.get('addedAt'),40) or '2026-12-31T00:00:00Z','featured':bool(g.get('featured'))}
-    for f in ['sourceUrl','imageUrl']:
+    result['slug']=(re.sub(r'[^a-z0-9]+','-',title.lower()).strip('-')[:65] or 'game')+'-'+hashlib.sha256(result['id'].encode()).hexdigest()[:10]
+    for f in ['sourceUrl','imageUrl','imageSourceUrl','repoUrl']:
         if https(g.get(f)):result[f]=https(g[f])
-    for f in ['license','recognition']:
+    for f in ['license','recognition','imageCredit','language','githubUpdatedAt','statsUpdatedAt','engine','subgenre']:
         if clean(g.get(f),100):result[f]=clean(g[f],100)
-    if type(g.get('stars')) is int and g['stars']>=0:result['stars']=g['stars']
+    for f in ('stars','forks'):
+        if type(g.get(f)) is int and g[f]>=0:result[f]=g[f]
     if type(g.get('issue')) is int:result['issue']=g['issue']
     return result
 def api(endpoint,accept='application/vnd.github+json'):
@@ -94,15 +96,17 @@ def candidate(r,readme,previous):
     title=clean(heading.group(1).strip('#* `') if heading else name.replace('-',' ').replace('_',' '),120)
     genre=next((label for term,label in GENRES.items() if re.search(r'\b'+term+r'\b',' '.join(topics)+' '+description,re.I)),'Other')
     old=previous.get(key(play),{})
-    return normalize({'title':title,'creator':r['owner']['login'],'description':description or 'A browser game with AI development credit in its README.','playUrl':play,'sourceUrl':None if build_only else r['html_url'],'evidenceUrl':r['html_url'],'models':models,'tools':tools,'genre':genre,'stars':r.get('stargazers_count',0),'license':(r.get('license') or {}).get('spdx_id',''),'addedAt':old.get('addedAt') or now()},'discovered')
+    return normalize({'title':title,'creator':r['owner']['login'],'description':description or 'A browser game with AI development credit in its README.','playUrl':play,'sourceUrl':None if build_only else r['html_url'],'evidenceUrl':r['html_url'],'models':models,'tools':tools,'genre':genre,'stars':r.get('stargazers_count',0),'forks':r.get('forks_count'),'repoUrl':r['html_url'],'language':r.get('language'),'githubUpdatedAt':r.get('pushed_at'),'license':(r.get('license') or {}).get('spdx_id',''),'addedAt':old.get('addedAt') or now()},'discovered')
 class CuratedHTML(HTMLParser):
     """Read factual links/credits only from CC0 curated README table cells."""
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.cells=[];self.cell=None;self.anchor=None
+        super().__init__(convert_charrefs=True);self.cells=[];self.cell=None;self.anchor=None;self.images={}
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
         if tag=='td':self.cell=[]
         elif tag=='a' and self.cell is not None:self.anchor=[attrs.get('href',''),'']
+        elif tag=='img' and self.anchor and https(attrs.get('src')):
+            self.images[self.anchor[0].split('?')[0].rstrip('/')]=attrs['src']
     def handle_data(self,data):
         if self.anchor is not None:self.anchor[1]+=data
     def handle_endtag(self,tag):
@@ -128,13 +132,37 @@ def curate(readme,repo,model,previous):
         evidence=urllib.parse.urlunsplit(urllib.parse.urlsplit(link)._replace(query='',fragment=''))
         source=next((https(u) for u,t in cell if urllib.parse.urlsplit(u).hostname=='github.com' and clean(t).lower() in ('source','source code','github','code')),None)
         old=previous.get(key(play),{})
-        g=normalize({'title':title,'creator':creator,'description':'Playable project credited in the AgentPlugins AI game collection.','playUrl':play,'sourceUrl':source,'evidenceUrl':evidence,'models':[model],'genre':genre,'recognition':'AgentPlugins curated selection','addedAt':old.get('addedAt') or now()},'discovered')
+        g=normalize({'title':title,'creator':creator,'description':'Playable project credited in the AgentPlugins AI game collection.','playUrl':play,'sourceUrl':source,'evidenceUrl':evidence,'models':[model],'genre':genre,'recognition':'AgentPlugins curated selection','imageUrl':parser.images.get(link.split('?')[0].rstrip('/')),'imageSourceUrl':evidence,'imageCredit':'AgentPlugins gallery preview','addedAt':old.get('addedAt') or now()},'discovered')
+        if g:found[g['id']]=g
+    return list(found.values())
+def frontier_data(raw,catalog,paths,previous):
+    """Read factual records from the public Frontier Games catalog; do not copy prose."""
+    import yaml
+    entries=yaml.safe_load(raw);categories=yaml.safe_load(catalog)
+    genres={str(g).casefold():k.title() for k,v in categories.get('browser',{}).items() for g in v.get('genres',[])}
+    models={'gpt-6.3-astra':'GPT-6.3 Astra','gpt-6.2-astra':'GPT-6.2 Astra','gpt-6-astra':'GPT-6 Astra','claude-opus-5.5':'Claude Opus 5.5','claude-fable-5.2':'Claude Fable 5.2','claude-fable-5.1':'Claude Fable 5.1','gemini-4-neon':'Gemini 4 Neon'}
+    found={}
+    for r in entries:
+        if not isinstance(r,dict) or r.get('tier')!='play' or r.get('kind') not in (None,'game') or not https(r.get('play_url')):continue
+        title=clean(r.get('title'),120);play=r['play_url'];model=models.get(r.get('model'))
+        if not model or not title:continue
+        slug=clean(r.get('id'),100)
+        if not re.fullmatch(r'[a-z0-9-]+',slug):continue
+        source=https(r.get('repo_url'));post=https(r.get('post_url'));prompt=https(r.get('prompt_url'))
+        detail='https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml'
+        evidence=post or prompt or source or detail
+        genre=clean(r.get('genre'),100);category=genres.get(genre.casefold(),'Other')
+        if category=='Puzzles':category='Puzzle'
+        path='media/'+slug+'/preview.webp'
+        image='https://raw.githubusercontent.com/theolundqvist/frontier-games/main/'+path if path in paths else None
+        old=previous.get(key(play),{})
+        g=normalize({'title':title,'creator':r.get('creator_name'),'description':'Playable '+(genre.lower() if genre else 'AI-built')+' game listed by Frontier Games.','playUrl':play,'evidenceUrl':evidence,'sourceUrl':source,'imageUrl':image,'imageSourceUrl':'https://github.com/theolundqvist/frontier-games/tree/main/media/'+slug,'imageCredit':'Frontier Games gallery preview','models':[model],'genre':category,'subgenre':genre,'engine':r.get('engine'),'recognition':'Frontier Games selection','addedAt':old.get('addedAt') or now()},'discovered')
         if g:found[g['id']]=g
     return list(found.values())
 def discover(old):
     previous={g['id']:g for g in old if isinstance(g,dict) and 'id' in g};found=dict(previous);errors=0;seen=set()
     for q in QUERIES:
-        try:results=api('/search/repositories?'+urllib.parse.urlencode({'q':q+' is:public fork:false archived:false','sort':'stars','order':'desc','per_page':25})).get('items',[])
+        try:results=api('/search/repositories?'+urllib.parse.urlencode({'q':q+' is:public fork:false archived:false','sort':'stars','order':'desc','per_page':40})).get('items',[])
         except Exception as e:print('Search failed:',type(e).__name__,file=sys.stderr);errors+=1;continue
         for r in results:
             if r['id'] in seen:continue
@@ -156,6 +184,19 @@ def discover(old):
                 if g['id'] not in found or found[g['id']].get('recognition')=='AgentPlugins curated selection':
                     found[g['id']]=g
         except Exception as e:errors+=1;print('Curated source failed:',repo,type(e).__name__,file=sys.stderr)
+    try:
+        raw=api('/repos/theolundqvist/frontier-games/contents/data/games.yaml','application/vnd.github.raw+json')
+        catalog=api('/repos/theolundqvist/frontier-games/contents/data/catalog.yaml','application/vnd.github.raw+json')
+        paths={x['path'] for x in api('/repos/theolundqvist/frontier-games/git/trees/main?recursive=1').get('tree',[])}
+        entries=frontier_data(raw,catalog,paths,previous)
+        if not entries:errors+=1
+        for g in entries:
+            old=found.get(g['id'])
+            if not old or old.get('recognition')=='Frontier Games selection':found[g['id']]=g
+            else:
+                for k in ('imageUrl','imageSourceUrl','imageCredit','sourceUrl','engine','subgenre'):
+                    if k not in old and k in g:old[k]=g[k]
+    except Exception as e:errors+=1;print('Frontier source failed:',type(e).__name__,file=sys.stderr)
     return list(found.values()), 'partial' if errors else 'success'
 def parse_issue(issue):
     if not str(issue.get('title','')).startswith('[Game] ') or issue.get('pull_request'):return None
@@ -164,7 +205,7 @@ def parse_issue(issue):
     try:g=json.loads(match.group(1))
     except (ValueError,TypeError):return None
     if not isinstance(g,dict):return None
-    g={k:g[k] for k in ('title','creator','description','playUrl','sourceUrl','evidenceUrl','models','tools','genre') if k in g}
+    g={k:g[k] for k in ('title','creator','description','playUrl','sourceUrl','evidenceUrl','models','tools','genre','imageUrl') if k in g}
     g.update(issue=issue.get('number'),addedAt=now())
     return normalize(g) if strings(g.get('models')) else None
 def import_issues(manual):
@@ -189,15 +230,15 @@ def import_issues(manual):
     return manual
 def merge(manual,discovered,excluded):
     items={};blocked={key(u) for u in excluded if https(u)}
-    # Manual records take precedence; duplicate source repositories are also suppressed.
-    seen_sources=set()
+    # Retain distinct play URLs even when several games share a repository.
     for group,origin in ((manual,'manual'),(discovered,'discovered')):
         for raw in group:
             g=normalize(raw,origin)
-            if not g or g['id'] in blocked or g['id'] in items:continue
-            source=key(g['sourceUrl']) if g.get('sourceUrl') else ''
-            if source and source in seen_sources:continue
-            if source:seen_sources.add(source)
+            if not g or g['id'] in blocked:continue
+            if g['id'] in items:
+                for f in ('imageUrl','imageSourceUrl','imageCredit','repoUrl','stars','forks','language','githubUpdatedAt','license','sourceUrl'):
+                    if f not in items[g['id']] and f in g:items[g['id']][f]=g[f]
+                continue
             items[g['id']]=g
     return sorted(items.values(),key=lambda g:(not g.get('featured'),-(g.get('stars',-1)),g['title'].lower()))
 def main():
@@ -209,6 +250,8 @@ def main():
         if not args.skip_discovery:
             discovered,status=discover(discovered);write(DATA/'discovered.json',discovered);updated=now()
     games=merge(manual,discovered,excluded)
+    from enrich import enrich
+    games=enrich(games,local=args.local,skip=args.skip_discovery)
     write(CATALOG,{'updatedAt':updated,'discoveryStatus':status,'games':games})
     print(f'{len(games)} games; discovery: {status}')
 if __name__=='__main__':main()

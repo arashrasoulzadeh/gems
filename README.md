@@ -34,3 +34,18 @@ Open http://localhost:8000. To test: `python3 -m unittest discover -s scripts -p
 ## Source attribution
 
 Each card links to creator documentation or a credited review/catalog source. The 14 links from [Adamental Gaming’s video](https://www.youtube.com/watch?v=xmTz2CjlRJ4) are included. No game files or original game assets are copied or hosted. Genre artwork is illustrative. Contact the owner via issues for corrections or removals.
+
+## Gallery, discovery and machine-readable pages
+
+GEMS also ingests the factual game links, model and creator credits from [Frontier Games](https://github.com/theolundqvist/frontier-games) (playable games only, not films or demos). Published game previews are linked to their original game or catalog publisher; external preview availability can change. No preview is fabricated. The metadata refresh uses public repository API fields for stars/forks and guesses neither source availability nor model versions. Stars and forks describe the repository, including multi-game repositories. Missing values stay unknown.
+
+The site has shareable filters, saved games (stored locally), and static per-game pages. The deployment generates canonical page metadata, structured VideoGame and ItemList data, a sitemap, RSS and `llms.txt` / `llms-full.txt`; the catalog is directly available at `data/games.json`. Search-engine crawling of project sites is governed by the custom domain's root robots.txt, not the project-level file.
+
+Build offline:
+
+```sh
+python3 scripts/update.py --local
+python3 scripts/build.py --output ./preview
+```
+
+Scheduled and manually dispatched Actions run discovery; pushes and approved submissions merge the existing catalog and refresh metadata. PyYAML is needed for the structured Frontier Games source. Public game previews and code links have not been independently playtested.
