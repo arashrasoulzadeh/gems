@@ -47,7 +47,7 @@ function setView(list) {
 
 function updateSavedCount() {
   $('#nav-saved').textContent = t('♡ Saved') + (saved.size ? ' (' + num(saved.size) + ')' : '');
-  for (const button of grid.querySelectorAll('[data-game-id]')) updateBookmark(button, saved);
+  for (const button of document.querySelectorAll('[data-game-id]')) updateBookmark(button, saved);
 }
 
 // The static homepage is already fully useful. Fetch the compact, content-hashed
@@ -124,7 +124,7 @@ function restoreState() {
   setMode(initialMode);
   try { setView(localStorage.getItem('gems.view') === 'list'); } catch {}
   updateSavedCount();
-  watchPreviews(grid);
+  watchPreviews(document);
   if (serializeState(getFilters(), mode)) void render();
 }
 
@@ -164,7 +164,7 @@ function bindFilters() {
     }
   });
   // Event delegation hydrates the server-rendered cards and every later card.
-  grid.addEventListener('click', event => {
+  document.querySelector('main').addEventListener('click', event => {
     const button = event.target.closest('button[data-game-id]');
     if (!button) return;
     const id = button.dataset.gameId;
