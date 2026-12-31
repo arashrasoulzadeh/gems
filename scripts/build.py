@@ -79,6 +79,28 @@ def featured_key(game):
     return (-score, game["id"])
 
 
+def select_featured(games, limit=5):
+    """Prefer media-rich games while diversifying genres and creators."""
+    ranked = sorted(games, key=featured_key)
+    selected, genres, creators = [], {}, {}
+    while ranked and len(selected) < limit:
+        def adjusted(game):
+            score, ident = featured_key(game)
+            genre = game.get("genre") or ""
+            creator = (game.get("creator") or "").casefold()
+            return (score + 7 * genres.get(genre, 0)
+                    + 12 * creators.get(creator, 0)
+                    + 18 * (not game.get("imageUrl")), ident)
+        game = min(ranked, key=adjusted)
+        ranked.remove(game)
+        selected.append(game)
+        genre = game.get("genre") or ""
+        creator = (game.get("creator") or "").casefold()
+        genres[genre] = genres.get(genre, 0) + 1
+        creators[creator] = creators.get(creator, 0) + 1
+    return selected
+
+
 def browse_index(root, games, lang="en"):
     content = json.dumps(
         {"games": [browse_record(game, lang) for game in games]},
@@ -93,7 +115,7 @@ def browse_index(root, games, lang="en"):
 
 def build_home(root, template, data, games, app, css, browse, lang="en"):
     first = games[:PAGE_SIZE]
-    featured = sorted(games, key=featured_key)[:5]
+    featured = select_featured(games)
     if featured and https(featured[0].get("imageUrl")):
         featured_image = featured[0]["imageUrl"]
     else:
