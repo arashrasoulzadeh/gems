@@ -118,7 +118,7 @@ def build_home(root, template, data, games, app, css, browse, lang="en"):
         "UPDATED": esc(updated),
         "COUNT": tx("{shown} of {total} games", lang, shown=number(len(games), lang), total=number(len(games), lang)),
         "CARDS": "".join(card(game, lang) for game in first),
-        "FEATURED": "".join(card(game, lang).replace('<article class="card"', '<article class="card featured-card"', 1) for game in featured),
+        "FEATURED": "".join(card(game, lang, featured=True).replace('<article class="card"', '<article class="card featured-card"', 1) for game in featured),
         "BROWSE_URL": prefix + browse,
         "MORE_HIDDEN": " hidden" if len(games) <= PAGE_SIZE else "",
         **{"OPT:" + key: value for key, value in filter_options(games, lang).items()},
