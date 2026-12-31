@@ -256,3 +256,20 @@ function initFeaturedSlideshow() {
   schedule();
 }
 initFeaturedSlideshow();
+
+// Video sources are external watch pages, not downloadable video files.
+// Warm the provider connection only when the visitor expresses intent.
+const warmedVideoOrigins = new Set();
+function warmVideo(event) {
+  const link = event.target.closest('a.featured-video');
+  if (!link || navigator.connection?.saveData) return;
+  const origin = new URL(link.href).origin;
+  if (warmedVideoOrigins.has(origin)) return;
+  warmedVideoOrigins.add(origin);
+  const hint = document.createElement('link');
+  hint.rel = 'preconnect';
+  hint.href = origin;
+  document.head.append(hint);
+}
+document.addEventListener('pointerover', warmVideo);
+document.addEventListener('focusin', warmVideo);
