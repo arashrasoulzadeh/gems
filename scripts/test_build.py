@@ -104,7 +104,8 @@ class TestBuild(unittest.TestCase):
                 root = output if lang == "en" else output / lang
                 localized = (root / "index.html").read_text()
                 self.assertIn(f'<html lang="{lang}" dir="{direction}"', localized)
-                self.assertIn(tr("Great games.", lang), localized)
+                self.assertNotIn('class="hero"', localized)
+                self.assertEqual(localized.count('class="card featured-card"'), 5)
                 self.assertEqual(localized.count('<article class="card"'), PAGE_SIZE)
                 self.assertEqual(localized.count('rel="alternate" hreflang='), 6)
                 self.assertEqual('as="font"' in localized, direction == "rtl")

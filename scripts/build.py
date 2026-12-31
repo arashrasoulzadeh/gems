@@ -67,6 +67,18 @@ def recommend_key(game):
     )
 
 
+def featured_key(game):
+    import math
+    score = (8 * math.log1p(max(0, game.get("stars") or 0))
+             + 3 * math.log1p(max(0, game.get("forks") or 0))
+             + 3 * min(5, len(set(game.get("technologies") or [])))
+             + 5 * bool(game.get("engine") or game.get("tools"))
+             + 8 * bool(game.get("imageUrl"))
+             + 5 * bool(game.get("sourceUrl"))
+             + 4 * bool(game.get("featured")))
+    return (-score, game["id"])
+
+
 def browse_index(root, games, lang="en"):
     content = json.dumps(
         {"games": [browse_record(game, lang) for game in games]},
@@ -99,6 +111,7 @@ def build_home(root, template, data, games, app, css, browse, lang="en"):
         "UPDATED": esc(updated),
         "COUNT": tx("{shown} of {total} games", lang, shown=number(len(games), lang), total=number(len(games), lang)),
         "CARDS": "".join(card(game, lang) for game in first),
+        "FEATURED": "".join(card(game, lang).replace('<article class="card"', '<article class="card featured-card"', 1) for game in sorted(games, key=featured_key)[:5]),
         "BROWSE_URL": prefix + browse,
         "MORE_HIDDEN": " hidden" if len(games) <= PAGE_SIZE else "",
         **{"OPT:" + key: value for key, value in filter_options(games, lang).items()},
