@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:14:16Z",
+  "updatedAt": "2026-12-31T09:17:02Z",
   "discoveryStatus": "success",
   "games": [
     {
@@ -49,6 +49,215 @@
       "stars": 22
     },
     {
+      "id": "breakline-speedball.openai.chatgpt.site",
+      "title": "Breakline: Speedball",
+      "creator": "@jankrom123",
+      "description": "A browser-based first-person 5v5 paintball game.",
+      "playUrl": "https://breakline-speedball.openai.chatgpt.site/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=1506s",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [
+        "WebGPU",
+        "WebAssembly"
+      ],
+      "genre": "Action",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "kerem-turhan.github.io/drive-to-2077",
+      "title": "Drive to 2077",
+      "creator": "Kerem Turhan",
+      "description": "Drive through twelve visual eras, from retro pixels to futuristic graphics.",
+      "playUrl": "https://kerem-turhan.github.io/drive-to-2077/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=232s",
+      "models": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "dust-crown.higgsfield.app",
+      "title": "Dust Crown",
+      "creator": "Higgsfield AI",
+      "description": "Ride a cargo trike through a cinematic world threatened by a dust storm.",
+      "playUrl": "https://dust-crown.higgsfield.app/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=585s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [
+        "Higgsfield MCP",
+        "Blender"
+      ],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "kerem-turhan.github.io/fall-up",
+      "title": "Fall Up",
+      "creator": "Kerem Turhan",
+      "description": "Drive through upside-down worlds and launch into new environments.",
+      "playUrl": "https://kerem-turhan.github.io/fall-up/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=825s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "tesana.com/game/hockey-online",
+      "title": "Hockey: Online",
+      "creator": "@jonesiller / @Rubzem",
+      "description": "A 3D hockey game with solo, local and online matches.",
+      "playUrl": "https://tesana.com/game/hockey-online",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=431s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [
+        "Tesana",
+        "Tripo"
+      ],
+      "genre": "Sports",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "ligne-morte-arcade.openai.chatgpt.site",
+      "title": "Ligne Morte Arcade",
+      "creator": "Thomas Ricouard",
+      "description": "Survive waves of zombies in an atmospheric Paris metro station.",
+      "playUrl": "https://ligne-morte-arcade.openai.chatgpt.site/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=1425s",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "claude.ai/artifact/ad1agixsazwap4y6p6zkca",
+      "title": "Low Sun",
+      "creator": "Brandon Galang",
+      "description": "A downhill longboard race along a winding coastal road.",
+      "playUrl": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=149s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [
+        "WebGPU"
+      ],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "meshy.land/s/gkhtrg",
+      "title": "Meshy Rally Championship",
+      "creator": "Juncheng Yan",
+      "description": "Explore a large island road network in a browser rally racer.",
+      "playUrl": "https://meshy.land/s/gKHTRg",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=1356s",
+      "models": [
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2"
+      ],
+      "tools": [
+        "Meshy"
+      ],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "split82.itch.io/no-flat-ground",
+      "title": "No Flat Ground",
+      "creator": "Jan \"Split\" Ilavsky",
+      "description": "Race downhill on a bike through a fictional Italian city.",
+      "playUrl": "https://split82.itch.io/no-flat-ground",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=1579s",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [
+        "Three.js",
+        "Blender",
+        "Vite"
+      ],
+      "genre": "Racing",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "paradisecoast87.com",
+      "title": "Paradise Coast '87",
+      "creator": "Paradise Coast '87 team",
+      "description": "A retro open-world browser game featuring a coastal city and multiplayer.",
+      "playUrl": "https://paradisecoast87.com/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=1199s",
+      "models": [
+        "Claude Opus 5.5",
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Adventure",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "tesana.com/game/ripped-apart",
+      "title": "Ripped Apart",
+      "creator": "@jonesiller / @Rubzem",
+      "description": "A sci-fi first-person survival shooter with solo and two-player co-op.",
+      "playUrl": "https://tesana.com/game/ripped-apart",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=921s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [
+        "Tesana"
+      ],
+      "genre": "Action",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
       "id": "cocolitocollective.itch.io/sky-patent",
       "title": "Sky Patent",
       "creator": "Cocolito Collective",
@@ -67,6 +276,68 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": true,
       "recognition": "#1 Fun, Jamference Hack 2"
+    },
+    {
+      "id": "pokeable.app/games/sleverest",
+      "title": "Sleverest",
+      "creator": "Rhino",
+      "description": "Race down Mount Everest on a sled while an avalanche closes in.",
+      "playUrl": "https://pokeable.app/games/sleverest",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=327s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [
+        "Three.js"
+      ],
+      "genre": "Sports",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "thinair.hridya.tech",
+      "title": "Thin Air",
+      "creator": "Hridya Agrawal",
+      "description": "Descend snowy Alpine terrain using skis and a paraglider.",
+      "playUrl": "https://thinair.hridya.tech/",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4",
+      "models": [
+        "Claude Opus 5.6",
+        "GPT-6.3 Astra"
+      ],
+      "tools": [
+        "Three.js",
+        "Blender"
+      ],
+      "genre": "Sports",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "recognition": "Adamental Gaming video selection"
+    },
+    {
+      "id": "spawnite.com/games/too-close/85618478",
+      "title": "Too Close",
+      "creator": "David Zarinski",
+      "description": "Multiplayer storm chasing: drive near tornadoes to score points.",
+      "playUrl": "https://spawnite.com/games/too-close/85618478",
+      "evidenceUrl": "https://www.youtube.com/watch?v=xmTz2CjlRJ4&t=687s",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [
+        "Spawnite",
+        "Three.js"
+      ],
+      "genre": "Simulation",
+      "origin": "manual",
+      "addedAt": "2026-12-31T09:15:00Z",
+      "featured": true,
+      "sourceUrl": "https://github.com/spawnite/arcade/tree/main/too-close",
+      "license": "MIT-0",
+      "recognition": "Adamental Gaming video selection"
     },
     {
       "id": "medkit-app.vercel.app",
