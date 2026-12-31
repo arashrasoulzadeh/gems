@@ -36,6 +36,14 @@ def repo_name(game):
     return None
 
 
+def project_repository_candidate(url):
+    """Exclude obvious speedrun/automation/helper repositories linked on game pages."""
+    if not https(url):
+        return False
+    name = urllib.parse.urlsplit(url).path.strip("/").split("/")
+    return len(name) >= 2 and not re.search(r"(?:^|[-_])(?:bot|tas|speedrun|trainer|cheat|mod|helper|sdk|template)(?:[-_]|$)", name[1], re.I)
+
+
 def age(entry):
     try:
         checked = dt.datetime.fromisoformat(entry["checkedAt"].replace("Z", "+00:00"))
@@ -167,7 +175,7 @@ class Preview(HTMLParser):
             target = urllib.parse.urljoin(final_url, raw)
             parsed = urllib.parse.urlsplit(target)
             parts = parsed.path.strip("/").split("/")
-            if parsed.hostname != "github.com" or not https(target) or len(parts) < 2:
+            if parsed.hostname != "github.com" or not project_repository_candidate(target) or len(parts) < 2:
                 continue
             if not re.fullmatch(r"[\w.-]+/[\w.-]+", "/".join(parts[:2])):
                 continue
@@ -247,7 +255,7 @@ def enrich(games, local=False, skip=False):
         if site.get("detectedTechnologies"):
             game["detectedTechnologies"] = site["detectedTechnologies"]
             game["technologyEvidenceUrl"] = site["technologyEvidenceUrl"]
-        if site.get("repoCandidate") and not game.get("sourceUrl") and not game.get("repoUrl"):
+        if project_repository_candidate(site.get("repoCandidate")) and not game.get("sourceUrl") and not game.get("repoUrl"):
             candidate = site["repoCandidate"]
             if name := repo_name({**game, "repoUrl": candidate}):
                 candidates[game["id"]] = (name, candidate, site.get("sourceExplicit", False))

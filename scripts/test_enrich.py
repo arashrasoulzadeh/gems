@@ -4,7 +4,7 @@ from unittest.mock import patch
 import socket
 
 from common import normalize
-from enrich import Preview, public_url, repo_name, refresh_cache
+from enrich import Preview, public_url, repo_name, refresh_cache, project_repository_candidate
 from technology import game_technologies
 from update import frontier_data, merge
 
@@ -43,6 +43,14 @@ class TestMetadata(unittest.TestCase):
         self.assertIn("WebGL", result["detectedTechnologies"])
         self.assertIn("JavaScript", result["detectedTechnologies"])
         self.assertIn("Three.js", game_technologies(self.game(engine="Three.js / WebGPU")))
+
+    def test_rejects_helper_repositories(self):
+        self.assertFalse(project_repository_candidate("https://github.com/owner/game-bot"))
+        self.assertFalse(project_repository_candidate("https://github.com/owner/game-tas"))
+        self.assertTrue(project_repository_candidate("https://github.com/owner/game"))
+        parser = Preview()
+        parser.feed('<a href="https://github.com/owner/game-bot">GitHub</a>')
+        self.assertNotIn("repoCandidate", parser.metadata("https://example.com/", "https://example.com/"))
 
     def test_ambiguous_github_links_are_not_source_claims(self):
         parser = Preview()
