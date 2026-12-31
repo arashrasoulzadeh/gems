@@ -79,6 +79,8 @@ function upgrade() {
       },
     });
     const widget = select.nextElementSibling;
+    // A wrapping label otherwise forwards widget clicks to the native select.
+    widget.addEventListener('click', event => event.preventDefault());
     // Select2 attaches its own combobox/search labels. Keep the original field
     // name accessible, including controls whose placeholder is a selected value.
     const selection = widget.querySelector('.select2-selection');

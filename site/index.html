@@ -38,40 +38,6 @@
   </header>
 
   <main class="wrap">
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow"><i></i> THE AI GAME DISCOVERY INDEX</span>
-        <h1>Great games.<br><em>Built with AI.</em></h1>
-        <p>Discover remarkable playable projects, meet their creators, and see the models and code behind the magic.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#games">Explore the collection <span aria-hidden="true">↓</span></a>
-          <button type="button" class="btn secondary" data-submit>Submit a game ↗</button>
-        </div>
-        <div class="live">
-          <i></i> Updated every 6 hours <span>·</span>
-          <span id="updated"><!-- UPDATED --></span>
-        </div>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="jewel">
-          <span class="facet facet-top"></span>
-          <span class="facet facet-left"></span>
-          <span class="facet facet-right"></span>
-          <span class="facet facet-bottom"></span>
-        </div>
-        <div class="jewel-shadow"></div>
-      </div>
-    </section>
-
-    <section class="metrics" aria-label="Catalog statistics">
-      <div><strong id="total"><!-- TOTAL --></strong><span>Playable games</span></div>
-      <div><strong id="sourceCount"><!-- SOURCES --></strong><span>With public source</span></div>
-      <div><strong id="modelCount"><!-- MODELS --></strong><span>Model credits</span></div>
-      <div><strong id="imageCount"><!-- IMAGES --></strong><span>Game previews</span></div>
-    </section>
-
     <section id="games" class="games" aria-labelledby="games-heading">
       <div class="section-heading">
         <div>
@@ -106,7 +72,7 @@
         <button type="button" class="filter" data-filter="saved" aria-pressed="false">♡ Saved</button>
       </div>
 
-      <details id="filters" class="filters" open>
+      <details id="filters" class="filters">
         <summary><span>☷ &nbsp; Refine results</span><span id="filter-count"></span></summary>
         <div class="filter-grid">
           <label>AI model
@@ -168,6 +134,40 @@
         <button id="more" type="button" class="btn secondary more"<!-- MORE_HIDDEN -->>Load more games</button>
         <a class="text-button" href="all/">Browse full directory</a>
       </div>
+    </section>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> THE AI GAME DISCOVERY INDEX</span>
+        <h1>Great games.<br><em>Built with AI.</em></h1>
+        <p>Discover remarkable playable projects, meet their creators, and see the models and code behind the magic.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#games">Explore the collection <span aria-hidden="true">↓</span></a>
+          <button type="button" class="btn secondary" data-submit>Submit a game ↗</button>
+        </div>
+        <div class="live">
+          <i></i> Updated every 6 hours <span>·</span>
+          <span id="updated"><!-- UPDATED --></span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="jewel">
+          <span class="facet facet-top"></span>
+          <span class="facet facet-left"></span>
+          <span class="facet facet-right"></span>
+          <span class="facet facet-bottom"></span>
+        </div>
+        <div class="jewel-shadow"></div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Catalog statistics">
+      <div><strong id="total"><!-- TOTAL --></strong><span>Playable games</span></div>
+      <div><strong id="sourceCount"><!-- SOURCES --></strong><span>With public source</span></div>
+      <div><strong id="modelCount"><!-- MODELS --></strong><span>Model credits</span></div>
+      <div><strong id="imageCount"><!-- IMAGES --></strong><span>Game previews</span></div>
     </section>
 
     <section id="about" class="about">
