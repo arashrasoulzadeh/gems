@@ -215,8 +215,10 @@ def repo_stats(game, lang="en"):
     return " · ".join(stats)
 
 
-def card(game, lang="en", featured=False):
-    image = preview(game, deferred=True, lang=lang)
+def card(game, lang="en", featured=False, priority=False):
+    image = preview(game, deferred=not priority, lang=lang)
+    if priority:
+        image = image.replace('loading="lazy"', 'loading="eager" fetchpriority="high"')
     labels = "".join(tag(tr(model, lang), "model") for model in game.get("models") or ["Model unspecified"])
     tool = game.get("engine") or next(iter(game.get("tools") or []), "")
     if tool:
@@ -236,7 +238,7 @@ def card(game, lang="en", featured=False):
         f'aria-label="{tx("Add to saved games: {title}", lang, title=game["title"])}">♡</button>'
     )
     return f"""<article class="card" data-entry-id="{esc(game['id'])}">
-  <div class="cover" data-genre="{esc(game['genre'])}">
+  <div class="cover{' has-image' if priority and image else ''}" data-genre="{esc(game['genre'])}">
     {image}<span class="cover-label">{tx('Preview' if image else 'No preview', lang)}</span>
     <span class="genre">{tx(game['genre'], lang)}</span>{bookmark}
   </div>
