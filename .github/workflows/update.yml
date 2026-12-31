@@ -92,6 +92,8 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
         run: node tests/browser.mjs
       - name: Audit live homepages (English mobile/desktop and Persian mobile)
+        if: ${{ !cancelled() }}
+        id: lighthouse
         run: |
           mkdir -p reports
           FLAGS="--headless=new --no-sandbox --disable-dev-shm-usage"
@@ -99,6 +101,7 @@ jobs:
           npx lighthouse https://meetarash.ir/gems/ --quiet --chrome-flags="$FLAGS" --preset=desktop --output=json --output-path=reports/desktop.json --only-categories=performance,accessibility,best-practices,seo
           npx lighthouse https://meetarash.ir/gems/fa/ --quiet --chrome-flags="$FLAGS" --output=json --output-path=reports/fa-mobile.json --only-categories=performance,accessibility,best-practices,seo
       - name: Report performance
+        if: ${{ !cancelled() && steps.lighthouse.outcome == 'success' }}
         run: python3 scripts/report_performance.py reports/mobile.json reports/desktop.json reports/fa-mobile.json --minimum 95
       - uses: actions/upload-artifact@v4
         if: always()
