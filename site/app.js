@@ -120,6 +120,7 @@ function restoreState() {
       ? DEFAULT_FILTERS[key] : filters[key];
     setSelectedValue(control, value);
   }
+  if (FILTER_KEYS.some(key => key !== 'sort' && key !== 'search' && filters[key])) $('#filters').open = true;
   setMode(initialMode);
   try { setView(localStorage.getItem('gems.view') === 'list'); } catch {}
   updateSavedCount();
