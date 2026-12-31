@@ -2,6 +2,7 @@
 """Refresh GEMS without executing anything from discovered repositories."""
 import argparse, datetime as dt, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
+from html.parser import HTMLParser
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'data'
 CATALOG=ROOT/'site/data/games.json'
@@ -16,6 +17,7 @@ QUERIES=[
     '"made with Gemini" game in:description,readme stars:>=2',
     'topic:ai-generated topic:game stars:>=3',
 ]
+CURATED=[('JackChen-me/awesome-gpt-6.3-astra-games','GPT-6.3 Astra'),('JackChen-me/awesome-claude-opus-5.6-games','Claude Opus 5.6')]
 GENRES={'action':'Action','shooter':'Action','survival':'Action','adventure':'Adventure','simulation':'Simulation','strategy':'Strategy','racing':'Racing','rpg':'RPG','puzzle':'Puzzle','sports':'Sports','arcade':'Arcade','platformer':'Arcade'}
 # Only record AI credits when creator documentation connects a tool/model to development.
 CREDIT=re.compile(r'(?i)(?:built|made|created|developed|coded|implemented|written|programmed|generated|vibe.?coded|designed)(?:[\w\s,–—-]{0,40})?\s+(?:with|using|by|through)\s+|(?:code|coding|development|implementation)\s*[:—-]\s*')
@@ -77,6 +79,7 @@ def credits(text):
 def candidate(r,readme,previous):
     if r.get('private') or r.get('fork') or r.get('archived') or r.get('disabled'):return None
     description=clean(r.get('description'),240);name=r.get('name','');topics=r.get('topics') or []
+    build_only=bool(re.search(r'\b(?:built files|build.only|compiled build|deployment only|holds the built game)\b',description+' '+readme[:2000],re.I))
     if not re.search(r'\b(game|gaming|rpg|simulator|arcade|platformer|roguelike|racing|puzzle)\b',' '.join([name,description,*topics]),re.I):return None
     if re.search(r'\b(awesome|template|starter|toolkit|engine|framework|collection|directory|catalog|library|sdk|plugin|generator|benchmark)\b',name+' '+description,re.I):return None
     play=https(r.get('homepage'))
@@ -91,7 +94,43 @@ def candidate(r,readme,previous):
     title=clean(heading.group(1).strip('#* `') if heading else name.replace('-',' ').replace('_',' '),120)
     genre=next((label for term,label in GENRES.items() if re.search(r'\b'+term+r'\b',' '.join(topics)+' '+description,re.I)),'Other')
     old=previous.get(key(play),{})
-    return normalize({'title':title,'creator':r['owner']['login'],'description':description or 'A browser game with AI development credit in its README.','playUrl':play,'sourceUrl':r['html_url'],'evidenceUrl':r['html_url'],'models':models,'tools':tools,'genre':genre,'stars':r.get('stargazers_count',0),'license':(r.get('license') or {}).get('spdx_id',''),'addedAt':old.get('addedAt') or now()},'discovered')
+    return normalize({'title':title,'creator':r['owner']['login'],'description':description or 'A browser game with AI development credit in its README.','playUrl':play,'sourceUrl':None if build_only else r['html_url'],'evidenceUrl':r['html_url'],'models':models,'tools':tools,'genre':genre,'stars':r.get('stargazers_count',0),'license':(r.get('license') or {}).get('spdx_id',''),'addedAt':old.get('addedAt') or now()},'discovered')
+class CuratedHTML(HTMLParser):
+    """Read factual links/credits only from CC0 curated README table cells."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True);self.cells=[];self.cell=None;self.anchor=None
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=='td':self.cell=[]
+        elif tag=='a' and self.cell is not None:self.anchor=[attrs.get('href',''),'']
+    def handle_data(self,data):
+        if self.anchor is not None:self.anchor[1]+=data
+    def handle_endtag(self,tag):
+        if tag=='a' and self.anchor is not None:
+            if self.cell is not None:self.cell.append(self.anchor)
+            self.anchor=None
+        elif tag=='td' and self.cell is not None:
+            self.cells.append(self.cell);self.cell=None
+def curate(readme,repo,model,previous):
+    parser=CuratedHTML();parser.feed(readme);found={}
+    for cell in parser.cells:
+        play=next((https(u) for u,t in cell if clean(t).lower()=='play' and https(u)),None)
+        if not play or urllib.parse.urlsplit(play).hostname in {'x.com','twitter.com','youtube.com','youtu.be','github.com'}:continue
+        detail=next(((u,clean(t,120)) for u,t in cell if https(u) and 'agentplugins.pro/ai-games/' in u and clean(t) and clean(t).lower() not in ('play','prompt')),None)
+        if not detail:continue
+        link,title=detail
+        # Model lists can contain comparison experiments; only collect their explicit Play entries.
+        creator=next((clean(t,100) for u,t in cell if urllib.parse.urlsplit(u).hostname in {'x.com','twitter.com'} and clean(t) and clean(t).lower() not in ('view on x','post','original post')),None)
+        if not creator:continue
+        genre=next((label for term,label in GENRES.items() if re.search(r'\b'+term+r'\b',title,re.I)),'Other')
+        if re.search(r'\b(race|driving|driver|rally|car|kart|bike)\b',title,re.I):genre='Racing'
+        if re.search(r'\b(flight|surfing|sailing|simulator)\b',title,re.I):genre='Simulation'
+        evidence=urllib.parse.urlunsplit(urllib.parse.urlsplit(link)._replace(query='',fragment=''))
+        source=next((https(u) for u,t in cell if urllib.parse.urlsplit(u).hostname=='github.com' and clean(t).lower() in ('source','source code','github','code')),None)
+        old=previous.get(key(play),{})
+        g=normalize({'title':title,'creator':creator,'description':'Playable project credited in the AgentPlugins AI game collection.','playUrl':play,'sourceUrl':source,'evidenceUrl':evidence,'models':[model],'genre':genre,'recognition':'AgentPlugins curated selection','addedAt':old.get('addedAt') or now()},'discovered')
+        if g:found[g['id']]=g
+    return list(found.values())
 def discover(old):
     previous={g['id']:g for g in old if isinstance(g,dict) and 'id' in g};found=dict(previous);errors=0;seen=set()
     for q in QUERIES:
@@ -107,6 +146,16 @@ def discover(old):
             except urllib.error.HTTPError as e:
                 if e.code!=404:errors+=1
             except Exception as e:errors+=1;print('Candidate error:',type(e).__name__,file=sys.stderr)
+    for repo,model in CURATED:
+        try:
+            readme=api('/repos/'+repo+'/readme','application/vnd.github.raw+json')
+            entries=curate(readme,repo,model,previous)
+            if not entries:errors+=1
+            for g in entries:
+                # Prefer direct creator repository metadata over third-party curated metadata.
+                if g['id'] not in found or found[g['id']].get('recognition')=='AgentPlugins curated selection':
+                    found[g['id']]=g
+        except Exception as e:errors+=1;print('Curated source failed:',repo,type(e).__name__,file=sys.stderr)
     return list(found.values()), 'partial' if errors else 'success'
 def parse_issue(issue):
     if not str(issue.get('title','')).startswith('[Game] ') or issue.get('pull_request'):return None

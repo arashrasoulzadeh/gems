@@ -1,5 +1,5 @@
 import unittest
-from update import normalize, credits, merge, parse_issue, candidate, https
+from update import normalize, credits, merge, parse_issue, candidate, https, curate
 class TestCatalog(unittest.TestCase):
     def sample(self,**attrs):
         return {'title':'Sample','playUrl':'https://example.com/game/','evidenceUrl':'https://github.com/example/game','models':['Claude Opus 4.6'],**attrs}
@@ -19,6 +19,10 @@ class TestCatalog(unittest.TestCase):
         import json
         g=parse_issue({'number':1,'title':'[Game] Sample','body':'```json\n'+json.dumps(self.sample(featured=True))+'\n```'})
         self.assertEqual(g['issue'],1);self.assertFalse(g['featured'])
+    def test_curated(self):
+        raw='<table><tr><td><a href="https://agentplugins.pro/ai-games/gpt/flight/"><b>Island flight simulator</b></a><a href="https://x.com/maker">Maker</a><a href="https://example.com/game"><b>Play</b></a></td><td><a href="https://agentplugins.pro/ai-games/gpt/video/"><b>Video only</b></a><a href="https://x.com/maker">Maker</a></td></tr></table>'
+        g=curate(raw,'example/catalog','GPT-6.3 Astra',{})
+        self.assertEqual(len(g),1);self.assertEqual(g[0]['genre'],'Simulation');self.assertEqual(g[0]['creator'],'Maker')
     def test_candidate(self):
         r={'name':'game','id':1,'homepage':'https://example.com/game','description':'An adventure browser game built with Claude Opus 5.5','owner':{'login':'creator'},'html_url':'https://github.com/creator/game','stargazers_count':9}
         self.assertEqual(candidate(r,'# Game',{})['stars'],9)
