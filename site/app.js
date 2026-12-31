@@ -210,3 +210,42 @@ bindFilters();
 bindSubmission();
 restoreState();
 setLanguageQuery(() => serializeState(getFilters(), mode));
+
+function initFeaturedSlideshow() {
+  const stage = $('.featured-stage');
+  if (!stage) return;
+  const slides = [...stage.querySelectorAll('.featured-card')];
+  if (slides.length < 2) return;
+  const controls = stage.querySelector('.featured-controls');
+  const pause = controls.querySelector('[data-slide="pause"]');
+  let current = 0, timer, hovering = false, focused = false;
+  let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    controls.querySelector('.featured-position').textContent = (current + 1) + ' / ' + slides.length;
+    watchPreviews(slides[current]);
+  }
+  function schedule() {
+    clearInterval(timer);
+    if (!paused && !hovering && !focused && !document.hidden) timer = setInterval(() => show(current + 1), 6500);
+    pause.textContent = paused ? '▶' : 'Ⅱ';
+    pause.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+  }
+  controls.addEventListener('click', event => {
+    const action = event.target.closest('[data-slide]')?.dataset.slide;
+    if (action === 'pause') paused = !paused;
+    else if (action === 'next' || action === 'prev') show(current + (action === 'next' ? 1 : -1));
+    schedule();
+  });
+  stage.addEventListener('pointerenter', () => { hovering = true; schedule(); });
+  stage.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  stage.addEventListener('focusin', () => { focused = true; schedule(); });
+  stage.addEventListener('focusout', event => { if (!stage.contains(event.relatedTarget)) { focused = false; schedule(); } });
+  document.addEventListener('visibilitychange', schedule);
+  stage.querySelector('.featured-grid').classList.add('is-slideshow');
+  controls.hidden = false;
+  show(0);
+  schedule();
+}
+initFeaturedSlideshow();
