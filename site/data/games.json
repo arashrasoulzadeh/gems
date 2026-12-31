@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:17:02Z",
+  "updatedAt": "2026-12-31T09:19:15Z",
   "discoveryStatus": "success",
   "games": [
     {
@@ -877,6 +877,516 @@
       "stars": 0
     },
     {
+      "id": "1956.litbase.hu",
+      "title": "A Game About the 1956 Hungarian Revolution",
+      "creator": "arthur",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://1956.litbase.hu",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/1956-hungarian-revolution-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "afterlight-piscine-des-ormes.openai.chatgpt.site",
+      "title": "Afterlight, an Abandoned Pool with Real-Time Global Illumination",
+      "creator": "Thomas Ricouard",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/afterlight-abandoned-pool/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "www.spawn.co/@mattshumer/aftershock",
+      "title": "Aftershock, a Destruction Game",
+      "creator": "Matt Shumer",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://www.spawn.co/@mattshumer/aftershock",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/aftershock-destruction-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "www.astrocade.com/s/qee5ocuxdp",
+      "title": "Anime Fighting Game, First Draft",
+      "creator": "Alex Michael",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://www.astrocade.com/s/qee5OcuxDP",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/anime-fighter-first-draft/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "sandwake.apps.grok.bot",
+      "title": "Arrakeen: ride a sandworm against everyone else",
+      "creator": "Deni",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://sandwake.apps.grok.bot/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/arrakeen/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "ashen-bell-iii.tokengremlin.chatgpt.site",
+      "title": "Ashen Bell III, an Open-World Medieval RPG with Dragons",
+      "creator": "Token Gremlin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://ashen-bell-iii.tokengremlin.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/ashen-bell-iii-dragon-ride-rpg/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "RPG",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "claude.ai/artifact/ac6bh9gfmiosvpyzgj2bzy",
+      "title": "Ashes of the Bells: a Soulslike in two hours",
+      "creator": "Harukjan",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://claude.ai/artifact/Ac6BH9gFmiosVPYZGj2BZy",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/ashes-of-the-bells/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "astraboy-sky-circuit.vercel.app",
+      "title": "Astra Boy Sky Circuit",
+      "creator": "fal",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://astraboy-sky-circuit.vercel.app/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/astra-boy-sky-circuit/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "lazyluigi.github.io/baroviastra",
+      "title": "Barovia from Curse of Strahd, in a Browser",
+      "creator": "Lazy Luigy",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://lazyluigi.github.io/BaroviAstra/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/barovia-curse-of-strahd-world/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "below-the-radar.mindblown.ai",
+      "title": "Below the Radar: a dogfight in the Grand Canyon",
+      "creator": "Mindblown 🤯",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://below-the-radar.mindblown.ai/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/below-the-radar/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "flxrnc.github.io/black-ice",
+      "title": "Black Ice: follow the aurora fox",
+      "creator": "Florence",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://flxrnc.github.io/black-ice/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/black-ice/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "claude.ai/artifact/btzfezbxvxg497n3dkddu2",
+      "title": "Blackout District: a night shooter by 20 agents",
+      "creator": "Binkg",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/blackout-district/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721",
+      "title": "Boba Rising Tower, a Roblox Tower Climb",
+      "creator": "jason yeh",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/boba-rising-tower-roblox/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "forkedpush.itch.io/brrrrt-dogfight",
+      "title": "Brrrrt: a dogfight made in Godot",
+      "creator": "Fork Dev",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://forkedpush.itch.io/brrrrt-dogfight",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/brrrrt-dogfight/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "rocket.alexmichael.net",
+      "title": "Catch the Starship",
+      "creator": "Alex",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://rocket.alexmichael.net/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/starship-catch/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "costco-run-ancaster.ramonable.chatgpt.site",
+      "title": "Costco Run, a Shopping Trip at Real Prices",
+      "creator": "ramona",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://costco-run-ancaster.ramonable.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/costco-run-ancaster/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "vespers-requiem.tokengremlin.chatgpt.site",
+      "title": "Dark Fantasy RPG with a Gothic Cathedral",
+      "creator": "Token Gremlin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://vespers-requiem.tokengremlin.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/dark-fantasy-cathedral-rpg/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "RPG",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "pastagotsauce.com",
+      "title": "DeGods Multiplayer FPS in the Browser",
+      "creator": "Pasta",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://pastagotsauce.com",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/degods-multiplayer-fps/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "playduskward.com",
+      "title": "Duskward, a Browser Action Game",
+      "creator": "Mohamed Ashraf",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://playduskward.com",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/duskward-browser-vfx-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "emberfall-hollow-playtest.openai.chatgpt.site",
+      "title": "Emberfall Hollow, a Pixel Art Action RPG",
+      "creator": "Thomas Ricouard",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://emberfall-hollow-playtest.openai.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/emberfall-hollow-pixel-rpg/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "evloong.crdc95k4nj.chatgpt.site?lang=en",
+      "title": "EV-LOONG, Electric Car Racing on Seven Circuits",
+      "creator": "Li Zhen",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://evloong.crdc95k4nj.chatgpt.site/?lang=en",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/ev-loong-electric-racing/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "fallline-9zo.pages.dev",
+      "title": "Fallline, a Downhill Mountain Bike Game",
+      "creator": "BananaOfMercy",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://fallline-9zo.pages.dev/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/fallline-downhill-mtb/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "fayfa-rush.n200n.chatgpt.site",
+      "title": "Fayfa Rush, a Mountain Racing Game in Saudi Arabia",
+      "creator": "نواف | Nawaf",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://fayfa-rush.n200n.chatgpt.site",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/fayfa-rush-saudi-mountain-racing/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "mindblown.ai/games/finalissima",
+      "title": "Finalissima, a Spain vs. Argentina World Cup Final in the Browser",
+      "creator": "Mindblown 🤯",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://mindblown.ai/games/finalissima",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/finalissima-world-cup-final-soccer/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "starknightt.github.io/storm-run",
+      "title": "Fishing Boat Through a Night Storm",
+      "creator": "Prasenjit",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://starknightt.github.io/storm-run",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/fishing-boat-night-storm/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "meshy.land/g/flyboard-nova-marina-4sfeyeynrtik",
+      "title": "Flyboard: Nova Marina, Flips and Balance on a Water Jetpack",
+      "creator": "Robin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://meshy.land/g/flyboard-nova-marina-4sfeyeynrtik",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/flyboard-nova-marina-tricks/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "formula.mindblown.ai",
+      "title": "Formula Racer, Playable in a Browser",
+      "creator": "Mindblown 🤯",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://formula.mindblown.ai/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/formula-racer-browser/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "fortsembly.a-miro.com",
+      "title": "Fortsembly, a Fortnite-Style Game in Assembly",
+      "creator": "Amiro",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://fortsembly.a-miro.com/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/fortsembly-fortnite-style-assembly/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "frostline-coral.vercel.app",
+      "title": "FROSTLINE Wildrun, a Cinematic 3D Snowboarding Game",
+      "creator": "cloudberry",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://frostline-coral.vercel.app/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/frostline-wildrun-snowboarding/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "gpt-tricky.captions-9844.chatgpt.site",
+      "title": "GPT Tricky, an SSX Tricky-Style Snowboarding Game",
+      "creator": "Julian",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://gpt-tricky.captions-9844.chatgpt.site",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/gpt-tricky-ssx-style-snowboarding/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
       "id": "grand-tech-auto-sf.vercel.app",
       "title": "Grand Tech Auto: San Francisco",
       "creator": "Tanmay Kallakuri",
@@ -892,6 +1402,108 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false,
       "sourceUrl": "https://github.com/TanmayKallakuri/gta-sf"
+    },
+    {
+      "id": "gu-unchained.vercel.app",
+      "title": "GU Unchained, a Fighting Game",
+      "creator": "𝐌𝐀𝐈𝐒𝐎𝐍💀🤙",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://gu-unchained.vercel.app",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/gu-unchained-fighting-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "half-breath.kviskr.workers.dev",
+      "title": "Half Breath: one shot from a frozen ridge",
+      "creator": "Andy",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://half-breath.kviskr.workers.dev/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/half-breath/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "claude.ai/artifact/ro6tawgtzouw1ptkh7xsf2",
+      "title": "Hanami GP: racing through a woodblock print",
+      "creator": "NinjaCodex",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/hanami-gp/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "opengame.io/g/z7fcke5zr5",
+      "title": "HARROW: sci-fi survival horror in 8 chapters",
+      "creator": "Token Gremlin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://opengame.io/g/z7fcke5zr5",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/harrow/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "playertwo.plus/game/hell-yeah-knights-on-bikes",
+      "title": "Hell Yeah! Knights on Bikes, a Racing Game",
+      "creator": "The Dude",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://playertwo.plus/game/hell-yeah-knights-on-bikes",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/hell-yeah-knights-on-bikes/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "hollow-wake.tokengremlin.chatgpt.site",
+      "title": "Hollow Wake 2.0, a Sci-Fi Survival Horror Game",
+      "creator": "Token Gremlin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://hollow-wake.tokengremlin.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/hollow-wake-2-space-horror/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
     },
     {
       "id": "gamesbyai.github.io/jiggle-kings",
@@ -912,6 +1524,57 @@
       "origin": "manual",
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false
+    },
+    {
+      "id": "kurogane.constech.dev/play/start",
+      "title": "Kurogane: fight with terminal commands",
+      "creator": "Christian De Santis",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://kurogane.constech.dev/play/start/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/kurogane/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "lastdrop.tazz.games",
+      "title": "Last Drop: one more hill on an empty tank",
+      "creator": "ItsMeTazz",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://lastdrop.tazz.games/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/last-drop/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "mist-island-lighthouse.rmacus191.chatgpt.site/game",
+      "title": "Mist Island Lighthouse, a Quiet Seaside Open World",
+      "creator": "彭奕维",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/mist-island-lighthouse/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
     },
     {
       "id": "daapo.itch.io/my-dear",
@@ -935,6 +1598,261 @@
       "featured": false
     },
     {
+      "id": "gptaiacademy.com/experiments/times-square-lava",
+      "title": "New York Is Lava, Jumping Across Times Square Traffic",
+      "creator": "Diego | AI 🚀 - e/acc",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://gptaiacademy.com/experiments/times-square-lava/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/new-york-is-lava-times-square/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "rezait00.github.io/port-solana",
+      "title": "Open World Set in the Year 10,000",
+      "creator": "Rez",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://rezait00.github.io/port-solana",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/year-10000-open-world/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "shuto-edenfall.tokengremlin.chatgpt.site",
+      "title": "Open-World Racing Game Turned Cyberpunk",
+      "creator": "Token Gremlin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "racing.sideprojects.fun",
+      "title": "Open-World Racing on Dubai Roads",
+      "creator": "Anurag Bhagsain",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://racing.sideprojects.fun",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/dubai-open-world-racing/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "overslop.nathanschroeder.dev",
+      "title": "Overslop, a Roguelike FPS",
+      "creator": "Nathan Schroeder",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://overslop.nathanschroeder.dev",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/overslop-roguelike-fps/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "parallax.dannylimanseta.com",
+      "title": "Parallax, a First-Person Parkour Game",
+      "creator": "Danny Limanseta",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://parallax.dannylimanseta.com/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/parallax-first-person-parkour/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "blacktide.ododo1981.chatgpt.site",
+      "title": "Pirate Ship Cannon Battle",
+      "creator": "あかくま屋",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://blacktide.ododo1981.chatgpt.site",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/pirate-ship-cannon-battle-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "pocketatlas.vercel.app/play",
+      "title": "Pocket Atlas: Countries as Pool Tables",
+      "creator": "Harvey",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://pocketatlas.vercel.app/play",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/countries-as-pool-tables/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "playpocketqb.com",
+      "title": "Pocket QB, a Football Drive Game",
+      "creator": "Alex Britton",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://playpocketqb.com/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/pocket-qb-football-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "rain-stage-viii.dsaroha231.workers.dev",
+      "title": "Rain Stage VIII: a dirt bike rally in the wet",
+      "creator": "Dhruv Saroha",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://rain-stage-viii.dsaroha231.workers.dev/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/rain-stage-viii/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "rallybenchbymatthewabides.xyz",
+      "title": "RallyBench: one wet rally stage",
+      "creator": "Matthew",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://rallybenchbymatthewabides.xyz/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/rallybench-trollvei-84/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "lazyluigi.github.io/rubcraft",
+      "title": "Rubcraft, a Prettier Minecraft-Style Game",
+      "creator": "Lazy Luigy",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://lazyluigi.github.io/Rubcraft/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/rubcraft-prettier-minecraft/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "ruhrside.com",
+      "title": "Ruhrside: a German hometown as an open world",
+      "creator": "Felix Rieseberg",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://ruhrside.com/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/ruhrside/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "runway-26-hornet.jlo357628.chatgpt.site",
+      "title": "Runway 26, an F/A-18 Hornet Flight Simulator in the Browser",
+      "creator": "dumpling.sol",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://runway-26-hornet.jlo357628.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/runway-26-hornet-flight-sim/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Simulation",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "sites.uravation.com/shibuya-afterglow",
+      "title": "Shibuya Open-World Driving Game",
+      "creator": "すぐる | ChatGPTガチ勢 𝕏",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://sites.uravation.com/shibuya-afterglow/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/shibuya-open-world-driving-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
       "id": "korusagi.itch.io/shoreshot",
       "title": "Shoreshot",
       "creator": "Korusagi",
@@ -953,6 +1871,516 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false,
       "recognition": "#7 Overall, Jamference Hack 2"
+    },
+    {
+      "id": "sael.net/siege",
+      "title": "Siege, 10,000 Soldiers in One HTML File",
+      "creator": "Ryan Sael",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://sael.net/siege",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/siege-10000-soldiers-one-html/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "games.melihkarakelle.com/silentkiller",
+      "title": "Silent Killer: command a WWII submarine",
+      "creator": "Melih Karakelle",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://games.melihkarakelle.com/silentkiller/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/silent-killer/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "skybound.apps.grok.bot",
+      "title": "Skybound, a Flight Game Over Floating Islands",
+      "creator": "agim𓍯",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://skybound.apps.grok.bot/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/skybound-floating-islands-flight/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Simulation",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "millzach.github.io/skybreak",
+      "title": "Skybreak, a Dragon Ball Z–Style Fighting Game",
+      "creator": "Zach",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://millzach.github.io/skybreak/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/skybreak-dbz-style-fighting-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "games.tslop.org/slopwater",
+      "title": "Slopwater, an Underwater Exploration Game",
+      "creator": "Theo - t3.gg",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://games.tslop.org/slopwater/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/slopwater-underwater-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "games.tslop.org/slopwater-opus",
+      "title": "Slopwater: a tiny submarine among giants",
+      "creator": "Theo - t3.gg",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://games.tslop.org/slopwater-opus/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/slopwater/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "slop.cc/smoov",
+      "title": "Smoov, a Mining Town Life Sim",
+      "creator": "bone",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://slop.cc/smoov",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/smoov-mining-town-life-sim/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "bonjour-high.vercel.app",
+      "title": "Snowboarding Down Montreal",
+      "creator": "Kris Lachance",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://bonjour-high.vercel.app",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/montreal-snowboarding-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "claude.ai/artifact/rcbnu7bwzvefy3dleryxsz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+      "title": "Snowbody: snowboarding with your whole body",
+      "creator": "Max Leiter",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/snowbody/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "swingverse.app",
+      "title": "Spider-Man Game in the Spider-Verse Style",
+      "creator": "Jake Fitzgerald",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://swingverse.app",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/spider-verse-style-spider-man-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html",
+      "title": "Standing Rain: an FPS where you can stop the storm",
+      "creator": "Rez",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/standing-rain/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "kevintngo.github.io/starglade-astra",
+      "title": "Starglade, a Browser Battle Arena Game",
+      "creator": "Kevin Ngo",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://kevintngo.github.io/starglade-astra/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/starglade-browser-battle-arena/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "storm-passage.pages.dev",
+      "title": "Storm Passage, a Boat Game in a Storm",
+      "creator": "goldtooth.exe",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://storm-passage.pages.dev",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/storm-passage-storm-boat-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "strada-passo-sera.lexn8.chatgpt.site",
+      "title": "Strada Passo Sera, a Mountain Pass Driving Game",
+      "creator": "Leon Lin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://strada-passo-sera.lexn8.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/strada-passo-sera-driving-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "sudestada.firt.chatgpt.site",
+      "title": "SUDESTADA, an FPS Set in Buenos Aires",
+      "creator": "Maximiliano Firtman",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://sudestada.firt.chatgpt.site/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/sudestada-buenos-aires-fps/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "nim442.github.io/cdmx-eagle",
+      "title": "Tenochtitlan, an Eagle Flight Over the Aztec City",
+      "creator": "nim",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://nim442.github.io/cdmx-eagle/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/tenochtitlan-eagle-flight-webgpu/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Simulation",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "bubbbly.com/404",
+      "title": "The dino who lives on a 404 page",
+      "creator": "Ann Nguyen",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://bubbbly.com/404",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/the-dino-on-the-404-page/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "gptaiacademy.com/experiments/the-last-flight",
+      "title": "The Last Flight, Landing an Airliner After Its Engine Explodes",
+      "creator": "Diego | AI 🚀 - e/acc",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://gptaiacademy.com/experiments/the-last-flight/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/last-flight-emergency-landing/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Simulation",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "patch.gg/blendi/the-wandering-house",
+      "title": "The Wandering House, Inspired by Howl's Moving Castle",
+      "creator": "Blendi",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://patch.gg/blendi/the-wandering-house",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/wandering-house-howls-moving-castle/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "claude.ai/artifact/7oqt7kpfxbzunrzilsjq9c",
+      "title": "Thirty Floors Up: a paper plane over Manhattan",
+      "creator": "Daniel",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://claude.ai/artifact/7oqt7kpFXbzUNrziLSJQ9C",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/thirty-floors-up/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "play-times-table.netlify.app",
+      "title": "Times Table: 34 games through history",
+      "creator": "Ethan Mollick",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://play-times-table.netlify.app/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/times-table/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "www.roblox.com/games/103428066114188/tokyo-showcase",
+      "title": "Tokyo Showcase, Built in Roblox",
+      "creator": "rplz🐋",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://www.roblox.com/games/103428066114188/Tokyo-Showcase",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/tokyo-showcase-roblox/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "loktar00.github.io/llm-test-pages/iso-dungeon-opus56",
+      "title": "Torchlight Depths: a dungeon by torchlight",
+      "creator": "Loktar 🇺🇸",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/torchlight-depths/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "undertow.anshu.dev",
+      "title": "Undertow, a Browser Game Matched to AI Cutscenes",
+      "creator": "Anshu",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://undertow.anshu.dev",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/undertow-cinematic-browser-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "vesperborn.vercel.app",
+      "title": "Vesperborn, a Warframe-Style Action Game",
+      "creator": "Avid",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://vesperborn.vercel.app/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/vesperborn-warframe-style-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "bike.daracloud.uk",
+      "title": "WebGPU Biking Game, Restyled by Astra",
+      "creator": "Dara A.",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://bike.daracloud.uk",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/webgpu-biking-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "whisperwood-travelers.nano-live2d-studio.workers.dev",
+      "title": "Whisperwood Travelers, an Octopath-Style HD-2D Pixel RPG",
+      "creator": "睿奇Re7",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://whisperwood-travelers.nano-live2d-studio.workers.dev/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/whisperwood-travelers-hd2d-rpg/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "RPG",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "wreckchair.vercel.app",
+      "title": "Wreckchair: demolition derby in wheelchairs",
+      "creator": "Robin Witzner",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://wreckchair.vercel.app/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/wreckchair/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "wrongwaychicken.ohscene.com",
+      "title": "Wrong Way Chicken: a hen on the motorway",
+      "creator": "nick can't code",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://wrongwaychicken.ohscene.com/",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/wrong-way-chicken/",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:15Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
+    },
+    {
+      "id": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
+      "title": "Zombie City in a Storm, Playable in a Browser",
+      "creator": "Token Gremlin",
+      "description": "Playable project credited in the AgentPlugins AI game collection.",
+      "playUrl": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site",
+      "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/zombie-city-storm-browser-game/",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:19:14Z",
+      "featured": false,
+      "recognition": "AgentPlugins curated selection"
     }
   ]
 }
