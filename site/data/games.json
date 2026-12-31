@@ -1,6 +1,6 @@
 {
-  "updatedAt": null,
-  "discoveryStatus": "not-run",
+  "updatedAt": "2026-12-31T09:14:16Z",
+  "discoveryStatus": "success",
   "games": [
     {
       "id": "yarn.ynot.games",
@@ -67,6 +67,478 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": true,
       "recognition": "#1 Fun, Jamference Hack 2"
+    },
+    {
+      "id": "medkit-app.vercel.app",
+      "title": "medkit",
+      "creator": "bedriyan",
+      "description": "A voice-first AI patient simulator bringing the future of medical education to your browser, built with Claude Opus 4.7.",
+      "playUrl": "https://medkit-app.vercel.app/",
+      "evidenceUrl": "https://github.com/bedriyan/medkit-app",
+      "models": [
+        "Claude Opus 4.7"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:53Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/bedriyan/medkit-app",
+      "stars": 339
+    },
+    {
+      "id": "sakura.billpwchan.art",
+      "title": "sakura fantasy",
+      "creator": "billpwchan",
+      "description": "A boat journey through a Japanese river valley, in four seasons and at any hour, rendered live in the browser with three.js.",
+      "playUrl": "https://sakura.billpwchan.art/",
+      "evidenceUrl": "https://github.com/billpwchan/sakura-fantasy",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:38Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/billpwchan/sakura-fantasy",
+      "license": "MIT",
+      "stars": 177
+    },
+    {
+      "id": "infinite-pokemon-blond.vercel.app",
+      "title": "Infinite Pokémon",
+      "creator": "Shellishack",
+      "description": "A Pokémon-style adventure built with Codex, featuring AI-generated maps, NPCs, branching saves, and multiplayer. The adventure never ends.",
+      "playUrl": "https://infinite-pokemon-blond.vercel.app/",
+      "evidenceUrl": "https://github.com/Shellishack/infinite-pokemon",
+      "models": [
+        "Model unspecified"
+      ],
+      "tools": [
+        "Codex"
+      ],
+      "genre": "Adventure",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:04Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/Shellishack/infinite-pokemon",
+      "license": "MIT",
+      "stars": 147
+    },
+    {
+      "id": "jbang2004.github.io/long-wind",
+      "title": "长风 · Long Wind",
+      "creator": "jbang2004",
+      "description": "长风 Long Wind — a real-time wuxia action game in the browser (three.js). Every line of code written by Claude Opus 5.5; the first playable version in about a day.",
+      "playUrl": "https://jbang2004.github.io/long-wind/",
+      "evidenceUrl": "https://github.com/jbang2004/long-wind",
+      "models": [
+        "Claude Opus 5.5"
+      ],
+      "tools": [],
+      "genre": "Action",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:14Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/jbang2004/long-wind",
+      "license": "NOASSERTION",
+      "stars": 137
+    },
+    {
+      "id": "zenith.billpwchan.art",
+      "title": "霓虹天頂 · Neon Zenith",
+      "creator": "billpwchan",
+      "description": "霓虹天頂 — a rain-soaked vertical cyberpunk city you can fly through in the browser. three.js WebGPU + TSL, a Blender-baked Hong Kong night market, procedural megacity, time trials.",
+      "playUrl": "https://zenith.billpwchan.art/",
+      "evidenceUrl": "https://github.com/billpwchan/neon-zenith",
+      "models": [
+        "Claude (version unspecified)",
+        "Claude Opus 5.5"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:39Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/billpwchan/neon-zenith",
+      "license": "MIT",
+      "stars": 92
+    },
+    {
+      "id": "tokyo-subway-sim-13r.virtualreality602693.chatgpt.site",
+      "title": "Tokyo Subway Simulator",
+      "creator": "oneplus7profan-jpg",
+      "description": "Ride or drive all 13 Tokyo subway lines in your browser. Unofficial Three.js simulator with fictional railway brands and real geographic data.",
+      "playUrl": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/",
+      "evidenceUrl": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
+      "models": [
+        "Model unspecified"
+      ],
+      "tools": [
+        "Codex"
+      ],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:04Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
+      "license": "MIT",
+      "stars": 52
+    },
+    {
+      "id": "andyhuo520.github.io/grandma-gta",
+      "title": "老奶奶 GTA · 阿嬤俠盜：田庄大亂鬥",
+      "creator": "andyhuo520",
+      "description": "老奶奶 GTA · 阿嬤俠盜 — a browser-playable rural-Taiwan open world starring a 72-year-old grandma. 3D by Tripo, code by Claude Code, rendered with Three.js.",
+      "playUrl": "https://andyhuo520.github.io/grandma-gta/",
+      "evidenceUrl": "https://github.com/andyhuo520/grandma-gta",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:39Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/andyhuo520/grandma-gta",
+      "license": "NOASSERTION",
+      "stars": 27
+    },
+    {
+      "id": "bridge-mind.github.io/apex-formula",
+      "title": "APEX FORMULA",
+      "creator": "bridge-mind",
+      "description": "APEX FORMULA — open-source Formula 1 racing game for the browser. Three.js, 100% procedural assets, 120 Hz vehicle physics, AI racecraft, full race weekend. Built by Claude Fable 5.1 and ten sub-agents.",
+      "playUrl": "https://bridge-mind.github.io/apex-formula/",
+      "evidenceUrl": "https://github.com/bridge-mind/apex-formula",
+      "models": [
+        "Claude Fable 5.1"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:15Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/bridge-mind/apex-formula",
+      "license": "MIT",
+      "stars": 15
+    },
+    {
+      "id": "starknightt.github.io/mountain-king",
+      "title": "Mountain King",
+      "creator": "StarKnightt",
+      "description": "a mountain wakes up and fights you. play it in your browser. all code, no 3d models, no animation files, no sound files. made with claude code",
+      "playUrl": "https://starknightt.github.io/mountain-king/",
+      "evidenceUrl": "https://github.com/StarKnightt/mountain-king",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:39Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/StarKnightt/mountain-king",
+      "license": "MIT",
+      "stars": 10
+    },
+    {
+      "id": "star-crusade.netlify.app",
+      "title": "Star Crusade 🚀",
+      "creator": "markets",
+      "description": "🕹️ A retro arcade game in plain JavaScript",
+      "playUrl": "https://star-crusade.netlify.app",
+      "evidenceUrl": "https://github.com/markets/star-crusade",
+      "models": [
+        "Model unspecified"
+      ],
+      "tools": [
+        "ChatGPT"
+      ],
+      "genre": "Arcade",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:44Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/markets/star-crusade",
+      "stars": 9
+    },
+    {
+      "id": "flight-sim-sandy.vercel.app",
+      "title": "Fable Flight — browser flight trainer",
+      "creator": "Arnie016",
+      "description": "Single-file browser flight trainer: voice instructor, scored circuits, procedural terrain, night flying, practice failures. Three.js, no assets, deterministic testing. Fly it: arnie016.github.io/flight-simulator-fable5",
+      "playUrl": "https://flight-sim-sandy.vercel.app",
+      "evidenceUrl": "https://github.com/Arnie016/flight-simulator-fable5",
+      "models": [
+        "GPT-5.6"
+      ],
+      "tools": [
+        "Codex"
+      ],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:05Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/Arnie016/flight-simulator-fable5",
+      "stars": 8
+    },
+    {
+      "id": "kekel87.github.io/pokemon-tactics",
+      "title": "Pokemon Tactics",
+      "creator": "kekel87",
+      "description": "A tactical combat game on an isometric grid, fusing Pokemon and Final Fantasy Tactics, built in TypeScript with AI agents.",
+      "playUrl": "https://kekel87.github.io/pokemon-tactics/",
+      "evidenceUrl": "https://github.com/kekel87/pokemon-tactics",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Strategy",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:40Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/kekel87/pokemon-tactics",
+      "license": "NOASSERTION",
+      "stars": 8
+    },
+    {
+      "id": "starknightt.github.io/coast-run",
+      "title": "Coast Run",
+      "creator": "StarKnightt",
+      "description": "a red supercar down a cliff road, through a seaside town, to the lighthouse at sunset. drive it in your browser. made with claude code",
+      "playUrl": "https://starknightt.github.io/coast-run/",
+      "evidenceUrl": "https://github.com/StarKnightt/coast-run",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Racing",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:40Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/StarKnightt/coast-run",
+      "license": "MIT",
+      "stars": 6
+    },
+    {
+      "id": "osdos.tv",
+      "title": "OSD/OS",
+      "creator": "mehmetraif",
+      "description": "A VCR-style smart TV experience for CRTs: films, streams and arcade games with high scores, RetroAchievements and netplay. Built for TVs and JAMMA cabinets, running on Raspberry Pi, macOS, Windows, Linux, FreeBSD and OpenBSD.",
+      "playUrl": "https://osdos.tv/",
+      "evidenceUrl": "https://github.com/mehmetraif/OSD-OS",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [
+        "ChatGPT"
+      ],
+      "genre": "Arcade",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:59Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/mehmetraif/OSD-OS",
+      "license": "GPL-3.0",
+      "stars": 6
+    },
+    {
+      "id": "starknightt.github.io/sky-whale",
+      "title": "Sky Whale",
+      "creator": "StarKnightt",
+      "description": "a whale swimming through the sky over a seaside town at golden hour. fly around it in your browser. made with claude code",
+      "playUrl": "https://starknightt.github.io/sky-whale/",
+      "evidenceUrl": "https://github.com/StarKnightt/sky-whale",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:40Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/StarKnightt/sky-whale",
+      "license": "MIT",
+      "stars": 6
+    },
+    {
+      "id": "ammosu.github.io/aurelia-isle-of-light",
+      "title": "Aurelia · Isle of Light",
+      "creator": "ammosu",
+      "description": "A procedural Three.js island exploration game, built from an empty folder by an AI coding agent (GPT-6.3 Astra). No external assets.",
+      "playUrl": "https://ammosu.github.io/aurelia-isle-of-light/",
+      "evidenceUrl": "https://github.com/ammosu/aurelia-isle-of-light",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:41Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/ammosu/aurelia-isle-of-light",
+      "license": "MIT",
+      "stars": 5
+    },
+    {
+      "id": "gtausterity.vercel.app",
+      "title": "Grand Theft Austerity: Open World",
+      "creator": "alexdevmotion",
+      "description": "Play at https://gtausterity.vercel.app - third-person open-world Bucharest satire, evolved from Grand Theft Austerity.",
+      "playUrl": "https://gtausterity.vercel.app",
+      "evidenceUrl": "https://github.com/alexdevmotion/grand-theft-austerity-open-world",
+      "models": [
+        "GPT-5.6 sol"
+      ],
+      "tools": [
+        "Codex"
+      ],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:07Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/alexdevmotion/grand-theft-austerity-open-world",
+      "license": "MIT",
+      "stars": 5
+    },
+    {
+      "id": "datoway.github.io/theterminal",
+      "title": "TheTerminal",
+      "creator": "Datoway",
+      "description": "A live 3D container-terminal operations game",
+      "playUrl": "https://datoway.github.io/TheTerminal/",
+      "evidenceUrl": "https://github.com/Datoway/TheTerminal",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Strategy",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:46Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/Datoway/TheTerminal",
+      "license": "MIT",
+      "stars": 4
+    },
+    {
+      "id": "tire-money.vercel.app",
+      "title": "TIRE MONEY",
+      "creator": "DanteboIz420",
+      "description": "A comic-book drift game with ridiculous smoke. Made by Claude Opus 5.6, playable in your browser.",
+      "playUrl": "https://tire-money.vercel.app",
+      "evidenceUrl": "https://github.com/DanteboIz420/tire-money",
+      "models": [
+        "Claude Opus 5.6"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:41Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/DanteboIz420/tire-money",
+      "license": "MIT",
+      "stars": 4
+    },
+    {
+      "id": "grand-theft-austerity.vercel.app",
+      "title": "⚠️ Deprecated: original hackathon version",
+      "creator": "alexdevmotion",
+      "description": "Deprecated AI Game Jam original. Continued as Grand Theft Austerity: Open World.",
+      "playUrl": "https://grand-theft-austerity.vercel.app/",
+      "evidenceUrl": "https://github.com/alexdevmotion/grand-theft-austerity",
+      "models": [
+        "GPT-5.6 sol"
+      ],
+      "tools": [
+        "Codex"
+      ],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:07Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/alexdevmotion/grand-theft-austerity",
+      "license": "MIT",
+      "stars": 4
+    },
+    {
+      "id": "haldane4.denisbondare.com",
+      "title": "HALDANE-4",
+      "creator": "denisbondare",
+      "description": "A procedural ASCII horror game about the depths of the Southern Ocean",
+      "playUrl": "https://haldane4.denisbondare.com",
+      "evidenceUrl": "https://github.com/denisbondare/haldane-4",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [
+        "Cursor"
+      ],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:46Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/denisbondare/haldane-4",
+      "license": "NOASSERTION",
+      "stars": 3
+    },
+    {
+      "id": "starknightt.github.io/nine-lives-home",
+      "title": "Nine Lives Home",
+      "creator": "StarKnightt",
+      "description": "a cat gets left behind on moving day and walks all the way home. play it in your browser. every pixel and every sound is code. made with claude code",
+      "playUrl": "https://starknightt.github.io/nine-lives-home/",
+      "evidenceUrl": "https://github.com/StarKnightt/nine-lives-home",
+      "models": [
+        "Claude (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Arcade",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:13:41Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/StarKnightt/nine-lives-home",
+      "license": "MIT",
+      "stars": 3
+    },
+    {
+      "id": "maxims.top/gems",
+      "title": "Gem Swap",
+      "creator": "msveshnikov",
+      "description": "Gem Swap — sparkling match-3 puzzle made in Godot 4 (web, Android, Windows)",
+      "playUrl": "https://maxims.top/gems/",
+      "evidenceUrl": "https://github.com/msveshnikov/gem-swap",
+      "models": [
+        "Model unspecified"
+      ],
+      "tools": [
+        "ChatGPT"
+      ],
+      "genre": "Puzzle",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:02Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/msveshnikov/gem-swap",
+      "stars": 2
+    },
+    {
+      "id": "pabot.org/kipina",
+      "title": "Kipinä",
+      "creator": "mkorpela",
+      "description": "A comic-book metroidvania in the browser: a small robot fox, a dark ship, a very late letter. Rules in the Blood programming language, compiled to WebAssembly. Built with Claude Code.",
+      "playUrl": "https://pabot.org/kipina/",
+      "evidenceUrl": "https://github.com/mkorpela/kipina",
+      "models": [
+        "Claude (version unspecified)",
+        "Gemini (version unspecified)"
+      ],
+      "tools": [],
+      "genre": "Other",
+      "origin": "discovered",
+      "addedAt": "2026-12-31T09:14:13Z",
+      "featured": false,
+      "sourceUrl": "https://github.com/mkorpela/kipina",
+      "license": "MIT",
+      "stars": 2
     },
     {
       "id": "turn-and-burn.p1x.in",
