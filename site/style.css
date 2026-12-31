@@ -1322,3 +1322,9 @@ select.sort-select,.filterbar > .select2-container .select2-selection {min-heigh
   .select2-results__option {padding:11px 10px;}
 }
 @media(max-width:350px) {.language-menu {flex-basis:89px;}.language-menu .select2-selection__rendered {padding-inline:7px 25px!important;}}
+
+/* Keep enhanced native controls out of pointer hit testing and layout. */
+select.select2-hidden-accessible {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;pointer-events:none!important;}
+.games {padding-block-start:16px;}
+.section-heading {margin-bottom:12px;}
+.section-heading h2 {font-size:clamp(24px,3vw,34px);}
