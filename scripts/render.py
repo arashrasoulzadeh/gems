@@ -111,8 +111,7 @@ def options(values, *, show_counts=True, lang="en"):
 def multi_options(values, field, lang):
     counts = Counter(values)
     return "".join(
-        f'<label class="multi-option"><input type="checkbox" data-multi="{field}" value="{esc(value)}">'
-        f'<span>{tx(value, lang)} ({number(count, lang)})</span></label>'
+        f'<option value="{esc(value)}">{tx(value, lang)} ({number(count, lang)})</option>'
         for value, count in sorted(counts.items(), key=lambda pair: (-pair[1], pair[0].casefold()))
     )
 
@@ -253,7 +252,7 @@ def card(game, lang="en"):
 
 
 def page_shell(title, description, canonical, stylesheet, body, *,
-               extra_head="", home="../../", lang="en", route="", asset_prefix="../../"):
+               extra_head="", home="../../", lang="en", route="", asset_prefix="../../", controls=""):
     return f"""<!doctype html>
 <html lang="{lang}" dir="{LANGUAGES[lang][1]}">
 <head>
@@ -275,11 +274,12 @@ def page_shell(title, description, canonical, stylesheet, body, *,
     <a class="brand" href="{home}"><span class="brand-gem" aria-hidden="true">◆</span> GEMS<span class="brand-dot">.</span></a>
     <div class="footer-links"><a href="https://meetarash.ir/">{tx('By Arash Rasoulzadeh', lang)}</a><a href="{esc(SPONSOR)}" lang="fa">تخفیف‌بازار ↗</a></div>
   </div></footer>
+  {f'<script type="module" src="{asset_prefix}{controls}"></script>' if controls else ""}
 </body>
 </html>"""
 
 
-def detail_page(game, css, lang="en"):
+def detail_page(game, css, lang="en", controls=""):
     description = localized_description(game, lang) or tr("A playable AI-built game.", lang)
     models = ", ".join(tr(model, lang) for model in game["models"]) or tr("Unspecified", lang)
     rows = [
@@ -341,7 +341,7 @@ def detail_page(game, css, lang="en"):
         {link(tr('Related repository', lang), game.get('repoUrl') if not game.get('sourceUrl') else None, 'btn secondary')}
         {link(tr('AI credit ↗', lang), game['evidenceUrl'], 'btn secondary')}
         <a href="index.md" class="btn secondary">{tx('Markdown (.md)', lang)}</a></div>
-      <dl>{rowhtml}</dl>{preview(game, cls='detail-image', lang=lang)}{credit}
+      {preview(game, cls='detail-image', lang=lang)}{credit}<dl>{rowhtml}</dl>
       {original_html}
       <p class="credit">{tx("GitHub counts refer to the linked repository, which may contain multiple games. Model claims are attributed to the cited sources, not independently benchmarked.", lang)}</p>
     </main>"""
@@ -351,11 +351,11 @@ def detail_page(game, css, lang="en"):
         f'{description} {tr("AI model", lang)}: {models}. {tr("Play online and explore source information.", lang)}',
         absolute(game, lang), asset_prefix + css, body,
         extra_head=og + jsonld(game_schema(game, lang)), lang=lang, route=path(game),
-        asset_prefix=asset_prefix,
+        asset_prefix=asset_prefix, controls=controls,
     )
 
 
-def directory_page(games, css, lang="en"):
+def directory_page(games, css, lang="en", controls=""):
     items = "".join(
         f'<li><a href="../{path(game)}" dir="auto">{esc(game["title"])}</a>'
         f'<span dir="auto">{tx(game["creator"], lang)} · {esc(", ".join(tr(model, lang) for model in game["models"]))}</span></li>'
@@ -371,11 +371,11 @@ def directory_page(games, css, lang="en"):
         tr("All AI games", lang) + " | GEMS", tr("Complete directory of playable AI-built games.", lang),
         locale_url(lang, "all/"), asset_prefix + css, body,
         extra_head=jsonld(collection_schema(games, url=locale_url(lang, "all/"), lang=lang)),
-        home="../", lang=lang, route="all/", asset_prefix=asset_prefix,
+        home="../", lang=lang, route="all/", asset_prefix=asset_prefix, controls=controls,
     )
 
 
-def showcase_page(groups, games, css, lang="en"):
+def showcase_page(groups, games, css, lang="en", controls=""):
     lookup = {g["id"]: g for g in games}
     sections = []
     for group in groups:
@@ -395,4 +395,4 @@ def showcase_page(groups, games, css, lang="en"):
         sections.append(f'<section class="showcase-section"><h2>{link(group["title"], group["url"])}</h2><div class="showcase-grid">{"".join(cards)}</div></section>')
     body = f'<main class="wrap detail-main"><a class="back" href="../#games">{tx("← Back to gallery", lang)}</a><h1>{tx("Video showcases", lang)}</h1><p>{tx("Games and prototypes from curated videos. Some were not publicly released; only verified play links enter the playable catalog.", lang)}</p><a class="btn secondary" href="index.md">{tx("Markdown (.md)", lang)}</a>{"".join(sections)}</main>'
     prefix = "../" if lang == "en" else "../../"
-    return page_shell(tr("Video showcases", lang) + " | GEMS", tr("Games and prototypes from curated videos. Some were not publicly released; only verified play links enter the playable catalog.", lang), locale_url(lang, "showcase/"), prefix + css, body, home="../", lang=lang, route="showcase/", asset_prefix=prefix)
+    return page_shell(tr("Video showcases", lang) + " | GEMS", tr("Games and prototypes from curated videos. Some were not publicly released; only verified play links enter the playable catalog.", lang), locale_url(lang, "showcase/"), prefix + css, body, home="../", lang=lang, route="showcase/", asset_prefix=prefix, controls=controls)

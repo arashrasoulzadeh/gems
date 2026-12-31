@@ -20,15 +20,3 @@ export function t(key, values = {}) {
 const formatter = new Intl.NumberFormat(locale);
 export const num = value => formatter.format(value);
 
-export function bindLanguageLinks(getSearch) {
-  for (const link of document.querySelectorAll('[data-language]')) {
-    link.addEventListener('click', event => {
-      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      const target = new URL(link.href);
-      target.search = getSearch();
-      target.hash = location.hash;
-      location.assign(target);
-    });
-  }
-}

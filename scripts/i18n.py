@@ -63,17 +63,19 @@ def hreflang(route=""):
 
 
 def language_menu(lang, route=""):
-    current = LANGUAGES[lang][0]
     choices = "".join(
-        f'<a href="{locale_url(code, route)}" lang="{code}" dir="{direction}" '
-        f'data-language="{code}"{" aria-current=\"page\"" if code == lang else ""}>{esc(name)}</a>'
+        f'<option value="{locale_url(code, route)}" lang="{code}" dir="{direction}"'
+        f'{" selected" if code == lang else ""}>{esc(name)}</option>'
+        for code, (name, direction) in LANGUAGES.items()
+    )
+    links = "".join(
+        f'<a href="{locale_url(code, route)}" lang="{code}" dir="{direction}">{esc(name)}</a> '
         for code, (name, direction) in LANGUAGES.items()
     )
     return (
-        f'<details class="language-menu"><summary class="btn secondary" aria-label="{tx("Language", lang)}">'
-        f'<span aria-hidden="true">◎</span> <span>{esc(current)}</span>'
-        f'<span class="language-chevron" aria-hidden="true">⌄</span></summary>'
-        f'<div class="language-options">{choices}</div></details>'
+        f'<div class="language-menu"><select id="language-select" aria-label="{tx("Language", lang)}" '
+        f'data-language-picker>{choices}</select>'
+        f'<noscript><div class="language-fallback">{links}</div></noscript></div>'
     )
 
 

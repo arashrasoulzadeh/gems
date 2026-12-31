@@ -17,6 +17,22 @@ page.on('request', request => {
 });
 page.on('pageerror', error => errors.push(String(error)));
 
+async function waitForSelect2() {
+  await page.locator('html[data-select2="ready"]').waitFor({timeout:30_000});
+  assert.equal(await page.locator('select.select2-hidden-accessible').count(), await page.locator('select').count());
+}
+async function chooseSingle(selector, query, text) {
+  await page.locator(selector + ' + .select2 .select2-selection').click();
+  await page.locator('.select2-container--open .select2-search--dropdown input').fill(query);
+  await page.locator('.select2-results__option').filter({hasText:text}).first().click();
+}
+async function chooseMultiple(selector, query, text) {
+  const widget = page.locator(selector + ' + .select2');
+  const input = widget.locator('input.select2-search__field');
+  await input.click();
+  await input.fill(query);
+  await page.locator('.select2-results__option').filter({hasText:text}).first().click();
+}
 async function waitForResults() {
   await page.waitForFunction(() => !document.querySelector('#grid').hasAttribute('aria-busy'));
 }
@@ -27,6 +43,8 @@ try {
   await page.locator('#grid .card').first().waitFor();
   assert.equal(await page.locator('#grid .card').count(), 12);
   assert.equal(catalogRequests.length, 0, 'initial HTML must not download the browser index');
+  await waitForSelect2();
+  assert.equal(await page.evaluate(() => Boolean(window.jQuery?.fn?.select2)), true);
   const expectedTotal = Number((await page.locator('#total').innerText()).replace(/,/g,''));
   assert.ok(expectedTotal >= 467);
   const firstId = await page.locator('#grid .card').first().getAttribute('data-entry-id');
@@ -52,28 +70,53 @@ try {
 
   await page.locator('#reset').click();
   await waitForResults();
-  await page.locator('.multi-filter:has(#technology) summary').click();
-  await page.locator('input[data-multi="technology"][value="Three.js"]').check();
+  await chooseSingle('#model', 'Claude', 'Claude');
+  await page.waitForFunction(() => new URLSearchParams(location.search).has('model'));
   await waitForResults();
-  assert.match(page.url(), /technology=Three.js/);
-  await page.locator('.multi-filter:has(#company) summary').click();
-  await page.locator('input[data-multi="company"][value="OpenAI · GPT"]').check();
-  await waitForResults();
-  assert.match(page.url(), /company=/);
-  assert.ok(await page.locator('#grid .card').count() > 0);
   await page.locator('#reset').click();
   await waitForResults();
-  assert.equal(await page.locator('input[data-multi="technology"]:checked').count(), 0);
 
+  await chooseMultiple('#technology','Three.js','Three.js');
+  await page.waitForFunction(() => new URLSearchParams(location.search).get('technology') === 'Three.js');
+  await chooseMultiple('#technology','WebGPU','WebGPU');
+  await page.waitForFunction(() => new URLSearchParams(location.search).get('technology')?.includes('WebGPU'));
+  assert.equal(await page.locator('#technology + .select2 .select2-selection__choice').count(),2);
+  await page.keyboard.press('Escape');
+  await chooseMultiple('#company','OpenAI','OpenAI');
+  await page.waitForFunction(() => new URLSearchParams(location.search).has('company'));
+  await page.keyboard.press('Escape');
+  await waitForResults();
+  assert.ok(await page.locator('#grid .card').count() > 0);
+  const shared = page.url();
+  await page.reload({waitUntil:'domcontentloaded'});
+  await waitForSelect2();
+  await waitForResults();
+  assert.equal(await page.locator('#technology + .select2 .select2-selection__choice').count(),2);
+  assert.equal(await page.locator('#company + .select2 .select2-selection__choice').count(),1);
+  assert.equal(page.url(),shared);
+  await page.locator('#technology + .select2 .select2-selection__choice__remove').first().click();
+  await waitForResults();
+  await page.waitForFunction(() => document.querySelector('#technology').selectedOptions.length === 1);
   await page.locator('#reset').click();
   await waitForResults();
-  await page.locator('#forks').selectOption('10');
-  await page.locator('#sort').selectOption('forks');
+  assert.equal(await page.locator('#technology option:checked').count(), 0);
+  assert.equal(await page.locator('#technology + .select2 .select2-selection__choice').count(), 0);
+
+  await chooseSingle('#forks', '10+', '10+ forks');
+  await chooseSingle('#sort', 'forks', 'Most forks');
   await waitForResults();
   assert.match(await page.locator('#grid .card').first().innerText(), /⑂/);
   assert.match(page.url(), /forks=10/);
   await page.locator('#reset').click();
   await waitForResults();
+  // Select2 dropdown must remain inside the modal's top layer.
+  await page.locator('[data-submit]').first().click();
+  await page.locator('dialog select + .select2 .select2-selection').click();
+  await page.locator('dialog .select2-search--dropdown input').fill('Puzzle');
+  await page.locator('dialog .select2-results__option').filter({hasText:'Puzzle'}).click();
+  assert.equal(await page.locator('select[name=genre]').inputValue(), 'Puzzle');
+  await page.locator('dialog .close').click();
+
   const title = await page.locator('#grid .card-title').first().innerText();
   await page.locator('#search').fill(title);
   await page.waitForFunction(value => [...document.querySelectorAll('.card-title')].some(el => el.textContent === value), title);
@@ -89,6 +132,7 @@ try {
 
   await page.locator('#grid .card .details').first().click();
   await page.locator('.detail-main').waitFor();
+  await waitForSelect2();
   assert.ok(await page.getByRole('link',{name:'▶ Play game'}).count());
   assert.ok((await page.locator('script[type="application/ld+json"]').textContent()).includes('VideoGame'));
   assert.ok((await context.request.get(new URL('index.md',page.url()).href)).ok());
@@ -106,6 +150,7 @@ try {
 
   await page.setViewportSize({width:390,height:844});
   await page.goto(base, {waitUntil:'domcontentloaded'});
+  await waitForSelect2();
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   assert.equal(overflow, false, 'mobile horizontal overflow');
   for (const [lang, dir, heading] of [
@@ -115,6 +160,7 @@ try {
     ['tr', 'ltr', 'Yapay zekâyla'],
   ]) {
     await page.goto(base + lang + '/', {waitUntil:'domcontentloaded'});
+    await waitForSelect2();
     assert.equal(await page.locator('html').getAttribute('lang'), lang);
     assert.equal(await page.locator('html').getAttribute('dir'), dir);
     assert.ok((await page.locator('h1').innerText()).includes(heading));
@@ -128,14 +174,13 @@ try {
     await waitForResults();
     assert.match(page.url(), /collection=video/);
     assert.ok(await page.locator('#grid .card').count() > 0);
-    await page.locator('.language-menu summary').click();
-    await page.locator('[data-language="en"]').click();
+    await chooseSingle('#language-select','English','English');
     await page.waitForURL(url => url.pathname === new URL(base).pathname && url.searchParams.get('collection') === 'video');
     await waitForResults();
     assert.equal(await page.locator('html').getAttribute('lang'), 'en');
   }
   assert.deepEqual(errors, []);
-  console.log('Browser tests passed: lazy data, saved games, filters, URL, pagination, detail, static directory, SEO resources, mobile layout, five locales and preserved cross-language filters.');
+  console.log('Browser tests passed: local Select2 on every select, searchable single and multi-selects, clear/reset, URL restore, submission modal, lazy data, saved games, pagination, detail, SEO, mobile layout and five locales.');
 } finally {
   await browser.close();
 }

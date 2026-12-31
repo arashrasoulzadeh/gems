@@ -86,7 +86,7 @@
           <span aria-hidden="true">⌕</span>
           <input id="search" type="search" placeholder="Search games, models, creators, engines…" aria-label="Search games">
         </label>
-        <select id="sort" aria-label="Sort games">
+        <select id="sort" aria-label="Sort games" class="sort-select">
           <option value="featured">Recommended</option>
           <option value="stars">Most stars</option>
           <option value="forks">Most forks</option>
@@ -121,18 +121,12 @@
           <label>Engine / tool
             <select id="engine"><option value="">All engines &amp; tools</option><!-- OPT:engine --></select>
           </label>
-          <details class="multi-filter">
-            <summary>Technologies <span class="multi-count" data-multi-count="technology"></span></summary>
-            <input type="hidden" id="technology" value="">
-            <input class="multi-search" type="search" aria-label="Search technologies" placeholder="Search technologies">
-            <div class="multi-options"><!-- OPT:technology --></div>
-          </details>
-          <details class="multi-filter">
-            <summary>AI companies <span class="multi-count" data-multi-count="company"></span></summary>
-            <input type="hidden" id="company" value="">
-            <input class="multi-search" type="search" aria-label="Search companies" placeholder="Search companies">
-            <div class="multi-options"><!-- OPT:company --></div>
-          </details>
+          <label>Technologies
+            <select id="technology" multiple size="1" data-placeholder="All technologies" aria-label="Technologies"><!-- OPT:technology --></select>
+          </label>
+          <label>AI companies
+            <select id="company" multiple size="1" data-placeholder="All companies" aria-label="AI companies"><!-- OPT:company --></select>
+          </label>
           <label>Website / host
             <select id="host"><option value="">All websites</option><!-- OPT:host --></select>
           </label>
@@ -225,7 +219,7 @@
       <div class="form-row">
         <label>Creator<input name="creator" maxlength="100" placeholder="Developer or studio"></label>
         <label>Genre
-          <select name="genre">
+          <select name="genre" aria-label="Genre">
             <option value="Other">Other</option><option value="Action">Action</option><option value="Adventure">Adventure</option><option value="Simulation">Simulation</option>
             <option value="Strategy">Strategy</option><option value="Racing">Racing</option><option value="RPG">RPG</option><option value="Puzzle">Puzzle</option>
             <option value="Sports">Sports</option><option value="Arcade">Arcade</option>

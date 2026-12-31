@@ -37,18 +37,26 @@ def build_assets(root):
     i18n = fingerprint(js_dir, "i18n.mjs", (js_dir / "i18n.mjs").read_bytes())
     view_source = (js_dir / "view.mjs").read_text().replace("./catalog.mjs", "./" + catalog).replace("./i18n.mjs", "./" + i18n)
     view = fingerprint(js_dir, "view.mjs", view_source.encode())
+    vendor_dir = root / "vendor"
+    vendor_source = (vendor_dir / "jquery.slim.min.js").read_bytes() + b"\n;\n" + (vendor_dir / "select2.min.js").read_bytes()
+    if len(gzip.compress(vendor_source)) > 55_000:
+        raise ValueError("Select2 dependency bundle exceeds 55 KB gzip budget")
+    vendor = fingerprint(js_dir, "select2-vendor.js", vendor_source)
+    control_source = (js_dir / "controls.mjs").read_text().replace("./select2-vendor.js", "./" + vendor)
+    controls = fingerprint(js_dir, "controls.mjs", control_source.encode())
     app_source = (root / "app.js").read_text()
     app_source = app_source.replace("./js/catalog.mjs", "./js/" + catalog)
     app_source = app_source.replace("./js/view.mjs", "./js/" + view)
     app_source = app_source.replace("./js/i18n.mjs", "./js/" + i18n)
+    app_source = app_source.replace("./js/controls.mjs", "./js/" + controls)
     app = fingerprint(root, "app.js", app_source.encode())
-    css_source = (root / "style.css").read_text()
+    css_source = (vendor_dir / "select2.min.css").read_text() + "\n" + (root / "style.css").read_text()
     # Source is formatted; remove only indentation and line breaks in the artifact.
     css = fingerprint(root, "style.css", "".join(line.strip() for line in css_source.splitlines()).encode())
     # Production only needs immutable, versioned assets.
-    for original in (root / "app.js", root / "style.css", js_dir / "catalog.mjs", js_dir / "view.mjs", js_dir / "i18n.mjs"):
+    for original in (root / "app.js", root / "style.css", js_dir / "catalog.mjs", js_dir / "view.mjs", js_dir / "i18n.mjs", js_dir / "controls.mjs", vendor_dir / "jquery.slim.min.js", vendor_dir / "select2.min.js", vendor_dir / "select2.min.css"):
         original.unlink()
-    return app, css
+    return app, css, "js/" + controls
 
 
 def recommend_key(game):
@@ -201,7 +209,7 @@ def build(source, output):
     template = (output / "index.html").read_text()
     video_file = output / "data/video-picks.json"
     groups = json.loads(video_file.read_text()) if video_file.exists() else []
-    app, css = build_assets(output)
+    app, css, controls = build_assets(output)
     locale_sizes = {}
     for lang in LANGUAGES:
         browse, browse_size = browse_index(output, games, lang)
@@ -210,18 +218,18 @@ def build(source, output):
         for game in games:
             destination = language_root / path(game)
             destination.mkdir(parents=True, exist_ok=True)
-            (destination / "index.html").write_text(detail_page(game, css, lang), encoding="utf-8")
+            (destination / "index.html").write_text(detail_page(game, css, lang, controls), encoding="utf-8")
             markdown = game_markdown(game, lang)
             (destination / "index.md").write_text(markdown, encoding="utf-8")
             markdowns.append(markdown)
         (language_root / "catalog.md").write_text("# GEMS — " + tr("All AI games", lang) + "\n\n" + "\n---\n\n".join(markdowns), encoding="utf-8")
         showcase = language_root / "showcase"
         showcase.mkdir(parents=True, exist_ok=True)
-        (showcase / "index.html").write_text(showcase_page(groups, games, css, lang), encoding="utf-8")
+        (showcase / "index.html").write_text(showcase_page(groups, games, css, lang, controls), encoding="utf-8")
         (showcase / "index.md").write_text(showcase_markdown(groups, lang), encoding="utf-8")
         directory = language_root / "all"
         directory.mkdir(parents=True, exist_ok=True)
-        (directory / "index.html").write_text(directory_page(games, css, lang), encoding="utf-8")
+        (directory / "index.html").write_text(directory_page(games, css, lang, controls), encoding="utf-8")
         raw, zipped = build_home(output, template, data, games, app, css, browse, lang)
         locale_sizes[lang] = {"html": raw, "gzip": zipped, "browse_gzip": browse_size}
     # Localization source files are not needed at runtime.

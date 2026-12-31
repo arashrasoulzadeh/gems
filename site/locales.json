@@ -196,7 +196,9 @@
     "Preview source": "منبع پیش‌نمایش",
     "Preview credit": "اعتبار پیش‌نمایش",
     "YouTube video selection": "منتخب ویدیوهای یوتیوب",
-    "BrowserGaming game preview": "پیش‌نمایش BrowserGaming"
+    "BrowserGaming game preview": "پیش‌نمایش BrowserGaming",
+    "All technologies": "همه فناوری‌ها",
+    "All companies": "همه شرکت‌ها"
   },
   "ar": {
     "Language": "اللغة",
@@ -395,7 +397,9 @@
     "Preview source": "مصدر المعاينة",
     "Preview credit": "حقوق المعاينة",
     "YouTube video selection": "مختارات يوتيوب",
-    "BrowserGaming game preview": "معاينة BrowserGaming"
+    "BrowserGaming game preview": "معاينة BrowserGaming",
+    "All technologies": "كل التقنيات",
+    "All companies": "كل الشركات"
   },
   "es": {
     "Language": "Idioma",
@@ -594,7 +598,9 @@
     "Preview source": "Fuente de vista previa",
     "Preview credit": "Créditos de vista previa",
     "YouTube video selection": "Selección de YouTube",
-    "BrowserGaming game preview": "Vista previa de BrowserGaming"
+    "BrowserGaming game preview": "Vista previa de BrowserGaming",
+    "All technologies": "Todas las tecnologías",
+    "All companies": "Todas las empresas"
   },
   "tr": {
     "Language": "Dil",
@@ -793,6 +799,8 @@
     "Preview source": "Önizleme kaynağı",
     "Preview credit": "Önizleme kredisi",
     "YouTube video selection": "YouTube seçkisi",
-    "BrowserGaming game preview": "BrowserGaming önizlemesi"
+    "BrowserGaming game preview": "BrowserGaming önizlemesi",
+    "All technologies": "Tüm teknolojiler",
+    "All companies": "Tüm şirketler"
   }
 }

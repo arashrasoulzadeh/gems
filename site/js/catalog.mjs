@@ -75,6 +75,8 @@ export function indexGame(game) {
     ].filter(Boolean).join(' ').toLowerCase(),
     hostName: host(game),
     modelFamilies: models(game).map(family),
+    engineTools: tools(game),
+    hasPreview: Boolean(safeUrl(game.imageUrl)),
     collectionName: collection(game),
   };
 }
@@ -119,19 +121,21 @@ export function compareGames(sort = 'featured') {
 export function filterGames(games, selected = {}, mode = 'all', saved = new Set()) {
   const f = {...DEFAULT_FILTERS, ...selected};
   const words = f.search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const technologies = f.technology.split('|').filter(Boolean);
+  const companies = f.company.split('|').filter(Boolean);
   return games.filter(raw => {
     const g = raw.searchText === undefined ? indexGame(raw) : raw;
     return words.every(word => g.searchText.includes(word)) &&
       (!f.model || models(g).includes(f.model)) &&
       (!f.family || g.modelFamilies.includes(f.family)) &&
       (!f.genre || g.genre === f.genre) &&
-      (!f.engine || tools(g).includes(f.engine)) &&
-      (!f.technology || f.technology.split('|').some(v => (g.technologies || []).includes(v))) &&
-      (!f.company || f.company.split('|').some(v => g.modelFamilies.includes(v))) &&
+      (!f.engine || g.engineTools.includes(f.engine)) &&
+      (!technologies.length || technologies.some(v => (g.technologies || []).includes(v))) &&
+      (!companies.length || companies.some(v => g.modelFamilies.includes(v))) &&
       (!f.host || g.hostName === f.host) &&
       (!f.origin || g.collectionName === f.origin) &&
       (!f.license || g.license === f.license) &&
-      (!f.preview || (f.preview === 'yes') === Boolean(safeUrl(g.imageUrl))) &&
+      (!f.preview || (f.preview === 'yes') === g.hasPreview) &&
       matchesCount(g.stars, f.stars) &&
       matchesCount(g.forks, f.forks) &&
       matchesMode(g, mode, saved);

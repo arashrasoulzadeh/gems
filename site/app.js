@@ -3,7 +3,8 @@ import {
   indexGame, parseState, safeUrl, serializeState, validGame,
 } from './js/catalog.mjs';
 import {$, renderCards, updateBookmark, watchPreviews} from './js/view.mjs';
-import {t, num, bindLanguageLinks} from './js/i18n.mjs';
+import {t, num} from './js/i18n.mjs';
+import {selectedValue, setSelectedValue, setLanguageQuery} from './js/controls.mjs';
 
 const REPO = 'https://github.com/arashrasoulzadeh/gems';
 const grid = $('#grid');
@@ -25,7 +26,7 @@ function readSavedGames() {
 }
 
 function getFilters() {
-  return Object.fromEntries(FILTER_KEYS.map(key => [key, $('#' + key).value]));
+  return Object.fromEntries(FILTER_KEYS.map(key => [key, selectedValue($('#' + key))]));
 }
 
 function setMode(value) {
@@ -105,8 +106,7 @@ async function render() {
 }
 
 function resetFilters() {
-  for (const key of FILTER_KEYS) $('#' + key).value = DEFAULT_FILTERS[key];
-  for (const key of ['technology', 'company']) syncMulti(key, '');
+  for (const key of FILTER_KEYS) setSelectedValue($('#' + key), DEFAULT_FILTERS[key]);
   setMode('all');
   limit = PAGE_SIZE;
   void render();
@@ -116,12 +116,10 @@ function restoreState() {
   const {filters, mode: initialMode} = parseState(location.search);
   for (const key of FILTER_KEYS) {
     const control = $('#' + key);
-    if (control.tagName === 'SELECT') {
-      control.value = [...control.options].some(option => option.value === filters[key])
-        ? filters[key] : DEFAULT_FILTERS[key];
-    } else control.value = filters[key];
+    const value = control.tagName === 'SELECT' && !control.multiple && ![...control.options].some(option => option.value === filters[key])
+      ? DEFAULT_FILTERS[key] : filters[key];
+    setSelectedValue(control, value);
   }
-  for (const key of ['technology', 'company']) syncMulti(key, filters[key]);
   setMode(initialMode);
   try { setView(localStorage.getItem('gems.view') === 'list'); } catch {}
   updateSavedCount();
@@ -129,29 +127,6 @@ function restoreState() {
   if (serializeState(getFilters(), mode)) void render();
 }
 
-function syncMulti(key, value) {
-  const selected = new Set((value || '').split('|').filter(Boolean));
-  const inputs = [...document.querySelectorAll('input[data-multi="' + key + '"]')];
-  for (const input of inputs) input.checked = selected.has(input.value);
-  const values = inputs.filter(input => input.checked).map(input => input.value);
-  $('#' + key).value = values.join('|');
-  document.querySelector('[data-multi-count="' + key + '"]').textContent = values.length ? num(values.length) : '';
-}
-function bindMultiFilters() {
-  for (const key of ['technology', 'company']) {
-    const wrapper = $('#' + key).parentElement;
-    wrapper.addEventListener('change', event => {
-      if (!event.target.matches('input[data-multi]')) return;
-      syncMulti(key, [...wrapper.querySelectorAll('input:checked')].map(x => x.value).join('|'));
-      limit = PAGE_SIZE;
-      void render();
-    });
-    wrapper.querySelector('.multi-search').addEventListener('input', event => {
-      const word = event.target.value.toLowerCase().trim();
-      for (const option of wrapper.querySelectorAll('.multi-option')) option.hidden = !option.textContent.toLowerCase().includes(word);
-    });
-  }
-}
 function bindFilters() {
   for (const key of FILTER_KEYS) {
     $('#' + key).addEventListener(key === 'search' ? 'input' : 'change', () => {
@@ -231,7 +206,6 @@ function bindSubmission() {
 }
 
 bindFilters();
-bindMultiFilters();
 bindSubmission();
 restoreState();
-bindLanguageLinks(() => serializeState(getFilters(), mode));
+setLanguageQuery(() => serializeState(getFilters(), mode));

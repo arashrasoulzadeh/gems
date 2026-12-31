@@ -1,5 +1,6 @@
 """Regression tests for static output, escaping, and delivery budgets."""
 import json
+import gzip
 from pathlib import Path
 import re
 import shutil
@@ -77,6 +78,18 @@ class TestBuild(unittest.TestCase):
             self.assertNotIn("<!-- CARDS -->", index)
             self.assertIn("utm_source=gems", index)
             self.assertIn('type="module"', index)
+            self.assertIn('<select id="technology" multiple', index)
+            self.assertIn('<select id="company" multiple', index)
+            self.assertIn('<select id="language-select"', index)
+            self.assertNotIn('data-multi=', index)
+            self.assertIn('value="Three.js"', index)
+            vendor = list((output / "js").glob("select2-vendor.*.js"))
+            self.assertEqual(len(vendor), 1)
+            self.assertLess(len(gzip.compress(vendor[0].read_bytes())), 55_000)
+            self.assertIn(b"Select2 4.0.13", vendor[0].read_bytes())
+            self.assertIn(b"jQuery v3.7.1", vendor[0].read_bytes())
+            self.assertTrue((output / "vendor/SELECT2-LICENSE.md").exists())
+            self.assertTrue((output / "vendor/JQUERY-LICENSE.txt").exists())
             match = re.search(r'data-catalog="([^"]+)"', index)
             browse = json.loads((output / match.group(1)).read_text())
             self.assertEqual(len(browse["games"]), len(games))
@@ -106,6 +119,8 @@ class TestBuild(unittest.TestCase):
                 self.assertTrue((root / "showcase/index.md").exists())
                 self.assertTrue((root / "catalog.md").exists())
                 self.assertIn('href="index.md"', detail)
+                self.assertIn('data-language-picker', detail)
+                self.assertRegex(detail, r'js/controls\.[a-f0-9]{12}\.mjs')
                 self.assertIn("https://threejs.org/", detail)
                 self.assertIn(games[0]["playUrl"], (root / "game" / games[0]["slug"] / "index.md").read_text())
                 self.assertLess(metrics["locales"][lang]["gzip"], HOME_GZIP_BUDGET)
