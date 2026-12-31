@@ -1889,6 +1889,39 @@
         "githubUpdatedAt": "2026-11-22T22:36:55Z",
         "statsUpdatedAt": "2026-12-31T09:40:25Z"
       }
+    },
+    "souranyp-stack/midnight-mouse": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "repoUrl": "https://github.com/souranyp-stack/midnight-mouse",
+        "stars": 0,
+        "forks": 1,
+        "language": "HTML",
+        "githubUpdatedAt": "2026-12-27T16:50:21Z",
+        "statsUpdatedAt": "2026-12-31T10:38:44Z"
+      }
+    },
+    "diegocp01/experiments_and_benchmarks": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "repoUrl": "https://github.com/diegocp01/experiments_and_benchmarks",
+        "stars": 43,
+        "forks": 16,
+        "language": "HTML",
+        "githubUpdatedAt": "2026-12-28T18:30:44Z",
+        "statsUpdatedAt": "2026-12-31T10:38:44Z"
+      }
+    },
+    "arthurbcanfild/no-flat-ground-bot": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "repoUrl": "https://github.com/arthurbcanfild/no-flat-ground-bot",
+        "stars": 0,
+        "forks": 0,
+        "language": "C#",
+        "githubUpdatedAt": "2026-12-29T19:19:40Z",
+        "statsUpdatedAt": "2026-12-31T10:38:44Z"
+      }
     }
   },
   "previews": {
@@ -2170,6 +2203,4831 @@
         "imageUrl": "https://img.itch.zone/aW1nLzMwOTUzNjA0LnBuZw==/original/yj91TT.png",
         "imageSourceUrl": "https://korusagi.itch.io/shoreshot",
         "imageCredit": "Game site link preview"
+      }
+    }
+  },
+  "sites": {
+    "https://yarn.ynot.games/": {
+      "checkedAt": "2026-12-31T10:38:31Z",
+      "value": {
+        "imageUrl": "https://yarn.ynot.games/og.jpg",
+        "imageSourceUrl": "https://yarn.ynot.games/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://yarn.ynot.games/"
+      }
+    },
+    "https://starknightt.github.io/wave-ride/": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {}
+    },
+    "https://breakline-speedball.openai.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://breakline-speedball.openai.chatgpt.site/"
+      }
+    },
+    "https://kerem-turhan.github.io/drive-to-2077/": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "imageUrl": "https://kerem-turhan.github.io/drive-to-2077/card.jpg",
+        "imageSourceUrl": "https://kerem-turhan.github.io/drive-to-2077/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kerem-turhan.github.io/drive-to-2077/"
+      }
+    },
+    "https://dust-crown.higgsfield.app/": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://dust-crown.higgsfield.app/"
+      }
+    },
+    "https://kerem-turhan.github.io/fall-up/": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "imageUrl": "https://kerem-turhan.github.io/fall-up/card.jpg?v=2",
+        "imageSourceUrl": "https://kerem-turhan.github.io/fall-up/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kerem-turhan.github.io/fall-up/"
+      }
+    },
+    "https://tesana.com/game/getting-there": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "imageUrl": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/game_posters/2026/11/13/getting-there-poster-boy.jpg",
+        "imageSourceUrl": "https://tesana.com/game/getting-there",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tesana.com/game/getting-there"
+      }
+    },
+    "https://tesana.com/game/hockey-online": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "imageUrl": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/game_posters/2026/12/23/hockey-poster.webp",
+        "imageSourceUrl": "https://tesana.com/game/hockey-online",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tesana.com/game/hockey-online"
+      }
+    },
+    "https://ligne-morte-arcade.openai.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ligne-morte-arcade.openai.chatgpt.site/"
+      }
+    },
+    "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA": {
+      "checkedAt": "2026-12-31T10:38:32Z",
+      "value": {
+        "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+        "imageSourceUrl": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA"
+      }
+    },
+    "https://meshy.land/s/gKHTRg": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://www.meshy.ai/api/3d-games/mrc-meshy-rally-championship-xpa4bapetyl7/share-card/1-5fce73f95f37.jpg",
+        "imageSourceUrl": "https://meshy.land/s/gKHTRg",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Meshy",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://meshy.land/s/gKHTRg"
+      }
+    },
+    "https://split82.itch.io/no-flat-ground": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzM0MDUxODY0LnBuZw==/original/zeHOvp.png",
+        "imageSourceUrl": "https://split82.itch.io/no-flat-ground",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://split82.itch.io/no-flat-ground",
+        "repoCandidate": "https://github.com/arthurbcanfild/no-flat-ground-bot",
+        "sourceExplicit": false
+      }
+    },
+    "https://painted-worlds.silverchipmunk.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://painted-worlds.silverchipmunk.chatgpt.site/harbour.jpg",
+        "imageSourceUrl": "https://painted-worlds.silverchipmunk.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://painted-worlds.silverchipmunk.chatgpt.site/"
+      }
+    },
+    "https://paradisecoast87.com/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://paradisecoast87.com/icons/og/og_game.jpg",
+        "imageSourceUrl": "https://paradisecoast87.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://paradisecoast87.com/"
+      }
+    },
+    "https://playpulp.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://playpulp.vercel.app/card.jpg",
+        "imageSourceUrl": "https://playpulp.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://playpulp.vercel.app/"
+      }
+    },
+    "https://bikenyc.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://bikenyc.netlify.app/files/ui__share-6bcde4f5d9.jpg",
+        "imageSourceUrl": "https://bikenyc.netlify.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bikenyc.netlify.app/"
+      }
+    },
+    "https://tesana.com/game/ripped-apart": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/marketing/covers/2026-12/ripped-apart/ripped-apart-poster-8357aa41.webp",
+        "imageSourceUrl": "https://tesana.com/game/ripped-apart",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tesana.com/game/ripped-apart"
+      }
+    },
+    "https://cocolitocollective.itch.io/sky-patent": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzMxMTMwMTUwLnBuZw==/original/Q8VbVL.png",
+        "imageSourceUrl": "https://cocolitocollective.itch.io/sky-patent",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://cocolitocollective.itch.io/sky-patent"
+      }
+    },
+    "https://pokeable.app/games/sleverest": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://pokeable.app/builds/sleverest/thumb.webp?v=5ffaac7e1b",
+        "imageSourceUrl": "https://pokeable.app/games/sleverest",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pokeable.app/games/sleverest"
+      }
+    },
+    "https://the-labyrinth-wine.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://the-labyrinth-wine.vercel.app/"
+      }
+    },
+    "https://souranyp-stack.github.io/midnight-mouse/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://souranyp-stack.github.io/midnight-mouse/share.jpg",
+        "imageSourceUrl": "https://souranyp-stack.github.io/midnight-mouse/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://souranyp-stack.github.io/midnight-mouse/"
+      }
+    },
+    "https://the-sea-that-swims.openai.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://the-sea-that-swims.openai.chatgpt.site/"
+      }
+    },
+    "https://silk-road-1420.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://silk-road-1420.pages.dev/"
+      }
+    },
+    "https://thinair.hridya.tech/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://thinair.hridya.tech/social.jpg",
+        "imageSourceUrl": "https://thinair.hridya.tech/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://thinair.hridya.tech/"
+      }
+    },
+    "https://spawnite.com/games/too-close/85618478": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://spawnite.com/pictures/85618478/668f618c0bd37a132599e2bff1efa800fb84d22deb06fb117147bc2bf9039838.jpg/r2/share.jpg",
+        "imageSourceUrl": "https://spawnite.com/games/too-close/85618478",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://spawnite.com/games/too-close/85618478"
+      }
+    },
+    "https://medkit-app.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://medkit-app.vercel.app/",
+        "repoCandidate": "https://github.com/bedriyan/medkit-app",
+        "sourceExplicit": false
+      }
+    },
+    "https://sakura.billpwchan.art/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://sakura.billpwchan.art/og.jpg",
+        "imageSourceUrl": "https://sakura.billpwchan.art/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sakura.billpwchan.art/"
+      }
+    },
+    "https://infinite-pokemon-blond.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://infinite-pokemon-clay-pulse.vercel.app/branding/app-icon.png",
+        "imageSourceUrl": "https://infinite-pokemon-blond.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://infinite-pokemon-blond.vercel.app/",
+        "repoCandidate": "https://github.com/Shellishack/infinite-pokemon",
+        "sourceExplicit": false
+      }
+    },
+    "https://jbang2004.github.io/long-wind/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jbang2004.github.io/long-wind/"
+      }
+    },
+    "https://zenith.billpwchan.art/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://zenith.billpwchan.art/og.jpg?2",
+        "imageSourceUrl": "https://zenith.billpwchan.art/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zenith.billpwchan.art/",
+        "repoCandidate": "https://github.com/billpwchan/neon-zenith",
+        "sourceExplicit": true
+      }
+    },
+    "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/art/photo/G.webp",
+        "imageSourceUrl": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/"
+      }
+    },
+    "https://andyhuo520.github.io/grandma-gta/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://andyhuo520.github.io/grandma-gta/"
+      }
+    },
+    "https://bridge-mind.github.io/apex-formula/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bridge-mind.github.io/apex-formula/"
+      }
+    },
+    "https://starknightt.github.io/mountain-king/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {}
+    },
+    "https://star-crusade.netlify.app": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://star-crusade.netlify.app"
+      }
+    },
+    "https://flight-sim-sandy.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "Blender",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://flight-sim-sandy.vercel.app"
+      }
+    },
+    "https://kekel87.github.io/pokemon-tactics/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kekel87.github.io/pokemon-tactics/"
+      }
+    },
+    "https://starknightt.github.io/coast-run/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://starknightt.github.io/coast-run/media/og.png",
+        "imageSourceUrl": "https://starknightt.github.io/coast-run/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://osdos.tv/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://osdos.tv/assets/osdos-on-a-crt.jpg",
+        "imageSourceUrl": "https://osdos.tv/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://osdos.tv/",
+        "repoCandidate": "https://github.com/mehmetraif/OSD-OS",
+        "sourceExplicit": false
+      }
+    },
+    "https://starknightt.github.io/sky-whale/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://starknightt.github.io/sky-whale/media/og.png",
+        "imageSourceUrl": "https://starknightt.github.io/sky-whale/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://ammosu.github.io/aurelia-isle-of-light/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {}
+    },
+    "https://gtausterity.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {}
+    },
+    "https://datoway.github.io/TheTerminal/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://datoway.github.io/TheTerminal/"
+      }
+    },
+    "https://tire-money.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://tire-money.vercel.app/preview.jpg",
+        "imageSourceUrl": "https://tire-money.vercel.app",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://grand-theft-austerity.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://grand-theft-austerity.vercel.app/social/grand-theft-austerity-og.png",
+        "imageSourceUrl": "https://grand-theft-austerity.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://grand-theft-austerity.vercel.app/"
+      }
+    },
+    "https://haldane4.denisbondare.com": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://haldane4.denisbondare.com/haldane4_preview_x.png",
+        "imageSourceUrl": "https://haldane4.denisbondare.com",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://haldane4.denisbondare.com"
+      }
+    },
+    "https://starknightt.github.io/nine-lives-home/": {
+      "checkedAt": "2026-12-31T10:38:33Z",
+      "value": {
+        "imageUrl": "https://starknightt.github.io/nine-lives-home/og.png",
+        "imageSourceUrl": "https://starknightt.github.io/nine-lives-home/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://maxims.top/gems/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://maxims.top/img/gems.jpg",
+        "imageSourceUrl": "https://maxims.top/gems/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "Web Audio",
+          "WebAssembly",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://maxims.top/gems/"
+      }
+    },
+    "https://pabot.org/kipina/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://pabot.org/kipina/preview.jpg",
+        "imageSourceUrl": "https://pabot.org/kipina/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pabot.org/kipina/"
+      }
+    },
+    "https://turn-and-burn.p1x.in/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {}
+    },
+    "https://project-origin-gold.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://project-origin-gold.vercel.app/"
+      }
+    },
+    "https://hermes2507.github.io/which-chess-legend/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://hermes2507.github.io/which-chess-legend/",
+        "repoCandidate": "https://github.com/hermes2507/which-chess-legend",
+        "sourceExplicit": false
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html"
+      }
+    },
+    "https://1956.litbase.hu": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://1956.litbase.hu/corvin-share.jpg",
+        "imageSourceUrl": "https://1956.litbase.hu",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game2/index.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game2/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game11/index.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game11/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game28/index.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game28/index.html"
+      }
+    },
+    "https://afterburn-racing.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://afterburn-racing.vercel.app/cover.jpg",
+        "imageSourceUrl": "https://afterburn-racing.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://afterburn-racing.vercel.app/"
+      }
+    },
+    "https://afterlight-piscine-des-ormes.openai.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/iris/afterlight.jpg",
+        "imageSourceUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/"
+      }
+    },
+    "https://www.spawn.co/@mattshumer/aftershock": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s",
+        "imageSourceUrl": "https://www.spawn.co/@mattshumer/aftershock",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.spawn.co/@mattshumer/aftershock"
+      }
+    },
+    "https://again-the-pelican-test.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://again-the-pelican-test.vercel.app/poster.jpg",
+        "imageSourceUrl": "https://again-the-pelican-test.vercel.app/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://agiofempires.com/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://agi-of-empires.vercel.app/concept-art/agi-of-empires-horizontal-v4.webp",
+        "imageSourceUrl": "https://agiofempires.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://agiofempires.com/"
+      }
+    },
+    "https://jerryliu369.github.io/43gg/?app=inch-of-shade": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=inch-of-shade"
+      }
+    },
+    "https://www.astrocade.com/s/qee5OcuxDP": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102064273444123805802/1797265040274_01M9TNG8WJN4AS5FH8K26WBS5G.png?width=900&format=jpeg&quality=80&frame=first",
+        "imageSourceUrl": "https://www.astrocade.com/s/qee5OcuxDP",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.astrocade.com/s/qee5OcuxDP"
+      }
+    },
+    "https://apex-club-racing.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://apex-club-racing.vercel.app"
+      }
+    },
+    "https://ololo-dev.github.io/apex-lap-fable-5-2/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ololo-dev.github.io/apex-lap-fable-5-2/"
+      }
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/044-ariadnes-thread.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/044-ariadnes-thread.html"
+      }
+    },
+    "https://arkenfall.site": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://www.arkenfall.site/og.png",
+        "imageSourceUrl": "https://arkenfall.site",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://arkenfall.site"
+      }
+    },
+    "https://sandwake.apps.grok.bot/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://sandwake.apps.grok.bot/__cursor/preview-card.png?v=xG4IP9pMAOgLEmyyBHTpqW",
+        "imageSourceUrl": "https://sandwake.apps.grok.bot/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sandwake.apps.grok.bot/"
+      }
+    },
+    "https://ascii-district.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ascii-district.vercel.app/"
+      }
+    },
+    "https://ashen-bell-iii.tokengremlin.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {}
+    },
+    "https://claude.ai/artifact/Ac6BH9gFmiosVPYZGj2BZy": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+        "imageSourceUrl": "https://claude.ai/artifact/Ac6BH9gFmiosVPYZGj2BZy",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://claude.ai/artifact/Ac6BH9gFmiosVPYZGj2BZy"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/"
+      }
+    },
+    "https://asteroids-deepfield-cockpit.dan200200.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://asteroids-deepfield-cockpit.dan200200.chatgpt.site/"
+      }
+    },
+    "https://astraboy-sky-circuit.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://astraboy-sky-circuit.vercel.app/"
+      }
+    },
+    "https://astrafloor.berochlu.workers.dev/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://astrafloor.berochlu.workers.dev/"
+      }
+    },
+    "https://jason-c-dev.github.io/backroad-rally/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jason-c-dev.github.io/backroad-rally/"
+      }
+    },
+    "https://juanjosc.es/bajamar/Bajamar.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://juanjosc.es/bajamar/Bajamar.html"
+      }
+    },
+    "https://pixelplays.games/balote/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://pixelplays.games/img/balote-og.png",
+        "imageSourceUrl": "https://pixelplays.games/balote/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pixelplays.games/balote/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html"
+      }
+    },
+    "https://lazyluigi.github.io/BaroviAstra/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://lazyluigi.github.io/BaroviAstra/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/scrub/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {}
+    },
+    "https://below-the-radar.mindblown.ai/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://below-the-radar.mindblown.ai/thumb.webp",
+        "imageSourceUrl": "https://below-the-radar.mindblown.ai/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://below-the-radar.mindblown.ai/"
+      }
+    },
+    "https://orr-rush-bengaluru.ravitheja.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://orr-rush-bengaluru.ravitheja.chatgpt.site/"
+      }
+    },
+    "https://green-workshop.github.io/black-door/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://green-workshop.github.io/black-door/"
+      }
+    },
+    "https://flxrnc.github.io/black-ice/": {
+      "checkedAt": "2026-12-31T10:38:34Z",
+      "value": {
+        "imageUrl": "https://flxrnc.github.io/black-ice/media/card.jpg",
+        "imageSourceUrl": "https://flxrnc.github.io/black-ice/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://flxrnc.github.io/black-ice/"
+      }
+    },
+    "https://black-mass-survivor.openai.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:35Z",
+      "value": {}
+    },
+    "https://jjguai166.github.io/black-tide-planet/game/": {
+      "checkedAt": "2026-12-31T10:38:35Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jjguai166.github.io/black-tide-planet/game/"
+      }
+    },
+    "https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2": {
+      "checkedAt": "2026-12-31T10:38:35Z",
+      "value": {
+        "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+        "imageSourceUrl": "https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2"
+      }
+    },
+    "https://blackwater-roan.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:35Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://blackwater-roan.vercel.app/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game22/index.html": {
+      "checkedAt": "2026-12-31T10:38:35Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game22/index.html"
+      }
+    },
+    "https://blameless.petruha.ge/": {
+      "checkedAt": "2026-12-31T10:38:36Z",
+      "value": {
+        "imageUrl": "https://blameless.games.petruhonk.com/assets/og.jpg",
+        "imageSourceUrl": "https://blameless.petruha.ge/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://blameless.petruha.ge/"
+      }
+    },
+    "https://www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721": {
+      "checkedAt": "2026-12-31T10:38:36Z",
+      "value": {
+        "imageUrl": "https://tr.rbxcdn.com/180DAY-1dc25337468f78bd7f6a4d6d707634ed/500/280/Image/Jpeg/noFilter",
+        "imageSourceUrl": "https://www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "React",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721"
+      }
+    },
+    "https://jerryliu369.github.io/43gg/?app=boba-soda": {
+      "checkedAt": "2026-12-31T10:38:36Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=boba-soda"
+      }
+    },
+    "https://bonkshot.com/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://www.bonkshot.com/bonkshot-og-image.png",
+        "imageSourceUrl": "https://bonkshot.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bonkshot.com/"
+      }
+    },
+    "https://boom-brigade.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://boom-brigade.vercel.app/og.jpg",
+        "imageSourceUrl": "https://boom-brigade.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://boom-brigade.vercel.app/"
+      }
+    },
+    "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/?mission=the-portal": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/?mission=the-portal"
+      }
+    },
+    "https://bench-portal.pages.dev/games/breach-blacksite-astra/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bench-portal.pages.dev/games/breach-blacksite-astra/"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/"
+      }
+    },
+    "https://action-3d.cheekygleam4096.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://action-3d.cheekygleam4096.chatgpt.site/"
+      }
+    },
+    "https://forkedpush.itch.io/brrrrt-dogfight": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzM0OTcxMjU4LmpwZWc=/original/ZaA1mM.jpeg",
+        "imageSourceUrl": "https://forkedpush.itch.io/brrrrt-dogfight",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://forkedpush.itch.io/brrrrt-dogfight"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://zhgarylu.github.io/everyday-game/pop/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://arjunreddy91100.github.io/bumblebee-echo-garden/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://arjunreddy91100.github.io/bumblebee-echo-garden/og.jpg",
+        "imageSourceUrl": "https://arjunreddy91100.github.io/bumblebee-echo-garden/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://arjunreddy91100.github.io/bumblebee-echo-garden/"
+      }
+    },
+    "https://tanuu5.github.io/bunbetsu-beat/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/bunbetsu-beat/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/bunbetsu-beat/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/bunbetsu-beat/"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://rocket.alexmichael.net/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://rocket.alexmichael.net/og.jpg?v=aa8a49",
+        "imageSourceUrl": "https://rocket.alexmichael.net/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://rocket.alexmichael.net/"
+      }
+    },
+    "https://gavilanbe.github.io/ceba/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gavilanbe.github.io/ceba/"
+      }
+    },
+    "https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/"
+      }
+    },
+    "https://smashi.app/arcade/chrome-carnage-neon/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://smashi.app/arcade/chrome-carnage-neon/"
+      }
+    },
+    "https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/"
+      }
+    },
+    "https://kevintngo.github.io/cinderwatch/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://tanuu5.github.io/clawd-7-8/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/clawd-7-8/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/clawd-7-8/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/clawd-7-8/"
+      }
+    },
+    "https://games.gradedprompts.com/cogspire/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://games.gradedprompts.com/cogspire/"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://costco-run-ancaster.ramonable.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://gocost.co/arrival.jpg",
+        "imageSourceUrl": "https://costco-run-ancaster.ramonable.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://costco-run-ancaster.ramonable.chatgpt.site/"
+      }
+    },
+    "https://cozybakery.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://cozybakery.vercel.app/og/cozy-bakery-card.jpg",
+        "imageSourceUrl": "https://cozybakery.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://cozybakery.vercel.app/"
+      }
+    },
+    "https://smashi.app/arcade/crash-quota-fable/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://smashi.app/arcade/crash-quota-fable/"
+      }
+    },
+    "https://claude-opus-5-5-cf-transport-ship.pages.dev": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/td/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zhgarylu.github.io/everyday-game/td/"
+      }
+    },
+    "https://inonono66.github.io/tarkov-customs/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://inonono66.github.io/tarkov-customs/"
+      }
+    },
+    "https://s77ffy.github.io/daedalus/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://s77ffy.github.io/daedalus/"
+      }
+    },
+    "https://www.spawn.co/@izkimar/dalaran/play": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://www.spawn.co/api/og/box?owner=izkimar&game=dalaran&pic=face&k=pfyrse",
+        "imageSourceUrl": "https://www.spawn.co/@izkimar/dalaran/play",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.spawn.co/@izkimar/dalaran/play"
+      }
+    },
+    "https://vespers-requiem.tokengremlin.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://vespers-requiem.tokengremlin.chatgpt.site/"
+      }
+    },
+    "https://agentgames.dev/play/dash-dinner": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://agentgames.dev/thumb/g_Gkna3a8DsdOR3NCL/dash-dinner-cover?v=1789730626",
+        "imageSourceUrl": "https://agentgames.dev/play/dash-dinner",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://agentgames.dev/play/dash-dinner"
+      }
+    },
+    "https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html"
+      }
+    },
+    "https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/preview.png",
+        "imageSourceUrl": "https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/"
+      }
+    },
+    "https://pastagotsauce.com": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://pastagotsauce.com/deadair/relay.jpg",
+        "imageSourceUrl": "https://pastagotsauce.com",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pastagotsauce.com"
+      }
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/016-vector-lunar-descent.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/016-vector-lunar-descent.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game6/index.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game6/index.html"
+      }
+    },
+    "https://dread-and-district.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://dread-and-district.netlify.app/art/og.jpg",
+        "imageSourceUrl": "https://dread-and-district.netlify.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://dread-and-district.netlify.app/"
+      }
+    },
+    "https://kylebuildsai.github.io/driftwing/?seed=D27TEH": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kylebuildsai.github.io/driftwing/?seed=D27TEH"
+      }
+    },
+    "https://drone-io.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://drone-io.vercel.app/"
+      }
+    },
+    "https://agentgames.dev/play/dropzone-royale": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://agentgames.dev/thumb/g_hKzF6CmAeOw3R--B/dropzone-royale-cover?v=1789508810",
+        "imageSourceUrl": "https://agentgames.dev/play/dropzone-royale",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://agentgames.dev/play/dropzone-royale"
+      }
+    },
+    "https://last-light-arcade.2020124002.workers.dev/dusk-depths/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://last-light-arcade.2020124002.workers.dev/dusk-depths/"
+      }
+    },
+    "https://playduskward.com": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://playduskward.com/play/encounters-190af7b0e0cdc388.jpg",
+        "imageSourceUrl": "https://playduskward.com",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://playduskward.com"
+      }
+    },
+    "https://dust-front.mustafaakin.dev/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://dust-front.mustafaakin.dev/share-card.jpg",
+        "imageSourceUrl": "https://dust-front.mustafaakin.dev/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://dust-front.mustafaakin.dev/"
+      }
+    },
+    "https://dust-ii-map.yelin8130.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://dust-ii-map.yelin8130.chatgpt.site/"
+      }
+    },
+    "https://tanuu5.github.io/dystopia-meshi/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/dystopia-meshi/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/dystopia-meshi/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/dystopia-meshi/"
+      }
+    },
+    "https://furkiozknn.github.io/ebru/?noassets": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://futsalife24-bot.github.io/echo-play/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/"
+      }
+    },
+    "https://eight-fronts.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://jerryliu369.github.io/noita-benchmark/astra/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/noita-benchmark/astra/"
+      }
+    },
+    "https://jerryliu369.github.io/43gg/?app=ember-forge": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=ember-forge"
+      }
+    },
+    "https://jerryliu369.github.io/noita-benchmark/opus55/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/noita-benchmark/opus55/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game3/index.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game3/index.html"
+      }
+    },
+    "https://emberfall-hollow-playtest.openai.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://emberfall-hollow-playtest.openai.chatgpt.site/"
+      }
+    },
+    "https://ai-gamez-r-funz.github.io/escape-the-fable/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ai-gamez-r-funz.github.io/escape-the-fable/"
+      }
+    },
+    "https://evloong.crdc95k4nj.chatgpt.site/?lang=en": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://evloong.crdc95k4nj.chatgpt.site/?lang=en"
+      }
+    },
+    "https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://fallline-9zo.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://fallline-9zo.pages.dev/"
+      }
+    },
+    "https://jerryliu369.github.io/43gg/?app=fangcun-realms": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=fangcun-realms"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/"
+      }
+    },
+    "https://fayfa-rush.n200n.chatgpt.site": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://fayfa-rush.n200n.chatgpt.site"
+      }
+    },
+    "https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/preview.png",
+        "imageSourceUrl": "https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebAssembly",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/"
+      }
+    },
+    "https://nablaone.github.io/advent-of-slop-09-feline-havoc/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://nablaone.github.io/advent-of-slop-09-feline-havoc/preview.png",
+        "imageSourceUrl": "https://nablaone.github.io/advent-of-slop-09-feline-havoc/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://nablaone.github.io/advent-of-slop-09-feline-havoc/"
+      }
+    },
+    "https://jakozaur.github.io/advent-of-slop-09-feline-havoc/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://jakozaur.github.io/advent-of-slop-09-feline-havoc/preview.png",
+        "imageSourceUrl": "https://jakozaur.github.io/advent-of-slop-09-feline-havoc/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jakozaur.github.io/advent-of-slop-09-feline-havoc/"
+      }
+    },
+    "https://mindblown.ai/games/finalissima": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://mindblown-prod-public.s3.us-east-1.amazonaws.com/game-art/5ec6de1b-ff93-411b-af25-7105313995c0/thumbnail-466b129866655473.jpg",
+        "imageSourceUrl": "https://mindblown.ai/games/finalissima",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://mindblown.ai/games/finalissima"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/nian/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zhgarylu.github.io/everyday-game/nian/"
+      }
+    },
+    "https://starknightt.github.io/storm-run": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://vasu-devs.github.io/FishSlop_Opus5.5/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://vasu-devs.github.io/FishSlop_Opus5.5/",
+        "repoCandidate": "https://github.com/vasu-devs/FishSlop_Opus5.5",
+        "sourceExplicit": true
+      }
+    },
+    "https://bubucn.com/ai-model-evals/flop-club/game/index.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://meshy.land/g/flyboard-nova-marina-4sfeyeynrtik": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://www.meshy.ai/api/3d-games/flyboard-nova-marina-4sfeyeynrtik/share-card/1-0161a51c57d9.jpg",
+        "imageSourceUrl": "https://meshy.land/g/flyboard-nova-marina-4sfeyeynrtik",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Meshy",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://meshy.land/g/flyboard-nova-marina-4sfeyeynrtik"
+      }
+    },
+    "https://senko.net/vibecode-bench/2026/rts-opus-5.5.html": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://senko.net/vibecode-bench/2026/rts-opus-5.5.html"
+      }
+    },
+    "https://formula.mindblown.ai/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://formula.mindblown.ai/thumb.webp",
+        "imageSourceUrl": "https://formula.mindblown.ai/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://formula.mindblown.ai/"
+      }
+    },
+    "https://fortsembly.a-miro.com/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://fortsembly.a-miro.com/"
+      }
+    },
+    "https://tanuu5.github.io/fossil-horihori/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/fossil-horihori/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/fossil-horihori/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/fossil-horihori/"
+      }
+    },
+    "https://frostline-coral.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {}
+    },
+    "https://onehundredapps.github.io/amar.io/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://onehundredapps.github.io/amar.io/og.png",
+        "imageSourceUrl": "https://onehundredapps.github.io/amar.io/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://onehundredapps.github.io/amar.io/"
+      }
+    },
+    "https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzMwMTk2ODczLmdpZg==/original/SFslvV.gif",
+        "imageSourceUrl": "https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"
+      }
+    },
+    "https://gkapusta.github.io/advent-of-slop-08-learning-languages/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://gkapusta.github.io/advent-of-slop-08-learning-languages/preview.png",
+        "imageSourceUrl": "https://gkapusta.github.io/advent-of-slop-08-learning-languages/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gkapusta.github.io/advent-of-slop-08-learning-languages/"
+      }
+    },
+    "https://playgeopin.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://playgeopin.netlify.app/"
+      }
+    },
+    "https://giant-leap.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:37Z",
+      "value": {
+        "imageUrl": "https://giant-leap.vercel.app/og.jpg",
+        "imageSourceUrl": "https://giant-leap.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://giant-leap.vercel.app/"
+      }
+    },
+    "https://glider.game/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://glider.game/social/glider-free-flight-v2.png",
+        "imageSourceUrl": "https://glider.game/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://glider.game/"
+      }
+    },
+    "https://clockendbader.github.io/fable-builds/go-for-launch/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://clockendbader.github.io/fable-builds/go-for-launch/"
+      }
+    },
+    "https://gogh-strike.surge.sh/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gogh-strike.surge.sh/"
+      }
+    },
+    "https://gpt-tricky.captions-9844.chatgpt.site": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://grand-tech-auto-sf.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/070-chess-study.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/070-chess-study.html"
+      }
+    },
+    "https://zombies.ethanplus.ai/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://zombies.ethanplus.ai/og.jpg",
+        "imageSourceUrl": "https://zombies.ethanplus.ai/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zombies.ethanplus.ai/"
+      }
+    },
+    "https://gu-unchained.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://gu-unchained.vercel.app/assets/cover.png",
+        "imageSourceUrl": "https://gu-unchained.vercel.app",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gu-unchained.vercel.app"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/gz/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://tanuu5.github.io/hakobi-algorithm/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/hakobi-algorithm/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/hakobi-algorithm/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/hakobi-algorithm/"
+      }
+    },
+    "https://half-breath.kviskr.workers.dev/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://half-breath.kviskr.workers.dev/landing/dele-2.jpg",
+        "imageSourceUrl": "https://half-breath.kviskr.workers.dev/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://half-breath.kviskr.workers.dev/"
+      }
+    },
+    "https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+        "imageSourceUrl": "https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://claude.ai/artifact/Ro6tAWGTZouw1ptkh7xsf2"
+      }
+    },
+    "https://harbor-gt-production.up.railway.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://tetriss22.github.io/harbor-gp/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tetriss22.github.io/harbor-gp/"
+      }
+    },
+    "https://gpt6astra-game.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://opengame.io/g/z7fcke5zr5": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://opengame.io/api/og/game/z7fcke5zr5/card?d=18&own=f73e6d7c",
+        "imageSourceUrl": "https://opengame.io/g/z7fcke5zr5",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://opengame.io/g/z7fcke5zr5"
+      }
+    },
+    "https://playertwo.plus/game/hell-yeah-knights-on-bikes": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://playertwo.plus/game/hell-yeah-knights-on-bikes/opengraph-image-89f9hx?7e3197bbd358f84d",
+        "imageSourceUrl": "https://playertwo.plus/game/hell-yeah-knights-on-bikes",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://playertwo.plus/game/hell-yeah-knights-on-bikes"
+      }
+    },
+    "https://hidden-lagoons.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://shubhu121.github.io/hitdude/play/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shubhu121.github.io/hitdude/play/"
+      }
+    },
+    "https://rehan-remade.github.io/hollow-crown/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://rehan-remade.github.io/hollow-crown/og.png",
+        "imageSourceUrl": "https://rehan-remade.github.io/hollow-crown/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://rehan-remade.github.io/hollow-crown/",
+        "repoCandidate": "https://github.com/rehan-remade/hollow-crown",
+        "sourceExplicit": true
+      }
+    },
+    "https://hollow-resonance.shinada.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://hollow-resonance.shinada.chatgpt.site/"
+      }
+    },
+    "https://hollow-wake.tokengremlin.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/"
+      }
+    },
+    "https://hoverslam.xyz/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://hoverslam.xyz/og.png",
+        "imageSourceUrl": "https://hoverslam.xyz/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://hoverslam.xyz/"
+      }
+    },
+    "https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/038-neon-breakout.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/038-neon-breakout.html"
+      }
+    },
+    "https://tanuu5.github.io/ice-morimori/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/ice-morimori/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/ice-morimori/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/ice-morimori/"
+      }
+    },
+    "https://ohylli.github.io/indys-adventure-3d/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ohylli.github.io/indys-adventure-3d/"
+      }
+    },
+    "https://tanuu5.github.io/ink-arcade/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/ink-arcade/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/ink-arcade/",
+        "imageCredit": "Game site link preview",
+        "repoCandidate": "https://github.com/tanuu5/ink-arcade",
+        "sourceExplicit": false
+      }
+    },
+    "https://iron-bastion.zecoba.workers.dev/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://iron-bastion.zecoba.workers.dev/"
+      }
+    },
+    "https://iron-harbor-city.notf0208.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "WebAssembly",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://iron-harbor-city.notf0208.chatgpt.site/"
+      }
+    },
+    "https://juliusbrussee.github.io/jazz-jackrabbit-remastered/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://juliusbrussee.github.io/jazz-jackrabbit-remastered/"
+      }
+    },
+    "https://jazz-solo.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://jazz-solo.vercel.app/backstage.jpg",
+        "imageSourceUrl": "https://jazz-solo.vercel.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jazz-solo.vercel.app/"
+      }
+    },
+    "https://gamesbyai.github.io/jiggle-kings/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gamesbyai.github.io/jiggle-kings/"
+      }
+    },
+    "https://junk-run.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://junk-run.pages.dev/"
+      }
+    },
+    "https://tanuu5.github.io/kaiju-dokan/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/kaiju-dokan/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/kaiju-dokan/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/kaiju-dokan/"
+      }
+    },
+    "https://keyfloow.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://keyfloow.netlify.app/"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://last-light-arcade.2020124002.workers.dev/knee-down/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://last-light-arcade.2020124002.workers.dev/knee-down/"
+      }
+    },
+    "https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/066-knights-tour.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/066-knights-tour.html"
+      }
+    },
+    "https://knightmare-medusa-3d.robin-hwang.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://knightmare-medusa-3d.robin-hwang.chatgpt.site/"
+      }
+    },
+    "https://www.bubbbly.com/games/konbini.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebAssembly",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.bubbbly.com/games/konbini.html"
+      }
+    },
+    "https://kowloon-afterimage.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://kowloon-afterimage.vercel.app/cover.jpg",
+        "imageSourceUrl": "https://kowloon-afterimage.vercel.app/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://kurogane.constech.dev/play/start/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://kurogane.constech.dev/_astro/game-en.DCWwSYRR.jpg",
+        "imageSourceUrl": "https://kurogane.constech.dev/play/start/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kurogane.constech.dev/play/start/"
+      }
+    },
+    "https://burakerdemci.com/kagit-kart/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://burakerdemci.com/kagit-kart/"
+      }
+    },
+    "https://kizil-sancak.ozan.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kizil-sancak.ozan.chatgpt.site/"
+      }
+    },
+    "https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/033-stone-labyrinth.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/033-stone-labyrinth.html"
+      }
+    },
+    "https://lagoon-tree-village.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://lagoon-tree-village.netlify.app/"
+      }
+    },
+    "https://landifyoucan.naylalabs.xyz/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://landifyoucan.com/social/game-v1.jpg",
+        "imageSourceUrl": "https://landifyoucan.naylalabs.xyz/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "Web Audio",
+          "WebAssembly",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://landifyoucan.naylalabs.xyz/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game10/index.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game10/index.html"
+      }
+    },
+    "https://tanuu5.github.io/lantern-night/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/lantern-night/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/lantern-night/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/lantern-night/"
+      }
+    },
+    "https://loktar00.github.io/lanternfall/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://tanuu5.github.io/last-courier/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/last-courier/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/last-courier/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/last-courier/"
+      }
+    },
+    "https://lastdrop.tazz.games/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://lastdrop.tazz.games/og.jpg",
+        "imageSourceUrl": "https://lastdrop.tazz.games/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://lastdrop.tazz.games/"
+      }
+    },
+    "https://gordensun.github.io/last-firewall/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gordensun.github.io/last-firewall/"
+      }
+    },
+    "https://play-last-light.kumodeckreview.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://play-last-light.kumodeckreview.chatgpt.site/"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html"
+      }
+    },
+    "https://tomlee2013.github.io/last-train-0317/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tomlee2013.github.io/last-train-0317/"
+      }
+    },
+    "https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzMwMjE1ODgyLmdpZg==/original/hpsixF.gif",
+        "imageSourceUrl": "https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/moyu/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game4/index.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game4/index.html"
+      }
+    },
+    "https://kevintngo.github.io/lumenwake/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://kevintngo.github.io/lumenwake/og.jpg",
+        "imageSourceUrl": "https://kevintngo.github.io/lumenwake/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://luna-crimson-requiem.ponsuke.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://luna-crimson-requiem.ponsuke.chatgpt.site/"
+      }
+    },
+    "https://threapchills.github.io/MagicCarpetWizard/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://threapchills.github.io/MagicCarpetWizard/"
+      }
+    },
+    "https://gavilanbe.github.io/makinamon-pulso/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gavilanbe.github.io/makinamon-pulso/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game15/index.html": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game15/index.html"
+      }
+    },
+    "https://loco306.github.io/martian-shooter/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://loco306.github.io/martian-shooter/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/match/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://albertoit-23.github.io/meridian-line/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://albertoit-23.github.io/meridian-line/"
+      }
+    },
+    "https://jerryliu369.github.io/43gg/?app=meridian-rails": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=meridian-rails"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/"
+      }
+    },
+    "https://mikenevermiss.github.io/midnight-grid/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {}
+    },
+    "https://minimart-lab.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "imageUrl": "https://edgar100800.github.io/MarketGame/share-preview.png?v=2",
+        "imageSourceUrl": "https://minimart-lab.pages.dev/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://minimart-lab.pages.dev/"
+      }
+    },
+    "https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/": {
+      "checkedAt": "2026-12-31T10:38:38Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/"
+      }
+    },
+    "https://pixelplays.games/mini-ramp/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "imageUrl": "https://pixelplays.games/img/mini-ramp-og.png",
+        "imageSourceUrl": "https://pixelplays.games/mini-ramp/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pixelplays.games/mini-ramp/"
+      }
+    },
+    "https://mist-island-lighthouse.rmacus191.chatgpt.site/game/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {}
+    },
+    "https://jerryliu369.github.io/43gg/?app=mistlight-voyage": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=mistlight-voyage"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/"
+      }
+    },
+    "https://moonpaws-northern-forest.alina3am.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://moonpaws-northern-forest.alina3am.chatgpt.site/"
+      }
+    },
+    "https://daapo.itch.io/my-dear": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzMzMTExODY5LmpwZw==/original/nMircL.jpg",
+        "imageSourceUrl": "https://daapo.itch.io/my-dear",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://daapo.itch.io/my-dear"
+      }
+    },
+    "https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/"
+      }
+    },
+    "https://neon-swarm-last-signal.sakugetu.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://neon-swarm-last-signal.sakugetu.chatgpt.site/"
+      }
+    },
+    "https://neonwake.ethraship.com/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://neonwake.ethraship.com/"
+      }
+    },
+    "https://gptaiacademy.com/experiments/times-square-lava/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gptaiacademy.com/experiments/times-square-lava/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/ring/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {}
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/004-lighthouse-keeper-night-watch.html": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/004-lighthouse-keeper-night-watch.html"
+      }
+    },
+    "https://nightshift-arena.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://nightshift-arena.vercel.app/"
+      }
+    },
+    "https://no-moat.petergyang.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://no-moat.petergyang.chatgpt.site/"
+      }
+    },
+    "https://yhy-coding.github.io/fable-works/simon/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://yhy-coding.github.io/fable-works/simon/"
+      }
+    },
+    "https://skibitsky.github.io/normal-service/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "imageUrl": "https://skibitsky.github.io/normal-service/cover.jpg",
+        "imageSourceUrl": "https://skibitsky.github.io/normal-service/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://tanuu5.github.io/nova-lancer/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/nova-lancer/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/nova-lancer/",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "imageUrl": "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/preview.png",
+        "imageSourceUrl": "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gkapusta.github.io/advent-of-slop-09-feline-havoc/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/smash/": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {}
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game8/index.html": {
+      "checkedAt": "2026-12-31T10:38:39Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game8/index.html"
+      }
+    },
+    "https://onemorevine.bennash.dev/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://onemorevine.bennash.dev/og-image.jpg",
+        "imageSourceUrl": "https://onemorevine.bennash.dev/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://onemorevine.bennash.dev/"
+      }
+    },
+    "https://somethingbig.ai/world/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://somethingbig.ai/world/"
+      }
+    },
+    "https://rezait00.github.io/port-solana": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://rezait00.github.io/port-solana"
+      }
+    },
+    "https://shuto-edenfall.tokengremlin.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shuto-edenfall.tokengremlin.chatgpt.site/"
+      }
+    },
+    "https://racing.sideprojects.fun": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://racemycity.com/og.jpg",
+        "imageSourceUrl": "https://racing.sideprojects.fun",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://racing.sideprojects.fun"
+      }
+    },
+    "https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/"
+      }
+    },
+    "https://orbital-meridian-expedition.jakob.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://orbital-meridian-expedition.jakob.chatgpt.site/"
+      }
+    },
+    "https://tanuu5.github.io/out-of-the-box/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/out-of-the-box/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/out-of-the-box/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/out-of-the-box/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game9/index.html": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game9/index.html"
+      }
+    },
+    "https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html"
+      }
+    },
+    "https://alesha-pro.github.io/bench-portal/games/overrun-claude-opus-5.5/index.html": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {}
+    },
+    "https://overslop.nathanschroeder.dev": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://overslop.nathanschroeder.dev/web/overslop.jpg",
+        "imageSourceUrl": "https://overslop.nathanschroeder.dev",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://overslop.nathanschroeder.dev"
+      }
+    },
+    "https://satriodewantono.com/breakdance/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "Cannon.js",
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://satriodewantono.com/breakdance/"
+      }
+    },
+    "https://paku-planet-8fq.steady-tick-1548.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://paku-planet-8fq.steady-tick-1548.chatgpt.site/"
+      }
+    },
+    "https://cahlik.net/palmera-bay/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://cahlik.net/palmera-bay/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/paper/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zhgarylu.github.io/everyday-game/paper/"
+      }
+    },
+    "https://www.paperroute.lol/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://www.paperroute.lol/art/og.png",
+        "imageSourceUrl": "https://www.paperroute.lol/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.paperroute.lol/"
+      }
+    },
+    "https://parallax.dannylimanseta.com/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://parallax.dannylimanseta.com/"
+      }
+    },
+    "https://patrol-autumn-flight.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://patrol-autumn-flight.pages.dev/"
+      }
+    },
+    "https://claude-opus-5-5.riba2534.cn/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://claude-opus-5-5.riba2534.cn/pelican-ride-og.jpg",
+        "imageSourceUrl": "https://claude-opus-5-5.riba2534.cn/",
+        "imageCredit": "Game site link preview",
+        "repoCandidate": "https://github.com/riba2534/claude-opus-5-5-demo",
+        "sourceExplicit": false
+      }
+    },
+    "https://pelican-ride-3d-7rd.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {}
+    },
+    "https://pelicanrun.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pelicanrun.pages.dev/"
+      }
+    },
+    "https://pick-stars.shiningbanjo2.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pick-stars.shiningbanjo2.chatgpt.site/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game31/index.html": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game31/index.html"
+      }
+    },
+    "https://blacktide.ododo1981.chatgpt.site": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://blacktide.ododo1981.chatgpt.site"
+      }
+    },
+    "https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/013-pixel-orchard.html": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/013-pixel-orchard.html"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {}
+    },
+    "https://play-de-claude.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://play-de-claude.vercel.app/"
+      }
+    },
+    "https://pocketatlas.vercel.app/play": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://pocketatlas.vercel.app/pocket-atlas-4af81c9ecc.jpg",
+        "imageSourceUrl": "https://pocketatlas.vercel.app/play",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://pocket-qb-game.weathered-boat-4f14.workers.dev/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://playpocketqb.com/cards/home.png",
+        "imageSourceUrl": "https://pocket-qb-game.weathered-boat-4f14.workers.dev/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pocket-qb-game.weathered-boat-4f14.workers.dev/"
+      }
+    },
+    "https://playpocketqb.com/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://playpocketqb.com/cards/home.png",
+        "imageSourceUrl": "https://playpocketqb.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://playpocketqb.com/"
+      }
+    },
+    "https://shaunprice.github.io/soccer-3d/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js"
+        ],
+        "technologyEvidenceUrl": "https://shaunprice.github.io/soccer-3d/"
+      }
+    },
+    "https://tanuu5.github.io/ponpoko-kart/": {
+      "checkedAt": "2026-12-31T10:38:40Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/ponpoko-kart/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/ponpoko-kart/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/ponpoko-kart/"
+      }
+    },
+    "https://spawn.co/@j/portal-heist/play": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://www.spawn.co/api/og/box?owner=j&game=portal-heist&pic=face&k=17l2ig9",
+        "imageSourceUrl": "https://spawn.co/@j/portal-heist/play",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://spawn.co/@j/portal-heist/play"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game7/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game7/index.html"
+      }
+    },
+    "https://claude-opus-5-5-qqfeiche3d.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "repoCandidate": "https://github.com/riba2534/claude-opus-5-5-demo",
+        "sourceExplicit": false
+      }
+    },
+    "https://sorrycc.github.io/fable-arcade/games/subway-runner/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sorrycc.github.io/fable-arcade/games/subway-runner/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game12/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game12/index.html"
+      }
+    },
+    "https://rain-stage-viii.dsaroha231.workers.dev/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://rain-stage-viii.dsaroha231.workers.dev/"
+      }
+    },
+    "https://rallybenchbymatthewabides.xyz/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {}
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game25/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game25/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game26/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game26/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game5/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game5/index.html"
+      }
+    },
+    "https://p.migdal.pl/advent-of-slop-08-learning-languages/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://p.migdal.pl/advent-of-slop-08-learning-languages/"
+      }
+    },
+    "https://sorrycc.github.io/fable-arcade/games/robot-tennis/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sorrycc.github.io/fable-arcade/games/robot-tennis/"
+      }
+    },
+    "https://rs.devsecai.sh/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://devsecai.sh/og/rogue-signal.jpg?v=33a4ba7b42",
+        "imageSourceUrl": "https://rs.devsecai.sh/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://rs.devsecai.sh/"
+      }
+    },
+    "https://pixelplays.games/laundry/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://pixelplays.games/img/laundry-og.png",
+        "imageSourceUrl": "https://pixelplays.games/laundry/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pixelplays.games/laundry/"
+      }
+    },
+    "https://promptengineer48.github.io/claude-opus-5.5-games/rooftop-sniper/offline/index.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {}
+    },
+    "https://jerryliu369.github.io/43gg/?app=ropebound": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=ropebound"
+      }
+    },
+    "https://lazyluigi.github.io/Rubcraft/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://lazyluigi.github.io/Rubcraft/film/cover.jpg",
+        "imageSourceUrl": "https://lazyluigi.github.io/Rubcraft/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://lazyluigi.github.io/Rubcraft/",
+        "repoCandidate": "https://github.com/LazyLuigi/Rubcraft",
+        "sourceExplicit": false
+      }
+    },
+    "https://bhoult.github.io/phone-games/rufus-crush/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bhoult.github.io/phone-games/rufus-crush/"
+      }
+    },
+    "https://ruhrside.com/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://ruhrside.com/img/share.jpg",
+        "imageSourceUrl": "https://ruhrside.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ruhrside.com/"
+      }
+    },
+    "https://runway-26-hornet.jlo357628.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://runway-26-hornet.jlo357628.chatgpt.site/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/metro/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {}
+    },
+    "https://smashi.app/arcade/saltline-brawl-fable/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://smashi.app/arcade/saltline-brawl-fable/"
+      }
+    },
+    "https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {}
+    },
+    "https://thestringtheories.github.io/Santa-Game/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://thestringtheories.github.io/Santa-Game/flight-preview.jpg",
+        "imageSourceUrl": "https://thestringtheories.github.io/Santa-Game/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://thestringtheories.github.io/Santa-Game/"
+      }
+    },
+    "https://second-sun-play.jimalos.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {}
+    },
+    "https://seiryu.miraicode.one/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://seiryu.miraicode.one/__manus/checkpoint-screenshot.png?v=e4eef52d&badge=0",
+        "imageSourceUrl": "https://seiryu.miraicode.one/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://seiryu.miraicode.one/"
+      }
+    },
+    "https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/preview.png",
+        "imageSourceUrl": "https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/"
+      }
+    },
+    "https://bkotrys.github.io/advent-of-slop-09-feline-havoc/": {
+      "checkedAt": "2026-12-31T10:38:41Z",
+      "value": {
+        "imageUrl": "https://bkotrys.github.io/advent-of-slop-09-feline-havoc/preview.png",
+        "imageSourceUrl": "https://bkotrys.github.io/advent-of-slop-09-feline-havoc/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bkotrys.github.io/advent-of-slop-09-feline-havoc/"
+      }
+    },
+    "https://shadow-war-1.cloud.run/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shadow-war-1.cloud.run/"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/"
+      }
+    },
+    "https://sites.uravation.com/shibuya-afterglow/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://sites.uravation.com/shibuya-afterglow/og-afterglow.jpg",
+        "imageSourceUrl": "https://sites.uravation.com/shibuya-afterglow/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sites.uravation.com/shibuya-afterglow/"
+      }
+    },
+    "https://korusagi.itch.io/shoreshot": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://img.itch.zone/aW1nLzMwOTUzNjA0LnBuZw==/original/yj91TT.png",
+        "imageSourceUrl": "https://korusagi.itch.io/shoreshot",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://korusagi.itch.io/shoreshot"
+      }
+    },
+    "https://dquanbui.github.io/shutterpine/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://dquanbui.github.io/shutterpine/"
+      }
+    },
+    "https://sael.net/siege": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://sael.net/siege/og.png",
+        "imageSourceUrl": "https://sael.net/siege",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGPU",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sael.net/siege"
+      }
+    },
+    "https://tanuu5.github.io/signal-dilemma/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/signal-dilemma/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/signal-dilemma/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/signal-dilemma/"
+      }
+    },
+    "https://games.melihkarakelle.com/silentkiller/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://games.melihkarakelle.com/silentkiller/share.jpg",
+        "imageSourceUrl": "https://games.melihkarakelle.com/silentkiller/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://games.melihkarakelle.com/silentkiller/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/chip/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://silicon-seduction.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://silicon-seduction.vercel.app/"
+      }
+    },
+    "https://atharva-729.github.io/claude-makes-games/runs/L1/fable-careful/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://atharva-729.github.io/claude-makes-games/runs/L1/fable-careful/"
+      }
+    },
+    "https://skybound.apps.grok.bot/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://skybound.apps.grok.bot/__cursor/preview-card.png?v=OgcixTcoF3v8YlxElT5_AP",
+        "imageSourceUrl": "https://skybound.apps.grok.bot/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://skybound.apps.grok.bot/"
+      }
+    },
+    "https://skybound-starwake.tinyrain33.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://skybound-starwake.tinyrain33.chatgpt.site/share.jpg",
+        "imageSourceUrl": "https://skybound-starwake.tinyrain33.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://skybound-starwake.tinyrain33.chatgpt.site/"
+      }
+    },
+    "https://millzach.github.io/skybreak/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://millzach.github.io/skybreak/preview/poster.jpg",
+        "imageSourceUrl": "https://millzach.github.io/skybreak/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://millzach.github.io/skybreak/"
+      }
+    },
+    "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/"
+      }
+    },
+    "https://joji228.github.io/SkyGlide/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://skyhold.lol/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://skyhold-ten.vercel.app/poster.jpg",
+        "imageSourceUrl": "https://skyhold.lol/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://skyhold.lol/"
+      }
+    },
+    "https://kjlkurt.github.io/waterslide-game-opus-5.5/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kjlkurt.github.io/waterslide-game-opus-5.5/"
+      }
+    },
+    "https://games.tslop.org/slopwater/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://games.tslop.org/slopwater/share.jpg",
+        "imageSourceUrl": "https://games.tslop.org/slopwater/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://games.tslop.org/slopwater/"
+      }
+    },
+    "https://games.tslop.org/slopwater-opus/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://games.tslop.org/slopwater-opus/icons/cover.jpg",
+        "imageSourceUrl": "https://games.tslop.org/slopwater-opus/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGPU",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://games.tslop.org/slopwater-opus/"
+      }
+    },
+    "https://slop.cc/smoov": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://zhgarylu.github.io/everyday-game/eat/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://snakeboard.wasmer.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://snakeboard.wasmer.app/"
+      }
+    },
+    "https://jerryliu369.github.io/43gg/?app=snow-rush": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jerryliu369.github.io/43gg/?app=snow-rush"
+      }
+    },
+    "https://bonjour-high.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+        "imageSourceUrl": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A"
+      }
+    },
+    "https://opivankristovi.github.io/Claude_Code_Games/Space-Fodder/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://opivankristovi.github.io/Claude_Code_Games/Space-Fodder/"
+      }
+    },
+    "https://swingverse.app": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://swingverse.app/share.jpg?v=ae3bb2d9f4",
+        "imageSourceUrl": "https://swingverse.app",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://swingverse.app"
+      }
+    },
+    "https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/merit/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://kjlkurt.github.io/waterslide-game-astra/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kjlkurt.github.io/waterslide-game-astra/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game/index.html"
+      }
+    },
+    "https://aibengineering.github.io/sprout-quest/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/"
+      }
+    },
+    "https://stadium-elite.mindblown.ai/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://stadium-elite.mindblown.ai/thumb.webp",
+        "imageSourceUrl": "https://stadium-elite.mindblown.ai/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://stadium-elite.mindblown.ai/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game20/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game20/index.html"
+      }
+    },
+    "https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://kevintngo.github.io/starglade-astra/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://kevintngo.github.io/starglade-astra/starglade.jpg",
+        "imageSourceUrl": "https://kevintngo.github.io/starglade-astra/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kevintngo.github.io/starglade-astra/"
+      }
+    },
+    "https://pixelplays.games/stari-most/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://pixelplays.games/img/stari-most-og.png",
+        "imageSourceUrl": "https://pixelplays.games/stari-most/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pixelplays.games/stari-most/"
+      }
+    },
+    "https://storm-passage.pages.dev": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://storm-passage.pages.dev"
+      }
+    },
+    "https://storm-race.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://strada-passo-sera.lexn8.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://strada-passo-sera.lexn8.chatgpt.site/strada.png",
+        "imageSourceUrl": "https://strada-passo-sera.lexn8.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://strada-passo-sera.lexn8.chatgpt.site/"
+      }
+    },
+    "https://wquguru.github.io/fable52-fps-repro/demos/04-fps/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://wquguru.github.io/fable52-fps-repro/demos/04-fps/"
+      }
+    },
+    "https://sudestada.firt.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sudestada.firt.chatgpt.site/"
+      }
+    },
+    "https://www.playsummitvalley.com/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://www.playsummitvalley.com/landing/cover.jpg",
+        "imageSourceUrl": "https://www.playsummitvalley.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.playsummitvalley.com/"
+      }
+    },
+    "https://sunbreak-arcade.jay-2fd.workers.dev/ultra/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sunbreak-arcade.jay-2fd.workers.dev/ultra/"
+      }
+    },
+    "https://wesche.com/lab/astra/boat-explorer/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://wesche.com/lab/astra/boat-explorer/"
+      }
+    },
+    "https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html"
+      }
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/031-tangram-menagerie.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/031-tangram-menagerie.html"
+      }
+    },
+    "https://tanuu5.github.io/tanuki-rush/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/tanuki-rush/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/tanuki-rush/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/tanuki-rush/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/wushu/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zhgarylu.github.io/everyday-game/wushu/"
+      }
+    },
+    "https://nim442.github.io/cdmx-eagle/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://nim442.github.io/cdmx-eagle/"
+      }
+    },
+    "https://terrabrowser.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://terrabrowser.vercel.app"
+      }
+    },
+    "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html"
+      }
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/056-the-combination.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/056-the-combination.html"
+      }
+    },
+    "https://themizeguy.github.io/fable-5.2-potatobench/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://themizeguy.github.io/fable-5.2-potatobench/"
+      }
+    },
+    "https://zhgarylu.github.io/everyday-game/rider/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://www.spawn.co/@izkimar/the-crownless/play": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://www.spawn.co/api/og/box?owner=izkimar&game=the-crownless&pic=face&k=12vrala",
+        "imageSourceUrl": "https://www.spawn.co/@izkimar/the-crownless/play",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "WebGPU",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.spawn.co/@izkimar/the-crownless/play"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game16/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game16/index.html"
+      }
+    },
+    "https://bubbbly.com/404": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://cnvs.dev/opusmo/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://cnvs.dev/opusmo/"
+      }
+    },
+    "https://sael.net/final-boss": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://rumor.lab.sael.net/og.png",
+        "imageSourceUrl": "https://sael.net/final-boss",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sael.net/final-boss"
+      }
+    },
+    "https://sashatchersunov6-rgb.github.io/lisenok-game/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://sashatchersunov6-rgb.github.io/lisenok-game/"
+      }
+    },
+    "https://vale-dos-vinhedos.lucas579686.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://vale-dos-vinhedos.lucas579686.chatgpt.site/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game17/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game17/index.html"
+      }
+    },
+    "https://gptaiacademy.com/experiments/the-last-flight/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://gptaiacademy.com/experiments/the-last-flight/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game18/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game18/index.html"
+      }
+    },
+    "https://the-most-annoying-game-ever.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://the-most-annoying-game-ever.netlify.app/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game14/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game14/index.html"
+      }
+    },
+    "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html"
+      }
+    },
+    "https://vheissu.github.io/hit-and-run-web/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://vheissu.github.io/hit-and-run-web/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html"
+      }
+    },
+    "https://mindblown.ai/games/the-sunshard": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://the-sunshard.mindblown.ai/thumb.webp?mbv=6619c8bb73dd3",
+        "imageSourceUrl": "https://mindblown.ai/games/the-sunshard",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://mindblown.ai/games/the-sunshard"
+      }
+    },
+    "https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://patch.gg/blendi/the-wandering-house": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://patch.gg/api/cards/block/blendi/the-wandering-house?v=1308ba2dc2ddb949",
+        "imageSourceUrl": "https://patch.gg/blendi/the-wandering-house",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://patch.gg/blendi/the-wandering-house"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game21/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game21/index.html"
+      }
+    },
+    "https://loktar00.github.io/llm-test-pages/fable52-hang-glider/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://claude.ai/artifact/7oqt7kpFXbzUNrziLSJQ9C": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+        "imageSourceUrl": "https://claude.ai/artifact/7oqt7kpFXbzUNrziLSJQ9C",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://claude.ai/artifact/7oqt7kpFXbzUNrziLSJQ9C"
+      }
+    },
+    "https://spring-flight.magnificentepoch810980.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://spring-flight.magnificentepoch810980.chatgpt.site/profile.webp",
+        "imageSourceUrl": "https://spring-flight.magnificentepoch810980.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://spring-flight.magnificentepoch810980.chatgpt.site/"
+      }
+    },
+    "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://tidal-rush-paradise-gp.skirano.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://tidal-rush-paradise-gp.chatgpt.site/og.png",
+        "imageSourceUrl": "https://tidal-rush-paradise-gp.skirano.chatgpt.site/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tidal-rush-paradise-gp.skirano.chatgpt.site/"
+      }
+    },
+    "https://bench-portal.pages.dev/games/kart-astra-solo/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bench-portal.pages.dev/games/kart-astra-solo/"
+      }
+    },
+    "https://dgreenheck.github.io/tidewater/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://dgreenheck.github.io/tidewater/"
+      }
+    },
+    "https://pixelplays.games/tie-break/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://pixelplays.games/img/tie-break-og.png",
+        "imageSourceUrl": "https://pixelplays.games/tie-break/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://pixelplays.games/tie-break/"
+      }
+    },
+    "https://play-times-table.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://play-times-table.netlify.app/card.jpg",
+        "imageSourceUrl": "https://play-times-table.netlify.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://play-times-table.netlify.app/"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game19/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game19/index.html"
+      }
+    },
+    "https://jakozaur.github.io/advent-of-slop-10-musical-instrument/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://jakozaur.github.io/advent-of-slop-10-musical-instrument/preview.png",
+        "imageSourceUrl": "https://jakozaur.github.io/advent-of-slop-10-musical-instrument/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://jakozaur.github.io/advent-of-slop-10-musical-instrument/"
+      }
+    },
+    "https://www.roblox.com/games/103428066114188/Tokyo-Showcase": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://tr.rbxcdn.com/180DAY-3d56ce527cc05f5ddaa6c504685e2a57/500/280/Image/Jpeg/noFilter",
+        "imageSourceUrl": "https://www.roblox.com/games/103428066114188/Tokyo-Showcase",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "React",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://www.roblox.com/games/103428066114188/Tokyo-Showcase"
+      }
+    },
+    "https://alexkli.github.io/toon-prix/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://alexkli.github.io/toon-prix/"
+      }
+    },
+    "https://kevintngo.github.io/dungeon-game/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://kevintngo.github.io/dungeon-game/og.jpg",
+        "imageSourceUrl": "https://kevintngo.github.io/dungeon-game/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kevintngo.github.io/dungeon-game/"
+      }
+    },
+    "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/068-gelato-tower.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/068-gelato-tower.html"
+      }
+    },
+    "https://truco-argentino-pampa-arcade.firt.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://truco-argentino-pampa-arcade.firt.chatgpt.site/"
+      }
+    },
+    "https://basemazab.github.io/tuktuk/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://basemazab.github.io/tuktuk/"
+      }
+    },
+    "https://turbo-kart-gp-6e9.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://turbo-kart-gp-6e9.pages.dev/og.jpg",
+        "imageSourceUrl": "https://turbo-kart-gp-6e9.pages.dev/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://turbo-kart-gp-6e9.pages.dev/"
+      }
+    },
+    "https://bridge-mind.github.io/turbo-kart-rally/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bridge-mind.github.io/turbo-kart-rally/"
+      }
+    },
+    "https://bridge-mind.github.io/turbo-kart-rush/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bridge-mind.github.io/turbo-kart-rush/"
+      }
+    },
+    "https://turbo-stack-nine.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://turbo-stack-nine.vercel.app/"
+      }
+    },
+    "https://hiloki.ai/fall/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://hiloki.ai/fall/cover.jpg",
+        "imageSourceUrl": "https://hiloki.ai/fall/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://hiloki.ai/fall/"
+      }
+    },
+    "https://undertow.anshu.dev": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://undertow.anshu.dev/cover.jpg",
+        "imageSourceUrl": "https://undertow.anshu.dev",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://undertow.anshu.dev"
+      }
+    },
+    "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html"
+      }
+    },
+    "https://underwritten.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://underwritten.netlify.app/og-image.png",
+        "imageSourceUrl": "https://underwritten.netlify.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://underwritten.netlify.app/"
+      }
+    },
+    "https://universe-duel.vercel.app": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://universe-duel.vercel.app"
+      }
+    },
+    "https://tetriss22.github.io/unwritten/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tetriss22.github.io/unwritten/"
+      }
+    },
+    "https://agentgames.dev/play/veilfall": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://agentgames.dev/thumb/g_trajNZNkTBrqh5JD/veilfall-cover?v=1789513669",
+        "imageSourceUrl": "https://agentgames.dev/play/veilfall",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://agentgames.dev/play/veilfall"
+      }
+    },
+    "https://vertical-tower-rpn.rpn24.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://vertical-tower-rpn.rpn24.chatgpt.site/"
+      }
+    },
+    "https://vesperborn.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {}
+    },
+    "https://heat.pplx.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://heat.pplx.app/"
+      }
+    },
+    "https://vippi.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://vippi.vercel.app/"
+      }
+    },
+    "https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/"
+      }
+    },
+    "https://kevintngo.github.io/voidlight/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://kevintngo.github.io/voidlight/"
+      }
+    },
+    "https://bench-portal.pages.dev/games/voidrunner-astra/": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bench-portal.pages.dev/games/voidrunner-astra/"
+      }
+    },
+    "https://bubucn.com/en/ai-model-evals/voxel-musou": {
+      "checkedAt": "2026-12-31T10:38:43Z",
+      "value": {
+        "imageUrl": "https://bubucn.com/og/eval-voxel-musou.png",
+        "imageSourceUrl": "https://bubucn.com/en/ai-model-evals/voxel-musou",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bubucn.com/en/ai-model-evals/voxel-musou",
+        "repoCandidate": "https://github.com/mike007jd/voxel-musou",
+        "sourceExplicit": true
+      }
+    },
+    "https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html"
+      }
+    },
+    "https://tanuu5.github.io/water-game/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "imageUrl": "https://tanuu5.github.io/water-game/og-image.jpg",
+        "imageSourceUrl": "https://tanuu5.github.io/water-game/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://tanuu5.github.io/water-game/"
+      }
+    },
+    "https://bike.daracloud.uk": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "imageUrl": "https://bike.daracloud.uk/og.jpg",
+        "imageSourceUrl": "https://bike.daracloud.uk",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bike.daracloud.uk"
+      }
+    },
+    "https://mrybok.github.io/SlopSweeper/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://mrybok.github.io/SlopSweeper/"
+      }
+    },
+    "https://play.blcnyy.dev/whisker-bay": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "imageUrl": "https://play.blcnyy.dev/media/whisker-bay-share.jpg?v=07bacf2ad9",
+        "imageSourceUrl": "https://play.blcnyy.dev/whisker-bay",
+        "imageCredit": "Game site link preview"
+      }
+    },
+    "https://whisperwood-travelers.nano-live2d-studio.workers.dev/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://whisperwood-travelers.nano-live2d-studio.workers.dev/"
+      }
+    },
+    "https://atharva-729.github.io/claude-makes-games/runs/A1/fable-careful/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://atharva-729.github.io/claude-makes-games/runs/A1/fable-careful/"
+      }
+    },
+    "https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html"
+      }
+    },
+    "https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html"
+      }
+    },
+    "https://lambent-frangollo-b5122a.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://lambent-frangollo-b5122a.netlify.app/"
+      }
+    },
+    "https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html"
+      }
+    },
+    "https://wreckchair.vercel.app/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://wreckchair.vercel.app/"
+      }
+    },
+    "https://wrongwaychicken.ohscene.com/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "imageUrl": "https://wrongwaychicken.ohscene.com/brand/preview.jpg",
+        "imageSourceUrl": "https://wrongwaychicken.ohscene.com/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://wrongwaychicken.ohscene.com/"
+      }
+    },
+    "https://justaboringname.github.io/youyuan/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {}
+    },
+    "https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/"
+      }
+    },
+    "https://ishtian-revee.github.io/zig-zag-dash/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://ishtian-revee.github.io/zig-zag-dash/"
+      }
+    },
+    "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "HTML5 Canvas",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"
+      }
+    },
+    "https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "Three.js",
+          "WebGL",
+          "HTML5 Canvas",
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/"
+      }
+    },
+    "https://zork-underground-empire.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "imageUrl": "https://zork-underground-empire.netlify.app/social/zork-social.jpg",
+        "imageSourceUrl": "https://zork-underground-empire.netlify.app/",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://zork-underground-empire.netlify.app/"
+      }
+    },
+    "https://fluffy-biscotti-dad318.netlify.app/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "Web Audio",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://fluffy-biscotti-dad318.netlify.app/"
+      }
+    },
+    "https://dave-2cm.pages.dev/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {}
+    },
+    "https://mir176-dragon-warrior.geekcatxx.chatgpt.site/": {
+      "checkedAt": "2026-12-31T10:38:44Z",
+      "value": {
+        "detectedTechnologies": [
+          "WebGL",
+          "Web Audio",
+          "WebAssembly",
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://mir176-dragon-warrior.geekcatxx.chatgpt.site/"
       }
     }
   }
