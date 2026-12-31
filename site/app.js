@@ -225,7 +225,9 @@ function initFeaturedSlideshow() {
     slides.forEach((slide, i) => { slide.hidden = i !== current; });
     controls.querySelector('.featured-position').textContent = (current + 1) + ' / ' + slides.length;
     for (const image of slides[current].querySelectorAll("img[data-src]")) loadPreview(image, current === 0 ? "high" : "auto");
-    for (const image of slides[(current + 1) % slides.length].querySelectorAll("img[data-src]")) loadPreview(image, "low");
+    if (current !== 0 || document.readyState === "complete") {
+      for (const image of slides[(current + 1) % slides.length].querySelectorAll("img[data-src]")) loadPreview(image, "low");
+    }
   }
   function schedule() {
     clearInterval(timer);
@@ -251,8 +253,9 @@ function initFeaturedSlideshow() {
     if (navigator.connection?.saveData || /(^|-)2g$/.test(navigator.connection?.effectiveType || "")) return;
     for (const image of stage.querySelectorAll("img[data-src]")) loadPreview(image, "low");
   };
-  if ("requestIdleCallback" in window) requestIdleCallback(warm, {timeout:2500});
-  else setTimeout(warm, 1200);
+  const warmLater = () => setTimeout(warm, 8000);
+  if (document.readyState === "complete") warmLater();
+  else window.addEventListener("load", warmLater, {once:true});
   schedule();
 }
 initFeaturedSlideshow();
