@@ -49,7 +49,7 @@ try {
   await page.locator('[data-slide="next"]').click();
   assert.equal(await page.locator('.featured-position').innerText(), '2 / 5');
   await page.locator('[data-slide="prev"]').click();
-  await page.locator('#filters summary').click();
+  if (!(await page.locator('#filters').evaluate(el => el.open))) await page.locator('#filters summary').click();
   assert.equal(await page.evaluate(() => Boolean(window.jQuery?.fn?.select2)), true);
   const expectedTotal = Number((await page.locator('#total').innerText()).replace(/,/g,''));
   assert.ok(expectedTotal >= 467);
@@ -125,7 +125,7 @@ try {
 
   const title = await page.locator('#grid .card-title').first().innerText();
   await page.locator('#search').fill(title);
-  await page.waitForFunction(value => [...document.querySelectorAll('.card-title')].some(el => el.textContent === value), title);
+  await page.waitForFunction(value => [...document.querySelectorAll('#grid .card-title')].some(el => el.textContent === value), title);
   await page.locator('#reset').click();
   await waitForResults();
 
@@ -188,6 +188,11 @@ try {
   }
   assert.deepEqual(errors, []);
   console.log('Browser tests passed: local Select2 on every select, searchable single and multi-selects, clear/reset, URL restore, submission modal, lazy data, saved games, pagination, detail, SEO, mobile layout and five locales.');
+} catch (error) {
+  const {mkdir} = await import('node:fs/promises');
+  await mkdir('reports', {recursive:true});
+  await page.screenshot({path:'reports/browser-failure.png', fullPage:true}).catch(() => {});
+  throw error;
 } finally {
   await browser.close();
 }
