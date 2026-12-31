@@ -27,7 +27,12 @@
       "stars": 29,
       "imageUrl": "https://raw.githubusercontent.com/theolundqvist/frontier-games/main/media/yarn-planet/preview.webp",
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/yarn-planet",
-      "imageCredit": "Frontier Games gallery preview"
+      "imageCredit": "Frontier Games gallery preview",
+      "repoUrl": "https://github.com/makerjackie/yarn-planet",
+      "forks": 10,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-01T04:03:19Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z"
     },
     {
       "id": "starknightt.github.io/wave-ride",
@@ -51,7 +56,12 @@
       "slug": "wave-ride-747a545862",
       "sourceUrl": "https://github.com/StarKnightt/wave-ride",
       "license": "MIT",
-      "stars": 22
+      "stars": 22,
+      "repoUrl": "https://github.com/StarKnightt/wave-ride",
+      "forks": 5,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-22T15:09:04Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z"
     },
     {
       "id": "breakline-speedball.openai.chatgpt.site",
@@ -91,7 +101,16 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "drive-to-2077-94fe9cbf6e",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "repoUrl": "https://github.com/kerem-turhan/drive-to-2077",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-23T16:20:53Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z",
+      "imageUrl": "https://kerem-turhan.github.io/drive-to-2077/card.jpg",
+      "imageSourceUrl": "https://kerem-turhan.github.io/drive-to-2077/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "dust-crown.higgsfield.app",
@@ -133,7 +152,14 @@
       "recognition": "Adamental Gaming video selection",
       "imageUrl": "https://agentplugins.pro/gallery-media/claude-opus-5-6-games/fall-up.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/fall-up/",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/kerem-turhan/fall-up",
+      "stars": 2,
+      "forks": 1,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-24T11:02:19Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z"
     },
     {
       "id": "tesana.com/game/hockey-online",
@@ -154,7 +180,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "hockey-online-18a49470f9",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/game_posters/2026/12/23/hockey-poster.webp",
+      "imageSourceUrl": "https://tesana.com/game/hockey-online",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "ligne-morte-arcade.openai.chatgpt.site",
@@ -192,7 +221,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "low-sun-4a7010897e",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://claude.ai/images/artifact-icons/cards/artifact.png",
+      "imageSourceUrl": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "meshy.land/s/gkhtrg",
@@ -213,7 +245,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "meshy-rally-championship-c4901848db",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://www.meshy.ai/api/3d-games/mrc-meshy-rally-championship-xpa4bapetyl7/share-card/1-5fce73f95f37.jpg",
+      "imageSourceUrl": "https://meshy.land/s/gKHTRg",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "split82.itch.io/no-flat-ground",
@@ -257,7 +292,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "paradise-coast-87-84af6559eb",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://paradisecoast87.com/icons/og/og_game.jpg",
+      "imageSourceUrl": "https://paradisecoast87.com/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "tesana.com/game/ripped-apart",
@@ -277,7 +315,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "ripped-apart-b268b11612",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/marketing/covers/2026-12/ripped-apart/ripped-apart-poster-8357aa41.webp",
+      "imageSourceUrl": "https://tesana.com/game/ripped-apart",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "cocolitocollective.itch.io/sky-patent",
@@ -298,7 +339,10 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": true,
       "slug": "sky-patent-ea390f3e0a",
-      "recognition": "#1 Fun, Jamference Hack 2"
+      "recognition": "#1 Fun, Jamference Hack 2",
+      "imageUrl": "https://img.itch.zone/aW1nLzMxMTMwMTUwLnBuZw==/original/Q8VbVL.png",
+      "imageSourceUrl": "https://cocolitocollective.itch.io/sky-patent",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "pokeable.app/games/sleverest",
@@ -318,7 +362,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "sleverest-d6213270ba",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://pokeable.app/builds/sleverest/thumb.webp?v=5ffaac7e1b",
+      "imageSourceUrl": "https://pokeable.app/games/sleverest",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "thinair.hridya.tech",
@@ -340,7 +387,10 @@
       "addedAt": "2026-12-31T09:15:00Z",
       "featured": true,
       "slug": "thin-air-1bd2e3206b",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "imageUrl": "https://thinair.hridya.tech/social.jpg",
+      "imageSourceUrl": "https://thinair.hridya.tech/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "spawnite.com/games/too-close/85618478",
@@ -363,7 +413,16 @@
       "slug": "too-close-23ff7b4f32",
       "sourceUrl": "https://github.com/spawnite/arcade/tree/main/too-close",
       "license": "MIT-0",
-      "recognition": "Adamental Gaming video selection"
+      "recognition": "Adamental Gaming video selection",
+      "repoUrl": "https://github.com/spawnite/arcade",
+      "stars": 41,
+      "forks": 18,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-27T06:33:50Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z",
+      "imageUrl": "https://spawnite.com/pictures/85618478/668f618c0bd37a132599e2bff1efa800fb84d22deb06fb117147bc2bf9039838.jpg/r2/share.jpg",
+      "imageSourceUrl": "https://spawnite.com/games/too-close/85618478",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "medkit-app.vercel.app",
@@ -382,7 +441,12 @@
       "featured": false,
       "slug": "medkit-cea8d928d5",
       "sourceUrl": "https://github.com/bedriyan/medkit-app",
-      "stars": 339
+      "stars": 339,
+      "repoUrl": "https://github.com/bedriyan/medkit-app",
+      "forks": 72,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-04-26T00:40:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z"
     },
     {
       "id": "sakura.billpwchan.art",
@@ -402,7 +466,15 @@
       "slug": "sakura-fantasy-e7789d3d2b",
       "sourceUrl": "https://github.com/billpwchan/sakura-fantasy",
       "license": "MIT",
-      "stars": 177
+      "stars": 177,
+      "repoUrl": "https://github.com/billpwchan/sakura-fantasy",
+      "forks": 19,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-26T08:47:53Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z",
+      "imageUrl": "https://sakura.billpwchan.art/og.jpg",
+      "imageSourceUrl": "https://sakura.billpwchan.art/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "infinite-pokemon-blond.vercel.app",
@@ -424,7 +496,15 @@
       "slug": "infinite-pok-mon-58f1f01653",
       "sourceUrl": "https://github.com/Shellishack/infinite-pokemon",
       "license": "MIT",
-      "stars": 147
+      "stars": 147,
+      "repoUrl": "https://github.com/Shellishack/infinite-pokemon",
+      "forks": 9,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-09-20T19:53:46Z",
+      "statsUpdatedAt": "2026-12-31T09:40:17Z",
+      "imageUrl": "https://infinite-pokemon-clay-pulse.vercel.app/branding/app-icon.png",
+      "imageSourceUrl": "https://infinite-pokemon-blond.vercel.app/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "jbang2004.github.io/long-wind",
@@ -444,7 +524,12 @@
       "slug": "long-wind-f2bed59e11",
       "sourceUrl": "https://github.com/jbang2004/long-wind",
       "license": "NOASSERTION",
-      "stars": 137
+      "stars": 137,
+      "repoUrl": "https://github.com/jbang2004/long-wind",
+      "forks": 54,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-29T07:21:09Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "zenith.billpwchan.art",
@@ -465,7 +550,15 @@
       "slug": "neon-zenith-116eb36e7c",
       "sourceUrl": "https://github.com/billpwchan/neon-zenith",
       "license": "MIT",
-      "stars": 92
+      "stars": 92,
+      "repoUrl": "https://github.com/billpwchan/neon-zenith",
+      "forks": 13,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-26T09:31:32Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://zenith.billpwchan.art/og.jpg?2",
+      "imageSourceUrl": "https://zenith.billpwchan.art/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "tokyo-subway-sim-13r.virtualreality602693.chatgpt.site",
@@ -487,7 +580,15 @@
       "slug": "tokyo-subway-simulator-d563cc969a",
       "sourceUrl": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
       "license": "MIT",
-      "stars": 52
+      "stars": 52,
+      "repoUrl": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
+      "forks": 6,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-19T12:16:52Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/art/photo/G.webp",
+      "imageSourceUrl": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "andyhuo520.github.io/grandma-gta",
@@ -507,7 +608,12 @@
       "slug": "gta-11c477bedf",
       "sourceUrl": "https://github.com/andyhuo520/grandma-gta",
       "license": "NOASSERTION",
-      "stars": 27
+      "stars": 27,
+      "repoUrl": "https://github.com/andyhuo520/grandma-gta",
+      "forks": 14,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-10-09T03:47:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "bridge-mind.github.io/apex-formula",
@@ -531,7 +637,12 @@
       "license": "MIT",
       "imageCredit": "Frontier Games gallery preview",
       "subgenre": "Racing",
-      "stars": 15
+      "stars": 15,
+      "repoUrl": "https://github.com/bridge-mind/apex-formula",
+      "forks": 16,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-09-02T17:33:40Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "starknightt.github.io/mountain-king",
@@ -551,7 +662,12 @@
       "slug": "mountain-king-fe7bfeb2e7",
       "sourceUrl": "https://github.com/StarKnightt/mountain-king",
       "license": "MIT",
-      "stars": 10
+      "stars": 10,
+      "repoUrl": "https://github.com/StarKnightt/mountain-king",
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-25T17:01:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "star-crusade.netlify.app",
@@ -572,7 +688,12 @@
       "featured": false,
       "slug": "star-crusade-00898df970",
       "sourceUrl": "https://github.com/markets/star-crusade",
-      "stars": 9
+      "stars": 9,
+      "repoUrl": "https://github.com/markets/star-crusade",
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2025-08-30T13:07:31Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "flight-sim-sandy.vercel.app",
@@ -593,7 +714,12 @@
       "featured": false,
       "slug": "fable-flight-browser-flight-trainer-41e7d7520d",
       "sourceUrl": "https://github.com/Arnie016/flight-simulator-fable5",
-      "stars": 8
+      "stars": 8,
+      "repoUrl": "https://github.com/Arnie016/flight-simulator-fable5",
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-10-01T00:01:48Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "kekel87.github.io/pokemon-tactics",
@@ -613,7 +739,12 @@
       "slug": "pokemon-tactics-bd9cce5739",
       "sourceUrl": "https://github.com/kekel87/pokemon-tactics",
       "license": "NOASSERTION",
-      "stars": 8
+      "stars": 8,
+      "repoUrl": "https://github.com/kekel87/pokemon-tactics",
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-31T09:28:08Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "starknightt.github.io/coast-run",
@@ -633,7 +764,15 @@
       "slug": "coast-run-2e3571fc96",
       "sourceUrl": "https://github.com/StarKnightt/coast-run",
       "license": "MIT",
-      "stars": 6
+      "stars": 6,
+      "repoUrl": "https://github.com/StarKnightt/coast-run",
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-22T15:08:03Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://starknightt.github.io/coast-run/media/og.png",
+      "imageSourceUrl": "https://starknightt.github.io/coast-run/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "osdos.tv",
@@ -655,7 +794,15 @@
       "slug": "osd-os-4ad48d540c",
       "sourceUrl": "https://github.com/mehmetraif/OSD-OS",
       "license": "GPL-3.0",
-      "stars": 6
+      "stars": 6,
+      "repoUrl": "https://github.com/mehmetraif/OSD-OS",
+      "forks": 0,
+      "language": "C++",
+      "githubUpdatedAt": "2026-12-31T09:24:07Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://osdos.tv/assets/osdos-on-a-crt.jpg",
+      "imageSourceUrl": "https://osdos.tv/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "starknightt.github.io/sky-whale",
@@ -675,7 +822,15 @@
       "slug": "sky-whale-dc6b328a05",
       "sourceUrl": "https://github.com/StarKnightt/sky-whale",
       "license": "MIT",
-      "stars": 6
+      "stars": 6,
+      "repoUrl": "https://github.com/StarKnightt/sky-whale",
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-22T15:08:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://starknightt.github.io/sky-whale/media/og.png",
+      "imageSourceUrl": "https://starknightt.github.io/sky-whale/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "ammosu.github.io/aurelia-isle-of-light",
@@ -695,7 +850,12 @@
       "slug": "aurelia-isle-of-light-a12b480ffc",
       "sourceUrl": "https://github.com/ammosu/aurelia-isle-of-light",
       "license": "MIT",
-      "stars": 5
+      "stars": 5,
+      "repoUrl": "https://github.com/ammosu/aurelia-isle-of-light",
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-13T15:02:45Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "gtausterity.vercel.app",
@@ -717,7 +877,12 @@
       "slug": "grand-theft-austerity-open-world-482de49abf",
       "sourceUrl": "https://github.com/alexdevmotion/grand-theft-austerity-open-world",
       "license": "MIT",
-      "stars": 5
+      "stars": 5,
+      "repoUrl": "https://github.com/alexdevmotion/grand-theft-austerity-open-world",
+      "forks": 1,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-09-05T12:28:52Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "datoway.github.io/theterminal",
@@ -741,7 +906,12 @@
       "license": "MIT",
       "imageCredit": "Frontier Games gallery preview",
       "subgenre": "Logistics",
-      "stars": 4
+      "stars": 4,
+      "repoUrl": "https://github.com/Datoway/TheTerminal",
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-10-29T08:49:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z"
     },
     {
       "id": "tire-money.vercel.app",
@@ -761,7 +931,15 @@
       "slug": "tire-money-d50803eb55",
       "sourceUrl": "https://github.com/DanteboIz420/tire-money",
       "license": "MIT",
-      "stars": 4
+      "stars": 4,
+      "repoUrl": "https://github.com/DanteboIz420/tire-money",
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-22T16:59:52Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://tire-money.vercel.app/preview.jpg",
+      "imageSourceUrl": "https://tire-money.vercel.app",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "grand-theft-austerity.vercel.app",
@@ -783,7 +961,15 @@
       "slug": "deprecated-original-hackathon-version-483461d7bf",
       "sourceUrl": "https://github.com/alexdevmotion/grand-theft-austerity",
       "license": "MIT",
-      "stars": 4
+      "stars": 4,
+      "repoUrl": "https://github.com/alexdevmotion/grand-theft-austerity",
+      "forks": 1,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-08-01T13:47:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://grand-theft-austerity.vercel.app/social/grand-theft-austerity-og.png",
+      "imageSourceUrl": "https://grand-theft-austerity.vercel.app/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "haldane4.denisbondare.com",
@@ -805,7 +991,15 @@
       "slug": "haldane-4-1109728876",
       "sourceUrl": "https://github.com/denisbondare/haldane-4",
       "license": "NOASSERTION",
-      "stars": 3
+      "stars": 3,
+      "repoUrl": "https://github.com/denisbondare/haldane-4",
+      "forks": 1,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-05-16T20:52:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://haldane4.denisbondare.com/haldane4_preview_x.png",
+      "imageSourceUrl": "https://haldane4.denisbondare.com",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "starknightt.github.io/nine-lives-home",
@@ -825,7 +1019,15 @@
       "slug": "nine-lives-home-5c8721f44f",
       "sourceUrl": "https://github.com/StarKnightt/nine-lives-home",
       "license": "MIT",
-      "stars": 3
+      "stars": 3,
+      "repoUrl": "https://github.com/StarKnightt/nine-lives-home",
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-25T12:23:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://starknightt.github.io/nine-lives-home/og.png",
+      "imageSourceUrl": "https://starknightt.github.io/nine-lives-home/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "maxims.top/gems",
@@ -846,7 +1048,15 @@
       "featured": false,
       "slug": "gem-swap-4fc03c6721",
       "sourceUrl": "https://github.com/msveshnikov/gem-swap",
-      "stars": 2
+      "stars": 2,
+      "repoUrl": "https://github.com/msveshnikov/gem-swap",
+      "forks": 0,
+      "language": "GDScript",
+      "githubUpdatedAt": "2026-12-17T18:36:57Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://maxims.top/img/gems.jpg",
+      "imageSourceUrl": "https://maxims.top/gems/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "pabot.org/kipina",
@@ -867,7 +1077,15 @@
       "slug": "kipin-44501af15e",
       "sourceUrl": "https://github.com/mkorpela/kipina",
       "license": "MIT",
-      "stars": 2
+      "stars": 2,
+      "repoUrl": "https://github.com/mkorpela/kipina",
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-31T07:31:00Z",
+      "statsUpdatedAt": "2026-12-31T09:40:18Z",
+      "imageUrl": "https://pabot.org/kipina/preview.jpg",
+      "imageSourceUrl": "https://pabot.org/kipina/",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "turn-and-burn.p1x.in",
@@ -889,7 +1107,12 @@
       "slug": "turn-burn-5b93589b48",
       "sourceUrl": "https://github.com/w84death/turn-and-burn",
       "license": "MIT",
-      "stars": 1
+      "stars": 1,
+      "repoUrl": "https://github.com/w84death/turn-and-burn",
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2023-06-11T11:16:59Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "project-origin-gold.vercel.app",
@@ -912,7 +1135,12 @@
       "featured": false,
       "slug": "project-origin-d272fd3550",
       "sourceUrl": "https://github.com/ETHAN071104/PROJECT-ORIGIN",
-      "stars": 0
+      "stars": 0,
+      "repoUrl": "https://github.com/ETHAN071104/PROJECT-ORIGIN",
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-18T10:27:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "hermes2507.github.io/which-chess-legend",
@@ -935,7 +1163,12 @@
       "slug": "which-chess-legend-b032a5d314",
       "sourceUrl": "https://github.com/hermes2507/which-chess-legend",
       "license": "MIT",
-      "stars": 0
+      "stars": 0,
+      "repoUrl": "https://github.com/hermes2507/which-chess-legend",
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-03T19:30:59Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game36/index.html",
@@ -958,7 +1191,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/a-dragon-under-the-sky",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Adventure"
+      "subgenre": "Adventure",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "1956.litbase.hu",
@@ -1002,7 +1241,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/a-garden-in-a-grain",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game11/index.html",
@@ -1025,7 +1270,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/a-tiny-whirlwind",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game28/index.html",
@@ -1048,7 +1299,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/across-the-oceans-1565",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "afterburn-racing.vercel.app",
@@ -1180,7 +1437,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/an-inch-of-shade",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "www.astrocade.com/s/qee5ocuxdp",
@@ -1247,7 +1510,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/apex-lap",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/ololo-dev/apex-lap-fable-5-2",
+      "stars": 2,
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-16T07:22:39Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "miaai-lab.github.io/claude-fable-5.2-html-files/044-ariadnes-thread.html",
@@ -1270,7 +1539,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ariadnes-thread",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Maze"
+      "subgenre": "Maze",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "stars": 154,
+      "forks": 34,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-09T22:38:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "arkenfall.site",
@@ -1401,7 +1676,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ashfall-covenant",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action RPG"
+      "subgenre": "Action RPG",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "asteroids-deepfield-cockpit.dan200200.chatgpt.site",
@@ -1489,7 +1770,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/backroad-rally",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/jason-c-dev/backroad-rally",
+      "stars": 2,
+      "forks": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-10-18T14:30:22Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "juanjosc.es/bajamar/bajamar.html",
@@ -1557,7 +1845,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/banners-of-1582",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "lazyluigi.github.io/baroviastra",
@@ -1578,7 +1872,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/barovia-curse-of-strahd-world.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/barovia-curse-of-strahd-world/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/LazyLuigi/BaroviAstra",
+      "stars": 15,
+      "forks": 2,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-12T17:21:23Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/scrub",
@@ -1601,7 +1901,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/bathhouse-shift",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Skill"
+      "subgenre": "Skill",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "below-the-radar.mindblown.ai",
@@ -1668,7 +1974,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/black-door",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Team action"
+      "subgenre": "Team action",
+      "repoUrl": "https://github.com/green-workshop/black-door",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-10T12:47:18Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "flxrnc.github.io/black-ice",
@@ -1689,7 +2001,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/claude-opus-5-6-games/black-ice.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/black-ice/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/flxrnc/black-ice",
+      "stars": 1,
+      "forks": 1,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-21T23:27:27Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "black-mass-survivor.openai.chatgpt.site",
@@ -1734,7 +2052,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/black-tide-planet",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/jjguai166/black-tide-planet",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-16T18:38:45Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "claude.ai/artifact/btzfezbxvxg497n3dkddu2",
@@ -1778,7 +2102,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/blackwater",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tactical fps"
+      "subgenre": "Tactical fps",
+      "repoUrl": "https://github.com/Hiraeth010/blackwater",
+      "stars": 17,
+      "forks": 11,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-04T19:26:36Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game22/index.html",
@@ -1801,7 +2132,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/blades-at-the-bell-tower",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Dueling"
+      "subgenre": "Dueling",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "blameless.petruha.ge",
@@ -1824,7 +2161,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/blameless",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action"
+      "subgenre": "Action",
+      "repoUrl": "https://github.com/petruhonk/blameless",
+      "stars": 4,
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-22T12:40:59Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "www.roblox.com/share?code=a7d3a4c8f2bf4f4d85affca93d8ea0ce&type=ExperienceDetails&stamp=1797395184721",
@@ -1868,7 +2211,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/boba-soda-factory",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "bonkshot.com",
@@ -1914,7 +2263,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/boom-brigade",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action"
+      "subgenre": "Action",
+      "repoUrl": "https://github.com/abg5f/boom-brigade",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-10-01T13:43:13Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "jakozaur.github.io/sf_bay_area_transit_fable_5_2_game?mission=the-portal",
@@ -1937,7 +2293,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/boring-game-the-portal",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game",
+      "stars": 1,
+      "forks": 1,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-11-11T16:28:13Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "bench-portal.pages.dev/games/breach-blacksite-astra",
@@ -1961,7 +2323,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Horde-survival fps"
+      "subgenre": "Horde-survival fps",
+      "repoUrl": "https://github.com/alesha-pro/bench-portal",
+      "stars": 37,
+      "forks": 13,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T11:49:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline",
@@ -1984,7 +2352,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/breachline",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Team action"
+      "subgenre": "Team action",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "action-3d.cheekygleam4096.chatgpt.site",
@@ -2051,7 +2425,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "SVG",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/pop",
@@ -2074,7 +2455,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/bubble-wrap-rush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "arjunreddy91100.github.io/bumblebee-echo-garden",
@@ -2097,7 +2484,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/bumblebee-echo-garden",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/arjunreddy91100/bumblebee-echo-garden",
+      "stars": 1,
+      "forks": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-03T19:54:20Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "tanuu5.github.io/bunbetsu-beat",
@@ -2120,7 +2514,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/bunbetsu-beat",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Rhythm"
+      "subgenre": "Rhythm",
+      "repoUrl": "https://github.com/tanuu5/bunbetsu-beat",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-01T15:26:12Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg",
@@ -2144,7 +2545,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "SVG",
-      "subgenre": "Brick breaker"
+      "subgenre": "Brick breaker",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "rocket.alexmichael.net",
@@ -2188,7 +2596,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ceba-the-world-of-seven-layers",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Adventure"
+      "subgenre": "Adventure",
+      "repoUrl": "https://github.com/gavilanbe/ceba",
+      "stars": 0,
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-15T10:54:25Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site",
@@ -2233,7 +2647,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/chrome-carnage",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/Mythfinity/carmageddon-neon-4-extra",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-20T16:31:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city",
@@ -2257,7 +2677,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Time-lapse city"
+      "subgenre": "Time-lapse city",
+      "repoUrl": "https://github.com/Nipale-ai/opus-5-5-overnight-builds",
+      "stars": 10,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-29T17:52:17Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "kevintngo.github.io/cinderwatch",
@@ -2279,7 +2705,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/cinderwatch",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tower defense"
+      "subgenre": "Tower defense",
+      "repoUrl": "https://github.com/kevintngo/cinderwatch",
+      "stars": 633,
+      "forks": 147,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-24T15:20:31Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "tanuu5.github.io/clawd-7-8",
@@ -2303,7 +2736,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js, Web Audio",
-      "subgenre": "Rhythm game"
+      "subgenre": "Rhythm game",
+      "repoUrl": "https://github.com/tanuu5/clawd-7-8",
+      "stars": 1,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-01T15:26:20Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "games.gradedprompts.com/cogspire",
@@ -2326,7 +2765,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/cogspire",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action"
+      "subgenre": "Action",
+      "repoUrl": "https://github.com/gradedprompts/cogspire",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-27T11:37:40Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg",
@@ -2350,7 +2795,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Single SVG file",
-      "subgenre": "Vertical shmup"
+      "subgenre": "Vertical shmup",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "costco-run-ancaster.ramonable.chatgpt.site",
@@ -2416,7 +2868,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/crash-quota",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/Mythfinity/crash-quota-fable",
+      "stars": 1,
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-20T22:04:28Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "claude-opus-5-5-cf-transport-ship.pages.dev",
@@ -2440,7 +2898,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js, single HTML file",
-      "subgenre": "Team FPS"
+      "subgenre": "Team FPS",
+      "repoUrl": "https://github.com/riba2534/claude-opus-5-5-demo",
+      "stars": 1502,
+      "forks": 205,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-12T03:54:23Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "sorrycc.github.io/fable-arcade/games/crossy-farm-car",
@@ -2463,7 +2927,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/crossy-farm",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/sorrycc/fable-arcade",
+      "stars": 19,
+      "forks": 4,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-04T07:48:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall",
@@ -2486,7 +2956,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/crownfall-the-broken-diadem",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/td",
@@ -2509,7 +2985,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/crystal-tower-guard",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tower defense"
+      "subgenre": "Tower defense",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "inonono66.github.io/tarkov-customs",
@@ -2532,7 +3014,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/customs-escape-raid",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Survival"
+      "subgenre": "Survival",
+      "repoUrl": "https://github.com/INONONO66/tarkov-customs",
+      "stars": 1,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-02T01:12:39Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "s77ffy.github.io/daedalus",
@@ -2555,7 +3043,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/daedalus",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/S77FFY/daedalus",
+      "stars": 3,
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-10T16:08:27Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "www.spawn.co/@izkimar/dalaran/play",
@@ -2669,7 +3163,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/deep-court",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Fighting"
+      "subgenre": "Fighting",
+      "repoUrl": "https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-13T09:38:56Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "pastagotsauce.com",
@@ -2713,7 +3213,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/descent-a-vector-lander",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics"
+      "subgenre": "Physics",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "stars": 154,
+      "forks": 34,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-09T22:38:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game13/index.html",
@@ -2736,7 +3242,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/dice-of-the-warring-states",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game6/index.html",
@@ -2759,7 +3271,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/dont-look-at-the-haniwa",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "dread-and-district.netlify.app",
@@ -2805,7 +3323,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Flight"
+      "subgenre": "Flight",
+      "repoUrl": "https://github.com/KyleBuildsAI/driftwing",
+      "stars": 1,
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-26T22:39:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "drone-io.vercel.app",
@@ -2873,7 +3397,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/dusk-depths",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Submarine simulation"
+      "subgenre": "Submarine simulation",
+      "repoUrl": "https://github.com/LeeHongji/last-light-arcade",
+      "stars": 2,
+      "forks": 3,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-21T10:47:32Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "playduskward.com",
@@ -2961,7 +3492,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/dystopia-meshi",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Cooking"
+      "subgenre": "Cooking",
+      "repoUrl": "https://github.com/tanuu5/dystopia-meshi",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:40:09Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "furkiozknn.github.io/ebru?noassets",
@@ -3006,7 +3544,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/echo-corridor-of-memory",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/futsalife24-bot/echo-play",
+      "stars": 0,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-24T13:49:04Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "cryptopiy.github.io/claude-fable-5.1-ai-games/games/05-echoes-below/dist",
@@ -3029,7 +3573,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/echoes-below",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Sandbox"
+      "subgenre": "Sandbox",
+      "repoUrl": "https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games",
+      "stars": 1,
+      "forks": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-18T20:20:19Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "eight-fronts.vercel.app",
@@ -3053,7 +3604,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Run-and-gun"
+      "subgenre": "Run-and-gun",
+      "repoUrl": "https://github.com/mike007jd/eightfront-3d",
+      "stars": 2,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "githubUpdatedAt": "2026-09-16T03:24:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "jerryliu369.github.io/noita-benchmark/astra",
@@ -3077,7 +3635,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Canvas 2D (vanilla JS)",
-      "subgenre": "Destructible pixel-physics roguelike (noita-style)"
+      "subgenre": "Destructible pixel-physics roguelike (noita-style)",
+      "repoUrl": "https://github.com/JerryLiu369/noita-benchmark",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-10-30T09:10:05Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "jerryliu369.github.io/43gg?app=ember-forge",
@@ -3100,7 +3664,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ember-forge",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Pinball"
+      "subgenre": "Pinball",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "jerryliu369.github.io/noita-benchmark/opus55",
@@ -3124,7 +3694,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Canvas 2D",
-      "subgenre": "Falling-sand roguelike"
+      "subgenre": "Falling-sand roguelike",
+      "repoUrl": "https://github.com/JerryLiu369/noita-benchmark",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-10-30T09:10:05Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game3/index.html",
@@ -3147,7 +3723,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/emberdeep-the-lantern-keeper",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action RPG"
+      "subgenre": "Action RPG",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "emberfall-hollow-playtest.openai.chatgpt.site",
@@ -3192,7 +3774,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/escape-the-fable",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/ai-gamez-r-funz/escape-the-fable",
+      "stars": 1,
+      "forks": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-16T17:18:55Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "evloong.crdc95k4nj.chatgpt.site?lang=en",
@@ -3237,7 +3826,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Freeride snowboarding"
+      "subgenre": "Freeride snowboarding",
+      "repoUrl": "https://github.com/Nipale-ai/opus-5-5-overnight-builds",
+      "stars": 10,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-29T17:52:17Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "fallline-9zo.pages.dev",
@@ -3281,7 +3876,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/fangcun-realms",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Board game"
+      "subgenre": "Board game",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm",
@@ -3304,7 +3905,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/farestorm",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "fayfa-rush.n200n.chatgpt.site",
@@ -3348,7 +3955,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/feline-havoc",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-09T12:38:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "nablaone.github.io/advent-of-slop-09-feline-havoc",
@@ -3371,7 +3984,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/feline-havoc-home-alone",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics"
+      "subgenre": "Physics",
+      "repoUrl": "https://github.com/nablaone/advent-of-slop-09-feline-havoc",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-09T09:37:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "jakozaur.github.io/advent-of-slop-09-feline-havoc",
@@ -3394,7 +4013,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/feline-havoc-tree-defense",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/jakozaur/advent-of-slop-09-feline-havoc",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-09T10:42:59Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "mindblown.ai/games/finalissima",
@@ -3412,7 +4037,10 @@
       "addedAt": "2026-12-31T09:19:14Z",
       "featured": false,
       "slug": "finalissima-a-spain-vs-argentina-world-cup-final-in-the-browser-0b85e15a0a",
-      "recognition": "AgentPlugins curated selection"
+      "recognition": "AgentPlugins curated selection",
+      "imageUrl": "https://mindblown-prod-public.s3.us-east-1.amazonaws.com/game-art/5ec6de1b-ff93-411b-af25-7105313995c0/thumbnail-466b129866655473.jpg",
+      "imageSourceUrl": "https://mindblown.ai/games/finalissima",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/nian",
@@ -3435,7 +4063,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/fireworks-for-nian",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "starknightt.github.io/storm-run",
@@ -3456,7 +4090,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/fishing-boat-night-storm.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/fishing-boat-night-storm/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/StarKnightt/storm-run",
+      "stars": 27,
+      "forks": 5,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-22T15:08:54Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "vasu-devs.github.io/fishslop_opus5.5",
@@ -3480,7 +4120,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js, TypeScript",
-      "subgenre": "Submarine aquarium sim"
+      "subgenre": "Submarine aquarium sim",
+      "repoUrl": "https://github.com/vasu-devs/FishSlop_Opus5.5",
+      "stars": 5,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-22T07:02:21Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "bubucn.com/ai-model-evals/flop-club/game/index.html",
@@ -3613,7 +4260,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/fossil-horihori",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Excavation"
+      "subgenre": "Excavation",
+      "repoUrl": "https://github.com/tanuu5/fossil-horihori",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:53:38Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "frostline-coral.vercel.app",
@@ -3658,7 +4312,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "SVG",
-      "subgenre": "Reflex"
+      "subgenre": "Reflex",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "onehundredapps.github.io/amar.io",
@@ -3682,7 +4343,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js, custom shaders, WebRTC",
-      "subgenre": "3D multiplayer .io"
+      "subgenre": "3D multiplayer .io",
+      "repoUrl": "https://github.com/onehundredapps/amar.io",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T10:33:44Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova",
@@ -3728,7 +4395,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ge-mig-sill",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Language game"
+      "subgenre": "Language game",
+      "repoUrl": "https://github.com/gkapusta/advent-of-slop-08-learning-languages",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-08T08:02:30Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "playgeopin.netlify.app",
@@ -3816,7 +4489,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/go-for-launch",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Space flight"
+      "subgenre": "Space flight",
+      "repoUrl": "https://github.com/clockendbader/fable-builds",
+      "stars": 0,
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-14T13:37:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "gogh-strike.surge.sh",
@@ -3840,7 +4519,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js/Blender",
-      "subgenre": "5v5 fps"
+      "subgenre": "5v5 fps",
+      "repoUrl": "https://github.com/petergpt/gogh-strike",
+      "stars": 17,
+      "forks": 7,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-05T00:18:01Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "gpt-tricky.captions-9844.chatgpt.site",
@@ -3879,7 +4565,13 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false,
       "slug": "grand-tech-auto-san-francisco-cd1c3c6d73",
-      "sourceUrl": "https://github.com/TanmayKallakuri/gta-sf"
+      "sourceUrl": "https://github.com/TanmayKallakuri/gta-sf",
+      "repoUrl": "https://github.com/TanmayKallakuri/gta-sf",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-10-26T05:02:34Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "miaai-lab.github.io/claude-opus-5.5-100-html-files/070-chess-study.html",
@@ -3902,7 +4594,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/grandmasters-study",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Chess"
+      "subgenre": "Chess",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files",
+      "stars": 109,
+      "forks": 44,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-22T23:03:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "zombies.ethanplus.ai",
@@ -3925,7 +4623,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/graveyard-shift",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Survival"
+      "subgenre": "Survival",
+      "repoUrl": "https://github.com/ethanplusai/zombies",
+      "stars": 22,
+      "forks": 8,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-13T18:09:50Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "gu-unchained.vercel.app",
@@ -3969,7 +4674,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/guangzhou-drift",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "tanuu5.github.io/hakobi-algorithm",
@@ -3992,7 +4703,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/hakobi-algorithm",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Logistics"
+      "subgenre": "Logistics",
+      "repoUrl": "https://github.com/tanuu5/hakobi-algorithm",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:54:50Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "half-breath.kviskr.workers.dev",
@@ -4078,7 +4796,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/harbor-lights-grand-prix",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Race simulation"
+      "subgenre": "Race simulation",
+      "repoUrl": "https://github.com/Tetriss22/harbor-gp",
+      "stars": 0,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-12T18:14:18Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "gpt6astra-game.vercel.app",
@@ -4187,7 +4911,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/hitofude",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action"
+      "subgenre": "Action",
+      "repoUrl": "https://github.com/shubhu121/hitdude",
+      "stars": 7,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-11T04:29:24Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "rehan-remade.github.io/hollow-crown",
@@ -4209,7 +4939,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/hollow-crown",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Adventure"
+      "subgenre": "Adventure",
+      "repoUrl": "https://github.com/rehan-remade/hollow-crown",
+      "stars": 29,
+      "forks": 4,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-26T06:50:52Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "hollow-resonance.shinada.chatgpt.site",
@@ -4275,7 +5012,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/hollowmere",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Sandbox"
+      "subgenre": "Sandbox",
+      "repoUrl": "https://github.com/sorrycc/fable-arcade",
+      "stars": 19,
+      "forks": 4,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-04T07:48:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "hoverslam.xyz",
@@ -4320,7 +5063,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/hyperbrick",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files",
+      "stars": 109,
+      "forks": 44,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-22T23:03:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "tanuu5.github.io/ice-morimori",
@@ -4343,7 +5092,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ice-mori-mori",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Balancing"
+      "subgenre": "Balancing",
+      "repoUrl": "https://github.com/tanuu5/ice-morimori",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:59:09Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "ohylli.github.io/indys-adventure-3d",
@@ -4366,7 +5122,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/indys-adventure-3d-nasinneula",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Platformer"
+      "subgenre": "Platformer",
+      "repoUrl": "https://github.com/ohylli/indys-adventure-3d",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-20T12:31:36Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "tanuu5.github.io/ink-arcade",
@@ -4390,7 +5152,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Rail shooting gallery"
+      "subgenre": "Rail shooting gallery",
+      "repoUrl": "https://github.com/tanuu5/ink-arcade",
+      "stars": 2,
+      "forks": 1,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-01T15:26:36Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "iron-bastion.zecoba.workers.dev",
@@ -4458,7 +5227,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Canvas 2D, single 180 KB HTML file",
-      "subgenre": "Platformer"
+      "subgenre": "Platformer",
+      "repoUrl": "https://github.com/JuliusBrussee/jazz-jackrabbit-remastered",
+      "stars": 8,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-23T06:20:38Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "jazz-solo.vercel.app",
@@ -4501,7 +5276,13 @@
       "origin": "manual",
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false,
-      "slug": "jiggle-kings-24a78e6f69"
+      "slug": "jiggle-kings-24a78e6f69",
+      "repoUrl": "https://github.com/gamesbyai/jiggle-kings",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-10-11T18:16:53Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "junk-run.pages.dev",
@@ -4546,7 +5327,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/kaiju-dokan",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Destruction"
+      "subgenre": "Destruction",
+      "repoUrl": "https://github.com/tanuu5/kaiju-dokan",
+      "stars": 1,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:39:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "keyfloow.netlify.app",
@@ -4592,7 +5380,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Single self-contained SVG",
-      "subgenre": "Co-op cooking"
+      "subgenre": "Co-op cooking",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "last-light-arcade.2020124002.workers.dev/knee-down",
@@ -4615,7 +5410,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/knee-down",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/LeeHongji/last-light-arcade",
+      "stars": 2,
+      "forks": 3,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-21T10:47:32Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "miaai-lab.github.io/gpt-6-astra-100-html-files/066-knights-tour.html",
@@ -4638,7 +5440,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/knight-a-study-in-movement",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files",
+      "stars": 23,
+      "forks": 6,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-05T09:08:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "knightmare-medusa-3d.robin-hwang.chatgpt.site",
@@ -4748,7 +5556,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/kagit-kart-pop-up-racers",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/BurakErdemci/kagit-kart",
+      "stars": 27,
+      "forks": 11,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-26T14:48:45Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "kizil-sancak.ozan.chatgpt.site",
@@ -4793,7 +5607,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/labyrinthos",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Maze"
+      "subgenre": "Maze",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files",
+      "stars": 109,
+      "forks": 44,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-22T23:03:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:21Z"
     },
     {
       "id": "lagoon-tree-village.netlify.app",
@@ -4861,7 +5681,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/lantern-festival-loop",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Matching"
+      "subgenre": "Matching",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "tanuu5.github.io/lantern-night",
@@ -4884,7 +5710,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/lantern-night",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Collecting"
+      "subgenre": "Collecting",
+      "repoUrl": "https://github.com/tanuu5/lantern-night",
+      "stars": 0,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-01T15:26:40Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "loktar00.github.io/lanternfall",
@@ -4906,7 +5739,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/lanternfall-into-the-wilds",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action RPG"
+      "subgenre": "Action RPG",
+      "repoUrl": "https://github.com/loktar00/lanternfall",
+      "stars": 18,
+      "forks": 9,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-11T06:43:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "tanuu5.github.io/last-courier",
@@ -4929,7 +5768,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/last-courier",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Delivery"
+      "subgenre": "Delivery",
+      "repoUrl": "https://github.com/tanuu5/last-courier",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-01T17:04:28Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "lastdrop.tazz.games",
@@ -4973,7 +5819,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Browser",
-      "subgenre": "Bullet-hell survival"
+      "subgenre": "Bullet-hell survival",
+      "repoUrl": "https://github.com/GordenSun/last-firewall",
+      "stars": 2,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-09-23T15:38:47Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "play-last-light.kumodeckreview.chatgpt.site",
@@ -5018,7 +5870,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/last-protocol",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Team tactics"
+      "subgenre": "Team tactics",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game34/index.html",
@@ -5041,7 +5899,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/last-train",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "tomlee2013.github.io/last-train-0317",
@@ -5063,7 +5927,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/last-train-03-17",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Survival"
+      "subgenre": "Survival",
+      "repoUrl": "https://github.com/tomlee2013/last-train-0317",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-15T12:59:19Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival",
@@ -5109,7 +5979,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/lieve-by-starlight",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "City builder"
+      "subgenre": "City builder",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/moyu",
@@ -5132,7 +6008,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/looking-busy",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Stealth"
+      "subgenre": "Stealth",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game4/index.html",
@@ -5155,7 +6037,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/lumen-reel",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "kevintngo.github.io/lumenwake",
@@ -5177,7 +6065,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/lumenwake",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action RPG"
+      "subgenre": "Action RPG",
+      "repoUrl": "https://github.com/kevintngo/lumenwake",
+      "stars": 6,
+      "forks": 5,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-11-27T01:53:57Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "luna-crimson-requiem.ponsuke.chatgpt.site",
@@ -5224,7 +6118,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "WebGL2",
-      "subgenre": "3d arcade flying/combat"
+      "subgenre": "3d arcade flying/combat",
+      "repoUrl": "https://github.com/threapchills/MagicCarpetWizard",
+      "stars": 7,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-09-11T11:04:04Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "gavilanbe.github.io/makinamon-pulso",
@@ -5247,7 +6147,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/makinamon-version-pulso",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Role-playing"
+      "subgenre": "Role-playing",
+      "repoUrl": "https://github.com/gavilanbe/makinamon-pulso",
+      "stars": 1,
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-15T11:30:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game15/index.html",
@@ -5270,7 +6176,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/march-of-the-dice",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "loco306.github.io/martian-shooter",
@@ -5293,7 +6205,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/martian-shooter",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/loco306/martian-shooter",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-06T08:21:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/match",
@@ -5316,7 +6234,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/matchmaking-corner",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "albertoit-23.github.io/meridian-line",
@@ -5339,7 +6263,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/meridian-line",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Survival"
+      "subgenre": "Survival",
+      "repoUrl": "https://github.com/AlbertoIT-23/meridian-line",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T16:58:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "jerryliu369.github.io/43gg?app=meridian-rails",
@@ -5362,7 +6293,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/meridian-rails",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian",
@@ -5385,7 +6322,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/meridian-run",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Delivery"
+      "subgenre": "Delivery",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "mikenevermiss.github.io/midnight-grid",
@@ -5407,7 +6350,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/midnight-grid",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/mikenevermiss/midnight-grid",
+      "stars": 2,
+      "forks": 3,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-19T08:36:53Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "minimart-lab.pages.dev",
@@ -5452,7 +6402,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/mini-open-world",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games",
+      "stars": 1,
+      "forks": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-18T20:20:19Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "pixelplays.games/mini-ramp",
@@ -5519,7 +6476,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/mistlight-voyage",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush",
@@ -5543,7 +6506,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Lottie",
-      "subgenre": "Reflex"
+      "subgenre": "Reflex",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "moonpaws-northern-forest.alina3am.chatgpt.site",
@@ -5587,7 +6557,10 @@
       "origin": "manual",
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false,
-      "slug": "my-dear-3c45c9c55f"
+      "slug": "my-dear-3c45c9c55f",
+      "imageUrl": "https://img.itch.zone/aW1nLzMzMTExODY5LmpwZw==/original/nMircL.jpg",
+      "imageSourceUrl": "https://daapo.itch.io/my-dear",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "promptengineer48.github.io/claude-opus-5.5-games/neon-siege",
@@ -5611,7 +6584,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Arena shooter"
+      "subgenre": "Arena shooter",
+      "repoUrl": "https://github.com/PromptEngineer48/claude-opus-5.5-games",
+      "stars": 6,
+      "forks": 3,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-24T04:54:03Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "neon-swarm-last-signal.sakugetu.chatgpt.site",
@@ -5700,7 +6679,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/night-market-ring-toss",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Skill"
+      "subgenre": "Skill",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "miaai-lab.github.io/claude-fable-5.2-html-files/004-lighthouse-keeper-night-watch.html",
@@ -5723,7 +6708,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/night-watch-at-sorrow-rock",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "stars": 154,
+      "forks": 34,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-09T22:38:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "nightshift-arena.vercel.app",
@@ -5790,7 +6781,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/nocturne-light-sequence",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Memory"
+      "subgenre": "Memory",
+      "repoUrl": "https://github.com/YHY-coding/fable-works",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-04T05:46:12Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "skibitsky.github.io/normal-service",
@@ -5813,7 +6811,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/normal-service",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Narrative"
+      "subgenre": "Narrative",
+      "repoUrl": "https://github.com/skibitsky/normal-service",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-12T11:56:04Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "tanuu5.github.io/nova-lancer",
@@ -5837,7 +6841,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Rail shooter"
+      "subgenre": "Rail shooter",
+      "repoUrl": "https://github.com/tanuu5/nova-lancer",
+      "stars": 12,
+      "forks": 9,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-01T15:25:59Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "gkapusta.github.io/advent-of-slop-09-feline-havoc",
@@ -5860,7 +6871,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/o-tannenbonk",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/gkapusta/advent-of-slop-09-feline-havoc",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-09T10:46:38Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/smash",
@@ -5883,7 +6900,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/office-meltdown",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Destruction"
+      "subgenre": "Destruction",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game8/index.html",
@@ -5906,7 +6929,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/one-little-sheep",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Herding"
+      "subgenre": "Herding",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "onemorevine.bennash.dev",
@@ -5973,7 +7002,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/year-10000-open-world.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/year-10000-open-world/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/RezAIT00/port-solana",
+      "stars": 6,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-13T12:45:56Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "shuto-edenfall.tokengremlin.chatgpt.site",
@@ -6039,7 +7074,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Voxel diorama"
+      "subgenre": "Voxel diorama",
+      "repoUrl": "https://github.com/Nipale-ai/opus-5-5-overnight-builds",
+      "stars": 10,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-29T17:52:17Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "orbital-meridian-expedition.jakob.chatgpt.site",
@@ -6085,7 +7126,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Stealth"
+      "subgenre": "Stealth",
+      "repoUrl": "https://github.com/tanuu5/out-of-the-box",
+      "stars": 0,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:39:45Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game9/index.html",
@@ -6108,7 +7156,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/out-of-the-well",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "senko.net/vibecode-bench/2026/flysim-opus-5.5.html",
@@ -6156,7 +7210,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Horde FPS"
+      "subgenre": "Horde FPS",
+      "repoUrl": "https://github.com/alesha-pro/bench-portal",
+      "stars": 37,
+      "forks": 13,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T11:49:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "overslop.nathanschroeder.dev",
@@ -6246,7 +7306,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Free-roam driving"
+      "subgenre": "Free-roam driving",
+      "repoUrl": "https://github.com/vcahlik/palmera-bay",
+      "stars": 0,
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-09-23T20:10:34Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/paper",
@@ -6269,7 +7335,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/paper-galaxy",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Real-time strategy"
+      "subgenre": "Real-time strategy",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "www.paperroute.lol",
@@ -6359,7 +7431,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js, single HTML file",
-      "subgenre": "Coastal cycling"
+      "subgenre": "Coastal cycling",
+      "repoUrl": "https://github.com/riba2534/claude-opus-5-5-demo",
+      "stars": 1502,
+      "forks": 205,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-12T03:54:23Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "pelican-ride-3d-7rd.pages.dev",
@@ -6448,7 +7526,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/pieces-of-a-town",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "City puzzle"
+      "subgenre": "City puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "blacktide.ododo1981.chatgpt.site",
@@ -6492,7 +7576,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/pixel-orchard",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Memory"
+      "subgenre": "Memory",
+      "repoUrl": "https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files",
+      "stars": 23,
+      "forks": 6,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-05T09:08:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg",
@@ -6516,7 +7606,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "SVG",
-      "subgenre": "Platformer"
+      "subgenre": "Platformer",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "play-de-claude.vercel.app",
@@ -6626,7 +7723,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/pocket-soccer-3d",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Sports"
+      "subgenre": "Sports",
+      "repoUrl": "https://github.com/ShaunPrice/soccer-3d",
+      "stars": 5,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-10T23:44:19Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "tanuu5.github.io/ponpoko-kart",
@@ -6649,7 +7752,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ponpoko-kart",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/tanuu5/ponpoko-kart",
+      "stars": 3,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:39:03Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "spawn.co/@j/portal-heist/play",
@@ -6695,7 +7805,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/prune-for-spring",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "claude-opus-5-5-qqfeiche3d.pages.dev",
@@ -6719,7 +7835,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js, single HTML file",
-      "subgenre": "Drift racer"
+      "subgenre": "Drift racer",
+      "repoUrl": "https://github.com/riba2534/claude-opus-5-5-demo",
+      "stars": 1502,
+      "forks": 205,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-12T03:54:23Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "sorrycc.github.io/fable-arcade/games/subway-runner",
@@ -6742,7 +7864,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/rail-rush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Runner"
+      "subgenre": "Runner",
+      "repoUrl": "https://github.com/sorrycc/fable-arcade",
+      "stars": 19,
+      "forks": 4,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-04T07:48:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game12/index.html",
@@ -6765,7 +7893,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/railway-dice",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "rain-stage-viii.dsaroha231.workers.dev",
@@ -6830,7 +7964,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/realmforge-i-town",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "City builder"
+      "subgenre": "City builder",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game24/index.html",
@@ -6853,7 +7993,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/realmforge-ii-world",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game25/index.html",
@@ -6876,7 +8022,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/realmforge-iii-growth",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "City builder"
+      "subgenre": "City builder",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game26/index.html",
@@ -6899,7 +8051,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/realmforge-iv-realms",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Diplomacy"
+      "subgenre": "Diplomacy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game5/index.html",
@@ -6922,7 +8080,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/reel-delve",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Dungeon crawler"
+      "subgenre": "Dungeon crawler",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "p.migdal.pl/advent-of-slop-08-learning-languages",
@@ -6945,7 +8109,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/reverse-polish-notation",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Word puzzle"
+      "subgenre": "Word puzzle",
+      "repoUrl": "https://github.com/stared/advent-of-slop-08-learning-languages",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-09T16:09:01Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "sorrycc.github.io/fable-arcade/games/robot-tennis",
@@ -6968,7 +8138,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/robo-tennis",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tennis"
+      "subgenre": "Tennis",
+      "repoUrl": "https://github.com/sorrycc/fable-arcade",
+      "stars": 19,
+      "forks": 4,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-04T07:48:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "rs.devsecai.sh",
@@ -7037,7 +8213,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "First-person sniper"
+      "subgenre": "First-person sniper",
+      "repoUrl": "https://github.com/PromptEngineer48/claude-opus-5.5-games",
+      "stars": 6,
+      "forks": 3,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-24T04:54:03Z",
+      "statsUpdatedAt": "2026-12-31T09:40:22Z"
     },
     {
       "id": "jerryliu369.github.io/43gg?app=ropebound",
@@ -7060,7 +8242,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ropebound",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "lazyluigi.github.io/rubcraft",
@@ -7081,7 +8269,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/rubcraft-prettier-minecraft.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/rubcraft-prettier-minecraft/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/LazyLuigi/Rubcraft",
+      "stars": 7,
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-14T05:33:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "bhoult.github.io/phone-games/rufus-crush",
@@ -7104,7 +8298,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/rufus-crush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Matching"
+      "subgenre": "Matching",
+      "repoUrl": "https://github.com/bhoult/phone-games",
+      "stars": 1,
+      "forks": 2,
+      "language": "Rust",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-14T21:35:38Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "ruhrside.com",
@@ -7169,7 +8370,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/rush-hour-metro",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "smashi.app/arcade/saltline-brawl-fable",
@@ -7192,7 +8399,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/saltline-brawl",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Beat ’em up"
+      "subgenre": "Beat ’em up",
+      "repoUrl": "https://github.com/Mythfinity/saltline-brawl-fable",
+      "stars": 1,
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-20T17:19:54Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html",
@@ -7215,7 +8428,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/saltwake-the-drowned-abbey",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Horror"
+      "subgenre": "Horror",
+      "repoUrl": "https://github.com/chojondocho/single-html-game-bench",
+      "stars": 11,
+      "forks": 2,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-15T21:04:36Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "thestringtheories.github.io/santa-game",
@@ -7238,7 +8458,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/santa-express-chimney-panic",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Flying"
+      "subgenre": "Flying",
+      "repoUrl": "https://github.com/thestringtheories/Santa-Game",
+      "stars": 1,
+      "forks": 3,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-11-18T01:32:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "second-sun-play.jimalos.chatgpt.site",
@@ -7306,7 +8532,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/serbian-for-philosophers",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Quiz"
+      "subgenre": "Quiz",
+      "repoUrl": "https://github.com/malgorzatapiotrowska-art/advent-of-slop-08-learning-languages",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-08T10:08:20Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "bkotrys.github.io/advent-of-slop-09-feline-havoc",
@@ -7329,7 +8561,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/seven-lives",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics"
+      "subgenre": "Physics",
+      "repoUrl": "https://github.com/bkotrys/advent-of-slop-09-feline-havoc",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-09T13:55:53Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "shadow-war-1.cloud.run",
@@ -7374,7 +8612,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/shardfront",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Real-time strategy"
+      "subgenre": "Real-time strategy",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "sites.uravation.com/shibuya-afterglow",
@@ -7416,7 +8660,10 @@
       "addedAt": "2026-12-31T00:00:00Z",
       "featured": false,
       "slug": "shoreshot-b6c9d2d2d1",
-      "recognition": "#7 Overall, Jamference Hack 2"
+      "recognition": "#7 Overall, Jamference Hack 2",
+      "imageUrl": "https://img.itch.zone/aW1nLzMwOTUzNjA0LnBuZw==/original/yj91TT.png",
+      "imageSourceUrl": "https://korusagi.itch.io/shoreshot",
+      "imageCredit": "Game site link preview"
     },
     {
       "id": "dquanbui.github.io/shutterpine",
@@ -7439,7 +8686,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/shutterpine",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Mystery"
+      "subgenre": "Mystery",
+      "repoUrl": "https://github.com/DQuanBui/shutterpine",
+      "stars": 2,
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-14T01:31:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "sael.net/siege",
@@ -7483,7 +8736,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/signal-dilemma",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Traffic management"
+      "subgenre": "Traffic management",
+      "repoUrl": "https://github.com/tanuu5/signal-dilemma",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:53:18Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "games.melihkarakelle.com/silentkiller",
@@ -7527,7 +8787,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/silicon-comeback",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "silicon-seduction.vercel.app",
@@ -7572,7 +8838,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/sky-hop",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Platformer"
+      "subgenre": "Platformer",
+      "repoUrl": "https://github.com/atharva-729/claude-makes-games",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-23T09:27:07Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "skybound.apps.grok.bot",
@@ -7636,7 +8909,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/skybreak-dbz-style-fighting-game.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/skybreak-dbz-style-fighting-game/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/millZach/skybreak",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-13T00:57:23Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak",
@@ -7659,7 +8938,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/skybreak-the-highwake",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Survival"
+      "subgenre": "Survival",
+      "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-23T02:32:02Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "joji228.github.io/skyglide",
@@ -7682,7 +8967,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/skyglide",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Flight"
+      "subgenre": "Flight",
+      "repoUrl": "https://github.com/Joji228/SkyGlide",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-12T13:39:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "skyhold.lol",
@@ -7728,7 +9019,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Waterslide racer"
+      "subgenre": "Waterslide racer",
+      "repoUrl": "https://github.com/KJLKurt/waterslide-game-opus-5.5",
+      "stars": 2,
+      "forks": 1,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-09-25T00:29:13Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "games.tslop.org/slopwater",
@@ -7814,7 +9111,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/snack-stampede",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Arcade"
+      "subgenre": "Arcade",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "snakeboard.wasmer.app",
@@ -7859,7 +9162,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/snow-rush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Skiing"
+      "subgenre": "Skiing",
+      "repoUrl": "https://github.com/JerryLiu369/43gg",
+      "stars": 2,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-22T03:38:29Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "bonjour-high.vercel.app",
@@ -7924,7 +9233,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/space-fodder",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/opivankristovi/Claude_Code_Games",
+      "stars": 2,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-29T00:42:16Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "swingverse.app",
@@ -7968,7 +9283,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/spillway-run",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Mini golf"
+      "subgenre": "Mini golf",
+      "repoUrl": "https://github.com/KostiKoNeuro/astra-6-2-solo",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-21T09:36:28Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/merit",
@@ -7991,7 +9312,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/spirit-reels",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tower defense"
+      "subgenre": "Tower defense",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "kjlkurt.github.io/waterslide-game-astra",
@@ -8015,7 +9342,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Waterslide racer"
+      "subgenre": "Waterslide racer",
+      "repoUrl": "https://github.com/KJLKurt/waterslide-game-astra",
+      "stars": 3,
+      "forks": 2,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-09-23T02:21:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game/index.html",
@@ -8038,7 +9371,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/sporelight-forest",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics puzzle"
+      "subgenre": "Physics puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "aibengineering.github.io/sprout-quest",
@@ -8062,7 +9401,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Canvas, Blender-rendered sprites, Bun",
-      "subgenre": "Mobile action RPG"
+      "subgenre": "Mobile action RPG",
+      "repoUrl": "https://github.com/aibengineering/sprout-quest",
+      "stars": 6,
+      "forks": 1,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-11-04T01:58:28Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "raishaldhawan23.github.io/sql-boss-battle-game-",
@@ -8085,7 +9430,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/sql-boss-battle",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/raishaldhawan23/SQL-Boss-Battle-Game-",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-09-03T00:21:12Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "stadium-elite.mindblown.ai",
@@ -8130,7 +9481,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/stairward",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tower defense"
+      "subgenre": "Tower defense",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html",
@@ -8151,7 +9508,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/claude-opus-5-6-games/standing-rain.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/standing-rain/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/RezAIT00/agent-demos",
+      "stars": 1029,
+      "forks": 135,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-30T16:39:07Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "kevintngo.github.io/starglade-astra",
@@ -8172,7 +9535,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/starglade-browser-battle-arena.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/starglade-browser-battle-arena/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/kevintngo/starglade-astra",
+      "stars": 166,
+      "forks": 68,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-15T17:28:39Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "pixelplays.games/stari-most",
@@ -8282,7 +9651,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/sublevel-07",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Action"
+      "subgenre": "Action",
+      "repoUrl": "https://github.com/wquguru/fable52-fps-repro",
+      "stars": 143,
+      "forks": 27,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-11T07:22:50Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "sudestada.firt.chatgpt.site",
@@ -8394,7 +9770,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Single SVG file",
-      "subgenre": "Kart racer"
+      "subgenre": "Kart racer",
+      "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
+      "stars": 21,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-24T13:16:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:20Z"
     },
     {
       "id": "josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html",
@@ -8416,7 +9799,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/sunskip",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/josh-english-2k18/webgl-games",
+      "stars": 6,
+      "forks": 3,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-11T23:43:45Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "miaai-lab.github.io/claude-fable-5.2-html-files/031-tangram-menagerie.html",
@@ -8439,7 +9829,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/tangram-menagerie",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "stars": 154,
+      "forks": 34,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-09T22:38:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "tanuu5.github.io/tanuki-rush",
@@ -8462,7 +9858,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/tanuki-rush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/tanuu5/tanuki-rush",
+      "stars": 0,
+      "forks": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-17T01:39:58Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/wushu",
@@ -8485,7 +9888,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/ten-forms",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Beat ’em up"
+      "subgenre": "Beat ’em up",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "nim442.github.io/cdmx-eagle",
@@ -8506,7 +9915,14 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/tenochtitlan-eagle-flight-webgpu.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/tenochtitlan-eagle-flight-webgpu/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/nim442/cdmx-eagle",
+      "stars": 131,
+      "forks": 29,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-26T07:09:25Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "terrabrowser.vercel.app",
@@ -8530,7 +9946,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Canvas 2D, ES modules",
-      "subgenre": "Sandbox action-adventure"
+      "subgenre": "Sandbox action-adventure",
+      "repoUrl": "https://github.com/Wimmboo2/Terrabrowser",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-09-23T18:41:35Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "miaai-lab.github.io/gpt-6.2-astra-100-html-files/042-chalk-quarry.html",
@@ -8553,7 +9975,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-chalk-yard",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Timing"
+      "subgenre": "Timing",
+      "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files",
+      "stars": 2,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-18T12:38:56Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "miaai-lab.github.io/claude-fable-5.2-html-files/056-the-combination.html",
@@ -8576,7 +10004,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-combination",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Sound puzzle"
+      "subgenre": "Sound puzzle",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "stars": 154,
+      "forks": 34,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-09T22:38:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "themizeguy.github.io/fable-5.2-potatobench",
@@ -8599,7 +10033,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-county",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/TheMizeGuy/fable-5.2-potatobench",
+      "stars": 2,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-15T23:33:09Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "zhgarylu.github.io/everyday-game/rider",
@@ -8622,7 +10063,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-courier",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Delivery"
+      "subgenre": "Delivery",
+      "repoUrl": "https://github.com/zhgarylu/everyday-game",
+      "stars": 8,
+      "forks": 4,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-01T06:43:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "www.spawn.co/@izkimar/the-crownless/play",
@@ -8668,7 +10115,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-curse-reels",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle battle"
+      "subgenre": "Puzzle battle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "bubbbly.com/404",
@@ -8758,7 +10211,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-fox-cub-and-the-fiery-acorn",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Platformer"
+      "subgenre": "Platformer",
+      "repoUrl": "https://github.com/sashatchersunov6-rgb/lisenok-game",
+      "stars": 1,
+      "forks": 1,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-16T18:52:32Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "vale-dos-vinhedos.lucas579686.chatgpt.site",
@@ -8781,7 +10240,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-free-game",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Medieval village builder"
+      "subgenre": "Medieval village builder",
+      "repoUrl": "https://github.com/LucasMarquesShiva/the-free-game",
+      "stars": 36,
+      "forks": 8,
+      "language": "GDScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-19T16:33:49Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game17/index.html",
@@ -8804,7 +10270,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-iron-road",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Word puzzle"
+      "subgenre": "Word puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "gptaiacademy.com/experiments/the-last-flight",
@@ -8848,7 +10320,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-mapmakers-reels",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Dungeon puzzle"
+      "subgenre": "Dungeon puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "the-most-annoying-game-ever.netlify.app",
@@ -8893,7 +10371,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-multiplication-shogun",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Strategy"
+      "subgenre": "Strategy",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "miaai-lab.github.io/gpt-6.2-astra-100-html-files/074-egg-balance.html",
@@ -8916,7 +10400,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-patient-egg",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics"
+      "subgenre": "Physics",
+      "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files",
+      "stars": 2,
+      "forks": 0,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-18T12:38:56Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "vheissu.github.io/hit-and-run-web",
@@ -8939,7 +10429,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Open-world driving/mission"
+      "subgenre": "Open-world driving/mission",
+      "repoUrl": "https://github.com/Vheissu/hit-and-run-web",
+      "stars": 178,
+      "forks": 34,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-09-10T03:44:05Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game38/index.html",
@@ -8962,7 +10458,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-star-weaver",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Spellcraft"
+      "subgenre": "Spellcraft",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game35/index.html",
@@ -8985,7 +10487,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-starwhale-express",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Matching"
+      "subgenre": "Matching",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "mindblown.ai/games/the-sunshard",
@@ -9030,7 +10538,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-tallow-deep",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Survival horror"
+      "subgenre": "Survival horror",
+      "repoUrl": "https://github.com/chojondocho/single-html-game-bench",
+      "stars": 11,
+      "forks": 2,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-15T21:04:36Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "patch.gg/blendi/the-wandering-house",
@@ -9074,7 +10589,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-way-home",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Music puzzle"
+      "subgenre": "Music puzzle",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game37/index.html",
@@ -9097,7 +10618,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-windborne-kingdom",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Management"
+      "subgenre": "Management",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "shioa2006-game.github.io/one_prompt_worlds/game21/index.html",
@@ -9120,7 +10647,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/the-windcock-guild",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tactics"
+      "subgenre": "Tactics",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "loktar00.github.io/llm-test-pages/fable52-hang-glider",
@@ -9142,7 +10675,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/thermal",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Gliding"
+      "subgenre": "Gliding",
+      "repoUrl": "https://github.com/loktar00/llm-test-pages",
+      "stars": 9,
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-22T00:09:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "claude.ai/artifact/7oqt7kpfxbzunrzilsjq9c",
@@ -9207,7 +10746,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/thunder-valley",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Chase"
+      "subgenre": "Chase",
+      "repoUrl": "https://github.com/loktar00/llm-test-pages",
+      "stars": 9,
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-22T00:09:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "tidal-rush-paradise-gp.skirano.chatgpt.site",
@@ -9254,7 +10799,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Kart racer"
+      "subgenre": "Kart racer",
+      "repoUrl": "https://github.com/alesha-pro/bench-portal",
+      "stars": 37,
+      "forks": 13,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T11:49:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "dgreenheck.github.io/tidewater",
@@ -9278,7 +10829,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "WebGPU / WGSL, custom renderer",
-      "subgenre": "Island fishing"
+      "subgenre": "Island fishing",
+      "repoUrl": "https://github.com/dgreenheck/tidewater",
+      "stars": 1591,
+      "forks": 357,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-25T04:02:40Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "pixelplays.games/tie-break",
@@ -9345,7 +10903,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/to-the-stargazers-terrace",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Tactics"
+      "subgenre": "Tactics",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "jakozaur.github.io/advent-of-slop-10-musical-instrument",
@@ -9368,7 +10932,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/token-funk",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Rhythm"
+      "subgenre": "Rhythm",
+      "repoUrl": "https://github.com/jakozaur/advent-of-slop-10-musical-instrument",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-12-10T13:48:43Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "www.roblox.com/games/103428066114188/tokyo-showcase",
@@ -9412,7 +10982,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/toon-prix",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/alexkli/toon-prix",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-14T09:00:28Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "kevintngo.github.io/dungeon-game",
@@ -9434,7 +11010,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/torchlight-depths",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Dungeon crawler"
+      "subgenre": "Dungeon crawler",
+      "repoUrl": "https://github.com/kevintngo/dungeon-game",
+      "stars": 3,
+      "forks": 3,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-23T22:50:41Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "loktar00.github.io/llm-test-pages/iso-dungeon-opus56",
@@ -9455,7 +11037,13 @@
       "imageUrl": "https://agentplugins.pro/gallery-media/claude-opus-5-6-games/torchlight-depths.jpg",
       "imageSourceUrl": "https://agentplugins.pro/ai-games/claude-opus-5-6/torchlight-depths/",
       "recognition": "AgentPlugins curated selection",
-      "imageCredit": "AgentPlugins gallery preview"
+      "imageCredit": "AgentPlugins gallery preview",
+      "repoUrl": "https://github.com/loktar00/llm-test-pages",
+      "stars": 9,
+      "forks": 2,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-22T00:09:51Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "miaai-lab.github.io/claude-fable-5.2-html-files/068-gelato-tower.html",
@@ -9478,7 +11066,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/torre-di-gelato",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics"
+      "subgenre": "Physics",
+      "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "stars": 154,
+      "forks": 34,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-11-09T22:38:33Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "truco-argentino-pampa-arcade.firt.chatgpt.site",
@@ -9523,7 +11117,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/tuktuk",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Driving"
+      "subgenre": "Driving",
+      "repoUrl": "https://github.com/basemazab/tuktuk",
+      "stars": 1,
+      "forks": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-12T04:57:45Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "turbo-kart-gp-6e9.pages.dev",
@@ -9569,7 +11170,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Kart racer"
+      "subgenre": "Kart racer",
+      "repoUrl": "https://github.com/bridge-mind/turbo-kart-rally",
+      "stars": 63,
+      "forks": 26,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-22T17:36:30Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "bridge-mind.github.io/turbo-kart-rush",
@@ -9592,7 +11200,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/turbo-kart-rush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/bridge-mind/turbo-kart-rush",
+      "stars": 49,
+      "forks": 18,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-09-01T21:18:39Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "turbo-stack-nine.vercel.app",
@@ -9680,7 +11295,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/underwater-photo-studio",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Photography"
+      "subgenre": "Photography",
+      "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
+      "stars": 3,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-12-29T01:02:11Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "underwritten.netlify.app",
@@ -9747,7 +11368,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/unwritten",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Adventure"
+      "subgenre": "Adventure",
+      "repoUrl": "https://github.com/Tetriss22/unwritten",
+      "stars": 1,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-27T13:34:39Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "agentgames.dev/play/veilfall",
@@ -9881,7 +11508,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js/WebGL",
-      "subgenre": "Third-person hack-and-slash"
+      "subgenre": "Third-person hack-and-slash",
+      "repoUrl": "https://github.com/alesha-pro/bench-portal",
+      "stars": 37,
+      "forks": 13,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T11:49:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "kevintngo.github.io/voidlight",
@@ -9903,7 +11536,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/voidlight-depths",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Dungeon crawler"
+      "subgenre": "Dungeon crawler",
+      "repoUrl": "https://github.com/kevintngo/voidlight",
+      "stars": 9,
+      "forks": 7,
+      "language": "JavaScript",
+      "githubUpdatedAt": "2026-11-26T15:48:07Z",
+      "statsUpdatedAt": "2026-12-31T09:40:24Z"
     },
     {
       "id": "bench-portal.pages.dev/games/voidrunner-astra",
@@ -9927,7 +11566,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Anti-gravity combat racer"
+      "subgenre": "Anti-gravity combat racer",
+      "repoUrl": "https://github.com/alesha-pro/bench-portal",
+      "stars": 37,
+      "forks": 13,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T11:49:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "bubucn.com/en/ai-model-evals/voxel-musou",
@@ -9951,7 +11596,14 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Browser 3D, voxel",
-      "subgenre": "Hack and slash"
+      "subgenre": "Hack and slash",
+      "repoUrl": "https://github.com/mike007jd/voxel-musou",
+      "stars": 188,
+      "forks": 62,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-10-18T14:27:08Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "senko.net/vibecode-bench/2026/voxel-opus-5.5.html",
@@ -9997,7 +11649,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/water-ring-toss-3d",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Physics puzzle"
+      "subgenre": "Physics puzzle",
+      "repoUrl": "https://github.com/tanuu5/water-game",
+      "stars": 0,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-01T15:27:13Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "bike.daracloud.uk",
@@ -10041,7 +11700,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/websweeper",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Puzzle"
+      "subgenre": "Puzzle",
+      "repoUrl": "https://github.com/mrybok/SlopSweeper",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-22T11:06:24Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "play.blcnyy.dev/whisker-bay",
@@ -10107,7 +11773,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/wickfall",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Platformer"
+      "subgenre": "Platformer",
+      "repoUrl": "https://github.com/atharva-729/claude-makes-games",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-23T09:27:07Z",
+      "statsUpdatedAt": "2026-12-31T09:40:23Z"
     },
     {
       "id": "senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html",
@@ -10198,7 +11871,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/wobble-rush",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Obstacle race"
+      "subgenre": "Obstacle race",
+      "repoUrl": "https://github.com/stekhub/webrtc-games",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-22T21:37:35Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "wreckchair.vercel.app",
@@ -10263,7 +11943,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/youyuan-suzhou-by-lantern",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Exploration"
+      "subgenre": "Exploration",
+      "repoUrl": "https://github.com/Justaboringname/youyuan",
+      "stars": 0,
+      "forks": 1,
+      "language": "HTML",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-12-12T11:37:01Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "bench-portal.pages.dev/games/gpt-6-astra-2026-09-11",
@@ -10287,7 +11974,13 @@
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
       "engine": "Three.js",
-      "subgenre": "Arena-survival fps"
+      "subgenre": "Arena-survival fps",
+      "repoUrl": "https://github.com/alesha-pro/bench-portal",
+      "stars": 37,
+      "forks": 13,
+      "language": "HTML",
+      "githubUpdatedAt": "2026-12-27T11:49:15Z",
+      "statsUpdatedAt": "2026-12-31T09:40:19Z"
     },
     {
       "id": "ishtian-revee.github.io/zig-zag-dash",
@@ -10309,7 +12002,13 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/zig-zag-dash",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Runner"
+      "subgenre": "Runner",
+      "repoUrl": "https://github.com/ishtian-revee/zig-zag-dash",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubUpdatedAt": "2026-09-26T16:06:37Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "blackrain-last-district-7gz.tokengremlin.chatgpt.site",
@@ -10354,7 +12053,14 @@
       "imageSourceUrl": "https://github.com/theolundqvist/frontier-games/tree/main/media/zoomie-dash-grand-prix",
       "recognition": "Frontier Games selection",
       "imageCredit": "Frontier Games gallery preview",
-      "subgenre": "Racing"
+      "subgenre": "Racing",
+      "repoUrl": "https://github.com/ModelBehaviorYT/claude-ai-kart-racer",
+      "stars": 1,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "githubUpdatedAt": "2026-11-22T22:36:55Z",
+      "statsUpdatedAt": "2026-12-31T09:40:25Z"
     },
     {
       "id": "zork-underground-empire.netlify.app",
