@@ -93,12 +93,19 @@ def browse_index(root, games, lang="en"):
 
 def build_home(root, template, data, games, app, css, browse, lang="en"):
     first = games[:PAGE_SIZE]
+    featured = sorted(games, key=featured_key)[:5]
+    if featured and https(featured[0].get("imageUrl")):
+        featured_image = featured[0]["imageUrl"]
+    else:
+        featured_image = None
     prefix = "" if lang == "en" else "../"
     canonical = locale_url(lang)
     seo = jsonld(collection_schema(first, total=len(games), url=canonical, lang=lang))
     image = next((game["imageUrl"] for game in games if https(game.get("imageUrl"))), None)
     if image:
         seo += f'<meta property="og:image" content="{href(image)}">'
+    if featured_image:
+        seo += f'<link rel="preload" as="image" href="{href(featured_image)}" fetchpriority="high" referrerpolicy="no-referrer">'
     updated = data.get("updatedAt")
     updated = updated.replace("T", " ").replace("Z", " UTC") if updated else tr("Not yet refreshed", lang)
     values = {
@@ -111,7 +118,7 @@ def build_home(root, template, data, games, app, css, browse, lang="en"):
         "UPDATED": esc(updated),
         "COUNT": tx("{shown} of {total} games", lang, shown=number(len(games), lang), total=number(len(games), lang)),
         "CARDS": "".join(card(game, lang) for game in first),
-        "FEATURED": "".join(card(game, lang).replace('<article class="card"', '<article class="card featured-card"', 1) for game in sorted(games, key=featured_key)[:5]),
+        "FEATURED": "".join(card(game, lang).replace('<article class="card"', '<article class="card featured-card"', 1) for game in featured),
         "BROWSE_URL": prefix + browse,
         "MORE_HIDDEN": " hidden" if len(games) <= PAGE_SIZE else "",
         **{"OPT:" + key: value for key, value in filter_options(games, lang).items()},
