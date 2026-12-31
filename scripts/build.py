@@ -11,9 +11,10 @@ from xml.etree import ElementTree as ET
 
 from render import (
     BASE, PAGE_SIZE, absolute, browse_record, card, collection_schema, detail_page,
-    directory_page, esc, filter_options, href, jsonld, path,
+    directory_page, showcase_page, esc, filter_options, href, jsonld, path,
 )
 from common import ROOT, https
+from markdown_export import game_markdown, showcase_markdown
 from i18n import (LANGUAGES, font_preload, hreflang, language_menu, locale_prefix, locale_url, localize_template, number, runtime_dictionary, tr, tx)
 
 # Budgets are uncompressed/gzip sizes, not simulated Lighthouse scores.
@@ -113,7 +114,7 @@ def build_home(root, template, data, games, app, css, browse, lang="en"):
 
 
 def build_indexes(root, games):
-    routes = ["", "all/"] + [path(game) for game in games]
+    routes = ["", "all/", "showcase/"] + [path(game) for game in games]
     namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
     xhtml = "http://www.w3.org/1999/xhtml"
     ET.register_namespace("", namespace)
@@ -126,7 +127,7 @@ def build_indexes(root, games):
             for alternate in LANGUAGES:
                 ET.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=alternate, href=locale_url(alternate, route))
             ET.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang="x-default", href=locale_url("en", route))
-    for resource in ("llms.txt", "llms-full.txt"):
+    for resource in ("llms.txt", "llms-full.txt", "catalog.md"):
         ET.SubElement(ET.SubElement(sitemap, f"{{{namespace}}}url"), f"{{{namespace}}}loc").text = BASE + resource
     ET.ElementTree(sitemap).write(root / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (root / "robots.txt").write_text(f"User-agent: *\nAllow: /gems/\nSitemap: {BASE}sitemap.xml\n")
@@ -134,7 +135,9 @@ def build_indexes(root, games):
     lines = [
         "# GEMS — AI games", "",
         f"> {len(games)} playable games credited to AI development. Refreshed every six hours.", "",
-        f"- [Full catalog in Markdown]({BASE}llms-full.txt)",
+        f"- [Full catalog in Markdown]({BASE}catalog.md)",
+        f"- [Video showcases]({BASE}showcase/)",
+        f"- [Full AI index]({BASE}llms-full.txt)",
         f"- [Machine-readable JSON]({BASE}data/games.json)",
         f"- [Complete HTML directory]({BASE}all/)",
         f"- [Sitemap]({BASE}sitemap.xml)", f"- [Feed]({BASE}feed.xml)", "",
@@ -146,6 +149,7 @@ def build_indexes(root, games):
     for game in games:
         full += [
             "", f'### {game["title"]}', f"- Game page: {absolute(game)}",
+            f"- Markdown: {absolute(game)}index.md",
             f'- Play: {game["playUrl"]}', f'- Creator: {game["creator"]}',
             f'- AI model: {", ".join(game["models"]) or "Unspecified"}',
             f'- Genre: {game.get("subgenre") or game["genre"]}',
@@ -153,10 +157,12 @@ def build_indexes(root, games):
         ]
         for field, label in (
             ("sourceUrl", "Source"), ("repoUrl", "Repository"), ("stars", "GitHub stars"),
-            ("forks", "GitHub forks"), ("engine", "Engine"), ("imageUrl", "Preview"),
+            ("forks", "GitHub forks"), ("engine", "Engine"), ("imageUrl", "Preview"), ("technologyEvidenceUrl", "Technology detection evidence"),
         ):
             if field in game:
                 full.append(f"- {label}: {game[field]}")
+        if game.get("technologies"):
+            full.append("- Technologies: " + ", ".join(game["technologies"]))
     (root / "llms-full.txt").write_text("\n".join(full) + "\n", encoding="utf-8")
 
     rss = ET.Element("rss", version="2.0")
@@ -193,15 +199,26 @@ def build(source, output):
         if not game["slug"] or not all(c in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in game["slug"]):
             raise ValueError("Invalid game slug")
     template = (output / "index.html").read_text()
+    video_file = output / "data/video-picks.json"
+    groups = json.loads(video_file.read_text()) if video_file.exists() else []
     app, css = build_assets(output)
     locale_sizes = {}
     for lang in LANGUAGES:
         browse, browse_size = browse_index(output, games, lang)
         language_root = output / locale_prefix(lang)
+        markdowns = []
         for game in games:
             destination = language_root / path(game)
             destination.mkdir(parents=True, exist_ok=True)
             (destination / "index.html").write_text(detail_page(game, css, lang), encoding="utf-8")
+            markdown = game_markdown(game, lang)
+            (destination / "index.md").write_text(markdown, encoding="utf-8")
+            markdowns.append(markdown)
+        (language_root / "catalog.md").write_text("# GEMS — " + tr("All AI games", lang) + "\n\n" + "\n---\n\n".join(markdowns), encoding="utf-8")
+        showcase = language_root / "showcase"
+        showcase.mkdir(parents=True, exist_ok=True)
+        (showcase / "index.html").write_text(showcase_page(groups, games, css, lang), encoding="utf-8")
+        (showcase / "index.md").write_text(showcase_markdown(groups, lang), encoding="utf-8")
         directory = language_root / "all"
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.html").write_text(directory_page(games, css, lang), encoding="utf-8")

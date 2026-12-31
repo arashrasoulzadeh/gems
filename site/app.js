@@ -106,6 +106,7 @@ async function render() {
 
 function resetFilters() {
   for (const key of FILTER_KEYS) $('#' + key).value = DEFAULT_FILTERS[key];
+  for (const key of ['technology', 'company']) syncMulti(key, '');
   setMode('all');
   limit = PAGE_SIZE;
   void render();
@@ -120,6 +121,7 @@ function restoreState() {
         ? filters[key] : DEFAULT_FILTERS[key];
     } else control.value = filters[key];
   }
+  for (const key of ['technology', 'company']) syncMulti(key, filters[key]);
   setMode(initialMode);
   try { setView(localStorage.getItem('gems.view') === 'list'); } catch {}
   updateSavedCount();
@@ -127,6 +129,29 @@ function restoreState() {
   if (serializeState(getFilters(), mode)) void render();
 }
 
+function syncMulti(key, value) {
+  const selected = new Set((value || '').split('|').filter(Boolean));
+  const inputs = [...document.querySelectorAll('input[data-multi="' + key + '"]')];
+  for (const input of inputs) input.checked = selected.has(input.value);
+  const values = inputs.filter(input => input.checked).map(input => input.value);
+  $('#' + key).value = values.join('|');
+  document.querySelector('[data-multi-count="' + key + '"]').textContent = values.length ? num(values.length) : '';
+}
+function bindMultiFilters() {
+  for (const key of ['technology', 'company']) {
+    const wrapper = $('#' + key).parentElement;
+    wrapper.addEventListener('change', event => {
+      if (!event.target.matches('input[data-multi]')) return;
+      syncMulti(key, [...wrapper.querySelectorAll('input:checked')].map(x => x.value).join('|'));
+      limit = PAGE_SIZE;
+      void render();
+    });
+    wrapper.querySelector('.multi-search').addEventListener('input', event => {
+      const word = event.target.value.toLowerCase().trim();
+      for (const option of wrapper.querySelectorAll('.multi-option')) option.hidden = !option.textContent.toLowerCase().includes(word);
+    });
+  }
+}
 function bindFilters() {
   for (const key of FILTER_KEYS) {
     $('#' + key).addEventListener(key === 'search' ? 'input' : 'change', () => {
@@ -206,6 +231,7 @@ function bindSubmission() {
 }
 
 bindFilters();
+bindMultiFilters();
 bindSubmission();
 restoreState();
 bindLanguageLinks(() => serializeState(getFilters(), mode));

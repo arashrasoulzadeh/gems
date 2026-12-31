@@ -76,3 +76,9 @@ python3 scripts/build.py
 ```
 
 The build enforces gzip and HTML byte budgets. GitHub Actions also runs Chromium browser integration tests and Lighthouse against the deployed URL on pushes and manual dispatches, publishes the raw English mobile/desktop and Persian mobile reports as `lighthouse-live` artifacts, and flags a performance score below 95. The target is 100; a lab score is not a permanent guarantee and depends on network, device and test conditions. Scheduled catalog refreshes continue to run the unit tests and build budgets.
+
+## Game-page metadata and exports
+
+The refresh now fetches public HTML for up to 600 due game pages per run (weekly cache, 512 KB/page, HTTPS only, bounded concurrency and timeouts). It never executes their scripts or forwards the GitHub token. Open Graph/Twitter preview images are used only when published by the game site; existing credited previews are preserved. Explicit repository links are verified against GitHub's public API; ambiguous links are ignored and related repositories are distinguished from explicitly labelled source code. Technology detection uses known library URLs and inline runtime signatures, plus credited engine/tool metadata. Detected technologies are labelled as page evidence, not a claim about the game's full production pipeline. No private repositories or missing source code are fabricated.
+
+The main technology and AI-company filters support search and multiple selections (OR within each group, AND across groups), with shareable URL state. Single-game pages link to official technology websites and their own `index.md`; every locale has `catalog.md`. All three YouTube selections are stored in `site/data/video-picks.json`, with public play links connected to the existing catalog by canonical URL. Unreleased prototypes remain in the separate static `showcase/` collection (also exported to Markdown) rather than being counted as playable games.

@@ -413,5 +413,161 @@
     "recognition": "Adamental Gaming video selection",
     "featured": true,
     "addedAt": "2026-12-31T09:15:00Z"
+  },
+  {
+    "title": "PULP",
+    "creator": "Ernesto Lopez (@ErnestoSOFTWARE)",
+    "description": "A first-person fruit-slicing game in the browser.",
+    "playUrl": "https://playpulp.vercel.app/",
+    "evidenceUrl": "https://www.evalcases.com/cases/pulp-hyperrealistic-fruit-slicing-game-opus",
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "genre": "Arcade",
+    "featured": true,
+    "recognition": "YouTube video selection"
+  },
+  {
+    "title": "The Sea That Swims",
+    "creator": "Hayden Bleasel",
+    "description": "Explore six oceans as a small flying fish and leap above the surface.",
+    "playUrl": "https://the-sea-that-swims.openai.chatgpt.site/",
+    "evidenceUrl": "https://pmer.cn/en/ai/projects/gpt-6-3-astra-projects/the-sea-that-swims/",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "tools": [
+      "Codex"
+    ],
+    "genre": "Adventure",
+    "featured": true,
+    "recognition": "YouTube video selection"
+  },
+  {
+    "title": "The Midnight Mouse",
+    "creator": "Sourany Phomhome",
+    "description": "Sneak across a kitchen, retrieve cheese and avoid waking the cat.",
+    "playUrl": "https://souranyp-stack.github.io/midnight-mouse/",
+    "evidenceUrl": "https://browsergaming.com/games/midnight-mouse/",
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "tools": [
+      "Three.js",
+      "Blender",
+      "Tripo",
+      "Rapier",
+      "WebGL",
+      "GSAP"
+    ],
+    "genre": "Adventure",
+    "repoUrl": "https://github.com/souranyp-stack/midnight-mouse",
+    "imageUrl": "https://browsergaming.com/_astro/midnight-mouse.aDhA9Dbk_18PUSD.webp",
+    "imageSourceUrl": "https://browsergaming.com/games/midnight-mouse/",
+    "imageCredit": "BrowserGaming game preview",
+    "featured": true,
+    "recognition": "YouTube video selection"
+  },
+  {
+    "title": "The Labyrinth: Beyond the Walls",
+    "creator": "Alfin",
+    "description": "Survive in a changing maze, restore signals and find a way out.",
+    "playUrl": "https://the-labyrinth-wine.vercel.app/",
+    "evidenceUrl": "https://browsergaming.com/games/the-labyrinth-beyond-the-walls/",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "tools": [
+      "Three.js",
+      "Blender",
+      "Python",
+      "WebGL",
+      "JavaScript"
+    ],
+    "genre": "Action",
+    "imageUrl": "https://browsergaming.com/_astro/the-labyrinth-beyond-the-walls.CXWTGu2x_1W0ctM.webp",
+    "imageSourceUrl": "https://browsergaming.com/games/the-labyrinth-beyond-the-walls/",
+    "imageCredit": "BrowserGaming game preview",
+    "featured": true,
+    "recognition": "YouTube video selection"
+  },
+  {
+    "title": "Getting There",
+    "creator": "S (@Rubzem)",
+    "description": "A calm storybook-style adventure following a child and a dog on their journey home.",
+    "playUrl": "https://tesana.com/game/getting-there",
+    "evidenceUrl": "https://karasukami.com/en/news/rubzem-getting-there-fable52-storybook-game/",
+    "models": [
+      "Claude Fable 5.2"
+    ],
+    "tools": [
+      "Tesana"
+    ],
+    "genre": "Adventure",
+    "featured": true,
+    "recognition": "YouTube video selection"
+  },
+  {
+    "title": "Ride a bike through New York",
+    "creator": "Anmol Tukrel (@anmoltukrel)",
+    "description": "Explore a browser recreation of Manhattan on a bicycle.",
+    "playUrl": "https://bikenyc.netlify.app/",
+    "evidenceUrl": "https://x.com/anmoltukrel/status/2135147978532737435",
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "tools": [
+      "Three.js",
+      "OpenStreetMap"
+    ],
+    "genre": "Simulation",
+    "featured": true
+  },
+  {
+    "title": "Painted Worlds",
+    "creator": "Unknown creator",
+    "description": "Walk through painting-like worlds and save views in your collection.",
+    "playUrl": "https://painted-worlds.silverchipmunk.chatgpt.site/",
+    "evidenceUrl": "https://painted-worlds.silverchipmunk.chatgpt.site/",
+    "models": [],
+    "genre": "Adventure",
+    "featured": true
+  },
+  {
+    "id": "gptaiacademy.com/experiments/the-last-flight",
+    "title": "The Last Flight, Landing an Airliner After Its Engine Explodes",
+    "creator": "Diego | AI 🚀 - e/acc",
+    "description": "Playable project credited in the AgentPlugins AI game collection.",
+    "playUrl": "https://gptaiacademy.com/experiments/the-last-flight/",
+    "evidenceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/last-flight-emergency-landing/",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "tools": [
+      "Three.js",
+      "WebGL",
+      "ElevenLabs"
+    ],
+    "genre": "Simulation",
+    "origin": "discovered",
+    "addedAt": "2026-12-31T09:19:14Z",
+    "featured": false,
+    "slug": "the-last-flight-landing-an-airliner-after-its-engine-explodes-57bd243784",
+    "imageUrl": "https://agentplugins.pro/gallery-media/gpt-6-3-astra-games/last-flight-emergency-landing.jpg",
+    "imageSourceUrl": "https://agentplugins.pro/ai-games/gpt-6-3-astra/last-flight-emergency-landing/",
+    "recognition": "YouTube video selection",
+    "imageCredit": "AgentPlugins gallery preview",
+    "sourceUrl": "https://github.com/diegocp01/experiments_and_benchmarks/tree/main/flight-gpt-6.3-astra-persistent"
+  },
+  {
+    "title": "The Silk Road, 1420",
+    "creator": "Sardor Madaminov (@sardormd)",
+    "description": "Explore a historical interpretation of the route from Tashkent to Samarkand by foot, camel or flying carpet.",
+    "playUrl": "https://silk-road-1420.pages.dev/",
+    "evidenceUrl": "https://www.reddit.com/r/Uzbekistan/comments/1yuvlar/what_did_the_silk_road_look_like_from_tashkent_to/",
+    "models": [],
+    "genre": "Adventure",
+    "recognition": "YouTube video selection",
+    "featured": true
   }
 ]

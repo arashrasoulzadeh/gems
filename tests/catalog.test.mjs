@@ -97,3 +97,16 @@ test('generic metadata descriptions are not repeated on cards', () => {
   assert.equal(usefulDescription({...base, description:'Playable project credited in a catalog.'}), '');
   assert.equal(usefulDescription({...base, description:'Race across a city.'}), 'Race across a city.');
 });
+
+test('multi-choice technologies and company filters compose without losing shared state', () => {
+  const entries = [
+    {...base, technologies:['Three.js','WebGPU']},
+    {...second, technologies:['HTML5 Canvas']},
+    {...third, technologies:['Three.js']},
+  ].map(indexGame);
+  assert.deepEqual(ids(filterGames(entries,{technology:'Three.js|HTML5 Canvas',company:'OpenAI · GPT|Anthropic · Claude',sort:'name'})), ['game-b','game-a']);
+  assert.deepEqual(ids(filterGames(entries,{technology:'WebGPU',company:'Anthropic · Claude'})), []);
+  const state = parseState(serializeState({technology:'Three.js|WebGPU',company:'OpenAI · GPT|Google · Gemini'}));
+  assert.equal(state.filters.technology,'Three.js|WebGPU');
+  assert.equal(state.filters.company,'OpenAI · GPT|Google · Gemini');
+});

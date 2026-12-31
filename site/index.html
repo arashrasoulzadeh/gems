@@ -102,6 +102,7 @@
         <button type="button" class="filter" data-filter="source" aria-pressed="false">⌘ Source available</button>
         <button type="button" class="filter" data-filter="featured" aria-pressed="false">◆ Curated picks</button>
         <button type="button" class="filter" data-filter="video" aria-pressed="false">▶ Video picks</button>
+        <a class="filter" href="showcase/">Video showcases ↗</a>
         <button type="button" class="filter" data-filter="saved" aria-pressed="false">♡ Saved</button>
       </div>
 
@@ -120,6 +121,18 @@
           <label>Engine / tool
             <select id="engine"><option value="">All engines &amp; tools</option><!-- OPT:engine --></select>
           </label>
+          <details class="multi-filter">
+            <summary>Technologies <span class="multi-count" data-multi-count="technology"></span></summary>
+            <input type="hidden" id="technology" value="">
+            <input class="multi-search" type="search" aria-label="Search technologies" placeholder="Search technologies">
+            <div class="multi-options"><!-- OPT:technology --></div>
+          </details>
+          <details class="multi-filter">
+            <summary>AI companies <span class="multi-count" data-multi-count="company"></span></summary>
+            <input type="hidden" id="company" value="">
+            <input class="multi-search" type="search" aria-label="Search companies" placeholder="Search companies">
+            <div class="multi-options"><!-- OPT:company --></div>
+          </details>
           <label>Website / host
             <select id="host"><option value="">All websites</option><!-- OPT:host --></select>
           </label>
@@ -176,6 +189,7 @@
           <a href="data/games.json">JSON data</a>
           <a href="llms.txt">LLMs.txt</a>
           <a href="llms-full.txt">Full AI index</a>
+          <a href="catalog.md">Markdown catalog</a>
           <a href="sitemap.xml">Sitemap</a>
           <a href="feed.xml">RSS feed</a>
         </div>

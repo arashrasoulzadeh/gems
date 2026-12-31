@@ -311,6 +311,18 @@ def main():
             updated = now()
     games = merge(manual, discovered, excluded)
     games = enrich(games, local=args.local, skip=args.skip_discovery)
+    # Video showcases remain separate when a public play URL has not been verified.
+    # Match by canonical play ID to keep existing metadata and avoid duplicates.
+    video_groups = read(CATALOG.parent / 'video-picks.json', [])
+    matches = {}
+    for group in video_groups:
+        for item in group.get('games', []):
+            if https(item.get('playUrl')):
+                matches.setdefault(key(item['playUrl']), []).append(item.get('videoUrl') or group['url'])
+    for game in games:
+        if game['id'] in matches:
+            game['videoSources'] = list(dict.fromkeys(matches[game['id']]))
+
     write(CATALOG, {'updatedAt': updated, 'discoveryStatus': status, 'games': games})
     print(f'{len(games)} games; discovery: {status}')
 if __name__ == '__main__':

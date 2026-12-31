@@ -5,7 +5,8 @@ from html import escape
 from urllib.parse import urlsplit
 import json
 
-from common import https
+from common import https, key
+from technology import TECHNOLOGIES, game_technologies
 from i18n import LANGUAGES, font_preload, hreflang, language_menu, locale_prefix, locale_url, localized_description, number, tr, tx
 
 BASE = "https://meetarash.ir/gems/"
@@ -17,7 +18,7 @@ BROWSE_FIELDS = (
     "id", "slug", "title", "creator", "description", "playUrl", "sourceUrl",
     "repoUrl", "imageUrl", "models", "tools", "engine", "genre", "subgenre",
     "license", "recognition", "origin", "addedAt", "featured", "githubUpdatedAt",
-    "language", "stars", "forks",
+    "language", "stars", "forks", "technologies", "videoSources",
 )
 
 
@@ -65,6 +66,16 @@ def family(model):
         return "Google · Gemini"
     if lowered.startswith("deepseek"):
         return "DeepSeek"
+    if lowered.startswith("grok"):
+        return "xAI · Grok"
+    if lowered.startswith("qwen"):
+        return "Alibaba · Qwen"
+    if lowered.startswith("kimi"):
+        return "Moonshot · Kimi"
+    if lowered.startswith(("glm", "zhipu")):
+        return "Zhipu · GLM"
+    if lowered.startswith("mistral"):
+        return "Mistral"
     return "Unspecified" if model == "Model unspecified" else "Other"
 
 
@@ -74,6 +85,8 @@ def collection(game):
         "Frontier Games selection": "Frontier Games",
         "AgentPlugins curated selection": "AgentPlugins",
     }
+    if game.get("videoSources") or game.get("recognition") == "YouTube video selection":
+        return "Video picks"
     return names.get(
         game.get("recognition"),
         "Manual / curated" if game.get("origin") == "manual" else "GitHub discovery",
@@ -95,6 +108,15 @@ def options(values, *, show_counts=True, lang="en"):
     )
 
 
+def multi_options(values, field, lang):
+    counts = Counter(values)
+    return "".join(
+        f'<label class="multi-option"><input type="checkbox" data-multi="{field}" value="{esc(value)}">'
+        f'<span>{tx(value, lang)} ({number(count, lang)})</span></label>'
+        for value, count in sorted(counts.items(), key=lambda pair: (-pair[1], pair[0].casefold()))
+    )
+
+
 def filter_options(games, lang="en"):
     values = {
         "model": [m for game in games for m in game.get("models", [])],
@@ -105,7 +127,10 @@ def filter_options(games, lang="en"):
         "origin": [collection(game) for game in games],
         "license": [game.get("license") for game in games],
     }
-    return {key: options(items, show_counts=key != "host", lang=lang) for key, items in values.items()}
+    result = {key: options(items, show_counts=key != "host", lang=lang) for key, items in values.items()}
+    result["technology"] = multi_options([t for game in games for t in game_technologies(game)], "technology", lang)
+    result["company"] = multi_options(values["family"], "company", lang)
+    return result
 
 
 def useful_description(game):
@@ -115,6 +140,7 @@ def useful_description(game):
 
 def browse_record(game, lang="en"):
     record = {field: game[field] for field in BROWSE_FIELDS if field in game}
+    record["technologies"] = game_technologies(game)
     description = localized_description(game, lang, card=True)
     if description:
         record["description"] = description
@@ -140,7 +166,7 @@ def game_schema(game, lang="en"):
         "url": absolute(game, lang), "sameAs": game["playUrl"], "inLanguage": lang,
         "gamePlatform": "Web browser", "genre": tr(game.get("genre", "Other"), lang),
         "creator": {"@type": "Thing", "name": game["creator"]},
-        "keywords": ", ".join(game["models"] + game.get("tools", [])),
+        "keywords": ", ".join(game["models"] + game_technologies(game)),
         "citation": game["evidenceUrl"],
     }
     if https(game.get("imageUrl")):
@@ -262,6 +288,16 @@ def detail_page(game, css, lang="en"):
         ("Game website", link(game["playUrl"], game["playUrl"])),
         ("AI credit", link(tr("View attribution", lang), game["evidenceUrl"])),
     ]
+    tech = game_technologies(game)
+    if tech:
+        rows.append(("Technologies", '<div class="tech-links">' + "".join(link(name + " ↗", TECHNOLOGIES[name][0], "tech-link") for name in tech) + '</div>'))
+    if game.get("technologyEvidenceUrl"):
+        rows.append(("Detected on game page", link(", ".join(game.get("detectedTechnologies", [])), game["technologyEvidenceUrl"])))
+    if game.get("sourceDiscoveryUrl"):
+        rows.append(("Repository link found on", link(tr("Game website", lang), game["sourceDiscoveryUrl"])))
+    if game.get("videoSources"):
+        rows.append(("Video picks", " · ".join(link(tr("Watch video", lang), url) for url in game["videoSources"])))
+    rows.append(("Markdown", f'<a href="index.md">{tx("Game information (.md)", lang)}</a>'))
     for label, field in (
         ("Engine", "engine"), ("AI tools", "tools"), ("License", "license"),
         ("Collection", "recognition"), ("Repository language", "language"),
@@ -302,7 +338,9 @@ def detail_page(game, css, lang="en"):
       <div class="tags">{''.join(tag(tr(model, lang), 'model') for model in game['models'])}</div>
       <div class="detail-actions">{link(tr('▶ Play game', lang), game['playUrl'], 'btn primary')}
         {link(tr('⌘ Source code', lang), game.get('sourceUrl'), 'btn secondary')}
-        {link(tr('AI credit ↗', lang), game['evidenceUrl'], 'btn secondary')}</div>
+        {link(tr('Related repository', lang), game.get('repoUrl') if not game.get('sourceUrl') else None, 'btn secondary')}
+        {link(tr('AI credit ↗', lang), game['evidenceUrl'], 'btn secondary')}
+        <a href="index.md" class="btn secondary">{tx('Markdown (.md)', lang)}</a></div>
       <dl>{rowhtml}</dl>{preview(game, cls='detail-image', lang=lang)}{credit}
       {original_html}
       <p class="credit">{tx("GitHub counts refer to the linked repository, which may contain multiple games. Model claims are attributed to the cited sources, not independently benchmarked.", lang)}</p>
@@ -335,3 +373,26 @@ def directory_page(games, css, lang="en"):
         extra_head=jsonld(collection_schema(games, url=locale_url(lang, "all/"), lang=lang)),
         home="../", lang=lang, route="all/", asset_prefix=asset_prefix,
     )
+
+
+def showcase_page(groups, games, css, lang="en"):
+    lookup = {g["id"]: g for g in games}
+    sections = []
+    for group in groups:
+        cards = []
+        for item in group["games"]:
+            play = item.get("playUrl")
+            game = lookup.get(key(play)) if https(play) else None
+            title = esc(item["title"])
+            if game:
+                title = f'<a href="../{path(game)}">{title}</a>'
+            links = [link(tr("View attribution", lang), item.get("evidenceUrl")), link(tr("Watch video", lang), item.get("videoUrl")), link(tr("Related repository", lang), item.get("repoUrl"))]
+            if game:
+                links.insert(0, link(tr("▶ Play game", lang), game["playUrl"]))
+            else:
+                links.insert(0, f'<span class="muted">{tx("No verified play link", lang)}</span>')
+            cards.append(f'<article class="showcase-card"><h3 dir="auto">{title}</h3><p dir="auto">{esc(item["creator"])} · {tx(item.get("model", "Model unspecified"), lang)}</p><div class="showcase-links">{"".join(links)}</div></article>')
+        sections.append(f'<section class="showcase-section"><h2>{link(group["title"], group["url"])}</h2><div class="showcase-grid">{"".join(cards)}</div></section>')
+    body = f'<main class="wrap detail-main"><a class="back" href="../#games">{tx("← Back to gallery", lang)}</a><h1>{tx("Video showcases", lang)}</h1><p>{tx("Games and prototypes from curated videos. Some were not publicly released; only verified play links enter the playable catalog.", lang)}</p><a class="btn secondary" href="index.md">{tx("Markdown (.md)", lang)}</a>{"".join(sections)}</main>'
+    prefix = "../" if lang == "en" else "../../"
+    return page_shell(tr("Video showcases", lang) + " | GEMS", tr("Games and prototypes from curated videos. Some were not publicly released; only verified play links enter the playable catalog.", lang), locale_url(lang, "showcase/"), prefix + css, body, home="../", lang=lang, route="showcase/", asset_prefix=prefix)

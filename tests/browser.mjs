@@ -52,6 +52,21 @@ try {
 
   await page.locator('#reset').click();
   await waitForResults();
+  await page.locator('.multi-filter:has(#technology) summary').click();
+  await page.locator('input[data-multi="technology"][value="Three.js"]').check();
+  await waitForResults();
+  assert.match(page.url(), /technology=Three.js/);
+  await page.locator('.multi-filter:has(#company) summary').click();
+  await page.locator('input[data-multi="company"][value="OpenAI · GPT"]').check();
+  await waitForResults();
+  assert.match(page.url(), /company=/);
+  assert.ok(await page.locator('#grid .card').count() > 0);
+  await page.locator('#reset').click();
+  await waitForResults();
+  assert.equal(await page.locator('input[data-multi="technology"]:checked').count(), 0);
+
+  await page.locator('#reset').click();
+  await waitForResults();
   await page.locator('#forks').selectOption('10');
   await page.locator('#sort').selectOption('forks');
   await waitForResults();
@@ -76,6 +91,7 @@ try {
   await page.locator('.detail-main').waitFor();
   assert.ok(await page.getByRole('link',{name:'▶ Play game'}).count());
   assert.ok((await page.locator('script[type="application/ld+json"]').textContent()).includes('VideoGame'));
+  assert.ok((await context.request.get(new URL('index.md',page.url()).href)).ok());
 
   // Verify static directory without JavaScript, not just the client application.
   const staticContext = await browser.newContext({javaScriptEnabled:false});
@@ -84,7 +100,7 @@ try {
   assert.equal(await noJs.locator('.directory li').count(), expectedTotal);
   await staticContext.close();
 
-  for (const resource of ['sitemap.xml', 'feed.xml', 'llms.txt', 'llms-full.txt', 'data/games.json']) {
+  for (const resource of ['sitemap.xml', 'feed.xml', 'llms.txt', 'llms-full.txt', 'data/games.json', 'catalog.md', 'showcase/', 'showcase/index.md']) {
     assert.ok((await context.request.get(base + resource)).ok(), resource + ' must be available');
   }
 

@@ -23,7 +23,7 @@ class TestBuild(unittest.TestCase):
             "evidenceUrl": "https://github.com/example/game",
             "models": ["Claude Opus 5.6"], "genre": "Puzzle",
             "stars": 0, "forks": 0,
-            "imageUrl": "https://example.com/preview.png", **overrides,
+            "imageUrl": "https://example.com/preview.png", "tools": ["Three.js"], **overrides,
         })
 
     def test_escaping_and_url_safety(self):
@@ -86,7 +86,7 @@ class TestBuild(unittest.TestCase):
                 detail = output / "game" / game["slug"] / "index.html"
                 self.assertTrue(detail.exists())
                 self.assertIn("VideoGame", detail.read_text())
-            self.assertEqual(len(ElementTree.parse(output / "sitemap.xml").getroot()), (len(games) + 2) * len(LANGUAGES) + 2)
+            self.assertEqual(len(ElementTree.parse(output / "sitemap.xml").getroot()), (len(games) + 3) * len(LANGUAGES) + 3)
             for lang, (_, direction) in LANGUAGES.items():
                 root = output if lang == "en" else output / lang
                 localized = (root / "index.html").read_text()
@@ -102,6 +102,12 @@ class TestBuild(unittest.TestCase):
                 if lang != "en":
                     self.assertIn(tr("Playable {genre} game built with AI.", lang, genre=tr("Puzzle", lang)), detail)
                 self.assertTrue((root / "all/index.html").exists())
+                self.assertTrue((root / "showcase/index.html").exists())
+                self.assertTrue((root / "showcase/index.md").exists())
+                self.assertTrue((root / "catalog.md").exists())
+                self.assertIn('href="index.md"', detail)
+                self.assertIn("https://threejs.org/", detail)
+                self.assertIn(games[0]["playUrl"], (root / "game" / games[0]["slug"] / "index.md").read_text())
                 self.assertLess(metrics["locales"][lang]["gzip"], HOME_GZIP_BUDGET)
             self.assertTrue((output / "fonts/Vazirmatn.woff2").exists())
             self.assertTrue((output / "fonts/OFL.txt").exists())

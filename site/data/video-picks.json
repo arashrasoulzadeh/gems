@@ -1,0 +1,281 @@
+[
+  {
+    "title": "JavaScript King — 20 AI-built games",
+    "url": "https://www.youtube.com/watch?v=IZgB3kUNons",
+    "games": [
+      {
+        "title": "Earthquake escape",
+        "creator": "@Haruk9an",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=0s",
+        "evidenceUrl": "https://x.com/Haruk9an/status/2135707495876214939"
+      },
+      {
+        "title": "PULP",
+        "creator": "@ErnestoSOFTWARE",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=45s",
+        "evidenceUrl": "https://x.com/ErnestoSOFTWARE/status/2137324680964956385",
+        "model": "Claude Opus 5.6",
+        "playUrl": "https://playpulp.vercel.app/"
+      },
+      {
+        "title": "Shuto: Neon Street Racer",
+        "creator": "@TokenGremlin",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=66s",
+        "evidenceUrl": "https://x.com/TokenGremlin/status/2132062028676112460",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://shuto-edenfall.tokengremlin.chatgpt.site/"
+      },
+      {
+        "title": "Rising Tide",
+        "creator": "@N1njaCodex",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=93s",
+        "evidenceUrl": "https://x.com/N1njaCodex/status/2136043066116935906",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "title": "Meridian Valley strategy prototype",
+        "creator": "@Alex_Vainshtein",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=115s",
+        "evidenceUrl": "https://x.com/Alex_Vainshtein/status/2133899430436753844",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "The Sea That Swims",
+        "creator": "@haydenbleasel",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=148s",
+        "evidenceUrl": "https://x.com/haydenbleasel/status/2135101301495304197",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://the-sea-that-swims.openai.chatgpt.site/"
+      },
+      {
+        "title": "The Last Flight",
+        "creator": "@diegocabezas01",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=179s",
+        "evidenceUrl": "https://x.com/diegocabezas01/status/2134635931940401166",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://gptaiacademy.com/experiments/the-last-flight/",
+        "repoUrl": "https://github.com/diegocp01/experiments_and_benchmarks/tree/main/flight-gpt-6.3-astra-persistent"
+      },
+      {
+        "title": "The Midnight Mouse",
+        "creator": "@SouranyPhomhome",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=211s",
+        "evidenceUrl": "https://x.com/SouranyPhomhome/status/2137234037353910409",
+        "model": "Claude Opus 5.6",
+        "playUrl": "https://souranyp-stack.github.io/midnight-mouse/",
+        "repoUrl": "https://github.com/souranyp-stack/midnight-mouse"
+      },
+      {
+        "title": "Armed flying cars showcase",
+        "creator": "@Jakeronthia_",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=238s",
+        "evidenceUrl": "https://x.com/Jakeronthia_/status/2134018926069875094"
+      },
+      {
+        "title": "City-building showcase",
+        "creator": "@rewind02",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=261s",
+        "evidenceUrl": "https://x.com/rewind02/status/2126660672012394782"
+      },
+      {
+        "title": "The Labyrinth: Beyond the Walls",
+        "creator": "@AlfinCodes",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=295s",
+        "evidenceUrl": "https://x.com/AlfinCodes/status/2134311648550670646",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://the-labyrinth-wine.vercel.app/"
+      },
+      {
+        "title": "Getting There",
+        "creator": "@Rubzem",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=322s",
+        "evidenceUrl": "https://x.com/Rubzem/status/2122013352755126431",
+        "model": "Claude Fable 5.2",
+        "playUrl": "https://tesana.com/game/getting-there"
+      },
+      {
+        "title": "Delhi Drive",
+        "creator": "@KushalVijay_",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=349s",
+        "evidenceUrl": "https://x.com/KushalVijay_/status/2137146031922131286"
+      },
+      {
+        "title": "Ion Strider-style platformer",
+        "creator": "@DeryaTR_",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=377s",
+        "evidenceUrl": "https://x.com/DeryaTR_/status/2131516075418567002",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Sketch-to-horror prototype",
+        "creator": "@Diesol",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=401s",
+        "evidenceUrl": "https://x.com/Diesol/status/2137353291067711871"
+      },
+      {
+        "title": "Mythology-inspired archery",
+        "creator": "@ktmvijayakumar",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=427s",
+        "evidenceUrl": "https://x.com/ktmvijayakumar/status/2137120861421543754"
+      },
+      {
+        "title": "First-time game creator showcase",
+        "creator": "@rewind02",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=459s",
+        "evidenceUrl": "https://x.com/rewind02/status/2113934403478999211"
+      },
+      {
+        "title": "The Silk Road, 1420",
+        "creator": "@sardormd",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=493s",
+        "evidenceUrl": "https://x.com/sardormd/status/2137318859745149244",
+        "playUrl": "https://silk-road-1420.pages.dev/"
+      },
+      {
+        "title": "Clawd holiday game",
+        "creator": "@jaspreetdesign_",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=521s",
+        "evidenceUrl": "https://x.com/jaspreetdesign_/status/2137162946010874338",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "title": "Ocean survival with rogue waves",
+        "creator": "@TokenGremlin",
+        "videoUrl": "https://www.youtube.com/watch?v=IZgB3kUNons&t=534s",
+        "evidenceUrl": "https://x.com/TokenGremlin/status/2123973599488798865",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "title": "Biskey Games — 10 GPT-6.3 Astra projects",
+    "url": "https://www.youtube.com/watch?v=uXnJN9rMvjY",
+    "games": [
+      {
+        "title": "Tokyo Train Platform",
+        "creator": "@norio",
+        "evidenceUrl": "https://x.com/norio/status/2131707015533871262",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Break: Rooftop Hunt",
+        "creator": "@ice_n_game",
+        "evidenceUrl": "https://x.com/ice_n_game/status/2131776728871887106",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://action-3d.cheekygleam4096.chatgpt.site/"
+      },
+      {
+        "title": "Rural Village",
+        "creator": "u/blendgame",
+        "evidenceUrl": "https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/",
+        "model": "GPT-6.3 Astra",
+        "repoUrl": "https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame"
+      },
+      {
+        "title": "Parallax",
+        "creator": "@DannyLimanseta",
+        "evidenceUrl": "https://x.com/DannyLimanseta/status/2132134233363873956",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://parallax.dannylimanseta.com/"
+      },
+      {
+        "title": "Open-world city",
+        "creator": "@xikhar",
+        "evidenceUrl": "https://x.com/xikhar/status/2131710174582960467",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Old Summer Palace",
+        "creator": "@Khazix0918",
+        "evidenceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Afterlight — pool lighting demo",
+        "creator": "u/bladerskb (post attribution)",
+        "evidenceUrl": "https://www.reddit.com/r/singularity/comments/1yjchlk/astra_63_created_these_amazing_demos_in_3_hours/",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/"
+      },
+      {
+        "title": "Cyberpunk multiplayer shooter",
+        "creator": "@Grummz",
+        "evidenceUrl": "https://x.com/Grummz/status/2132241246118871444",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Signal Nine",
+        "creator": "@kevin_t_ngo",
+        "evidenceUrl": "https://x.com/kevin_t_ngo/status/2132139799821820360",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Shuto: Neon Street Racer",
+        "creator": "@TokenGremlin",
+        "evidenceUrl": "https://x.com/TokenGremlin/status/2132062028676112460",
+        "model": "GPT-6.3 Astra",
+        "playUrl": "https://shuto-edenfall.tokengremlin.chatgpt.site/"
+      }
+    ]
+  },
+  {
+    "title": "The David Shutt — Unreal Engine model comparison",
+    "url": "https://www.youtube.com/watch?v=Ktkq8trCBVE",
+    "games": [
+      {
+        "title": "D-Day shooter",
+        "creator": "The David Shutt",
+        "model": "GPT-6.3 Astra",
+        "technologies": [
+          "Unreal Engine 5.9"
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ktkq8trCBVE&t=92s"
+      },
+      {
+        "title": "D-Day shooter",
+        "creator": "The David Shutt",
+        "model": "Claude Opus 5.6",
+        "technologies": [
+          "Unreal Engine 5.9"
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ktkq8trCBVE&t=195s"
+      },
+      {
+        "title": "3D platformer",
+        "creator": "The David Shutt",
+        "model": "GPT-6.3 Astra",
+        "technologies": [
+          "Unreal Engine 5.9"
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ktkq8trCBVE&t=367s"
+      },
+      {
+        "title": "3D platformer",
+        "creator": "The David Shutt",
+        "model": "Claude Opus 5.6",
+        "technologies": [
+          "Unreal Engine 5.9"
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ktkq8trCBVE&t=535s"
+      },
+      {
+        "title": "Castle defence RTS",
+        "creator": "The David Shutt",
+        "model": "GPT-6.3 Astra",
+        "technologies": [
+          "Unreal Engine 5.9"
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ktkq8trCBVE&t=860s"
+      },
+      {
+        "title": "Castle defence RTS",
+        "creator": "The David Shutt",
+        "model": "Claude Opus 5.6",
+        "technologies": [
+          "Unreal Engine 5.9"
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ktkq8trCBVE&t=1013s"
+      }
+    ]
+  }
+]

@@ -83,6 +83,8 @@ def normalize(game, origin="manual"):
         "genre": clean(game.get("genre"), 40) or "Other", "origin": origin,
         "addedAt": clean(game.get("addedAt"), 40) or "2026-12-31T00:00:00Z",
         "featured": bool(game.get("featured")),
+        "technologies": strings(game.get("technologies"), 40),
+        "detectedTechnologies": strings(game.get("detectedTechnologies"), 40),
     }
     prefix = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:65] or "game"
     suffix = hashlib.sha256(result["id"].encode()).hexdigest()[:10]
@@ -91,7 +93,7 @@ def normalize(game, origin="manual"):
         old_slug if isinstance(old_slug, str) and re.fullmatch(r"[a-z0-9-]{1,80}", old_slug)
         and old_slug.endswith("-" + suffix) else prefix + "-" + suffix
     )
-    for field in ("sourceUrl", "imageUrl", "imageSourceUrl", "repoUrl"):
+    for field in ("sourceUrl", "imageUrl", "imageSourceUrl", "repoUrl", "sourceDiscoveryUrl", "technologyEvidenceUrl"):
         value = https(game.get(field))
         if value:
             result[field] = value

@@ -5,6 +5,7 @@ import socket
 
 from common import normalize
 from enrich import Preview, public_url, repo_name, refresh_cache
+from technology import game_technologies
 from update import frontier_data, merge
 
 
@@ -26,6 +27,27 @@ class TestMetadata(unittest.TestCase):
         parser.feed('<meta name="twitter:image" content="/twitter.png"><meta property="og:image" content="/first.png"><meta property="og:image" content="/second.png">')
         self.assertEqual(parser.image, "/first.png")
         self.assertEqual(parser.twitter, "/twitter.png")
+
+    def test_game_page_discovery(self):
+        parser = Preview()
+        parser.feed("""<meta property="og:image" content="/share.webp"><script src="https://cdn.example/three.js"></script>
+        <script>const r = new THREE.WebGLRenderer(); canvas.getContext('webgl2');</script>
+        <a href="https://github.com/creator/game">View source code</a>
+        <a href="https://github.com/mrdoob/three.js">Library docs</a>""")
+        with patch("enrich.public_url", return_value=True):
+            result = parser.metadata("https://example.com/game", "https://example.com/game")
+        self.assertEqual(result["imageUrl"], "https://example.com/share.webp")
+        self.assertEqual(result["repoCandidate"], "https://github.com/creator/game")
+        self.assertTrue(result["sourceExplicit"])
+        self.assertIn("Three.js", result["detectedTechnologies"])
+        self.assertIn("WebGL", result["detectedTechnologies"])
+        self.assertIn("JavaScript", result["detectedTechnologies"])
+        self.assertIn("Three.js", game_technologies(self.game(engine="Three.js / WebGPU")))
+
+    def test_ambiguous_github_links_are_not_source_claims(self):
+        parser = Preview()
+        parser.feed('<a href="https://github.com/a/one">GitHub</a><a href="https://github.com/b/two">GitHub</a>')
+        self.assertNotIn("repoCandidate", parser.metadata("https://example.com/", "https://example.com/"))
 
     def test_public_url_rejects_private_dns_and_invalid_inputs(self):
         def records(*ips):
