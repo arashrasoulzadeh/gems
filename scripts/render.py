@@ -215,7 +215,7 @@ def repo_stats(game, lang="en"):
     return " · ".join(stats)
 
 
-def card(game, lang="en"):
+def card(game, lang="en", featured=False):
     image = preview(game, deferred=True, lang=lang)
     labels = "".join(tag(tr(model, lang), "model") for model in game.get("models") or ["Model unspecified"])
     tool = game.get("engine") or next(iter(game.get("tools") or []), "")
@@ -227,6 +227,8 @@ def card(game, lang="en"):
         stats = f'<span class="stats">{esc(metric)}</span>'
     description = localized_description(game, lang, card=True)
     description = f'<p class="desc">{esc(description)}</p>' if description else ""
+    video = next((url for url in (game.get("videoSources") or []) if https(url)), None) if featured else None
+    video_link = link(tr("Watch video", lang), video, "btn secondary featured-video") if video else ""
     creator = game.get("creator") or "Unknown creator"
     bookmark = (
         f'<button class="bookmark" type="button" data-game-id="{esc(game["id"])}" '
@@ -244,7 +246,7 @@ def card(game, lang="en"):
     <div class="tags">{labels}</div>
     <div class="meta">{link(hostname(game) + ' ↗', game['playUrl'], 'host')}{stats}</div>
     <div class="actions">{link(tr('▶ Play', lang), game['playUrl'], 'btn primary')}
-      {link(tr('⌘ Source', lang), game.get('sourceUrl'), 'btn secondary')}
+      {link(tr('⌘ Source', lang), game.get('sourceUrl'), 'btn secondary')}{video_link}
       <a href="{path(game)}" class="btn secondary details">{tx('Details', lang)}</a>
     </div>
   </div>

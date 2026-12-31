@@ -43,10 +43,10 @@ const imageObserver = 'IntersectionObserver' in window
       imageObserver.unobserve(entry.target);
       loadPreview(entry.target);
     }
-  }, {rootMargin: '160px 0px'})
+  }, {rootMargin: '500px 0px'})
   : null;
 
-function loadPreview(image) {
+export function loadPreview(image, priority = "auto") {
   if (!image.isConnected || !image.dataset.src) return;
   const cover = image.closest('.cover');
   const finish = success => {
@@ -55,6 +55,7 @@ function loadPreview(image) {
   };
   image.addEventListener('load', () => finish(true), {once:true});
   image.addEventListener('error', () => finish(false), {once:true});
+  image.fetchPriority = priority;
   image.src = image.dataset.src;
   delete image.dataset.src;
 }

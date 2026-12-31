@@ -2,7 +2,7 @@ import {
   DEFAULT_FILTERS, FILTER_KEYS, MODES, PAGE_SIZE, filterGames,
   indexGame, parseState, safeUrl, serializeState, validGame,
 } from './js/catalog.mjs';
-import {$, renderCards, updateBookmark, watchPreviews} from './js/view.mjs';
+import {$, renderCards, updateBookmark, watchPreviews, loadPreview} from './js/view.mjs';
 import {t, num} from './js/i18n.mjs';
 import {selectedValue, setSelectedValue, setLanguageQuery} from './js/controls.mjs';
 
@@ -124,7 +124,7 @@ function restoreState() {
   setMode(initialMode);
   try { setView(localStorage.getItem('gems.view') === 'list'); } catch {}
   updateSavedCount();
-  watchPreviews(document);
+  watchPreviews(grid);
   if (serializeState(getFilters(), mode)) void render();
 }
 
@@ -224,7 +224,8 @@ function initFeaturedSlideshow() {
     current = (index + slides.length) % slides.length;
     slides.forEach((slide, i) => { slide.hidden = i !== current; });
     controls.querySelector('.featured-position').textContent = (current + 1) + ' / ' + slides.length;
-    watchPreviews(slides[current]);
+    for (const image of slides[current].querySelectorAll("img[data-src]")) loadPreview(image, current === 0 ? "high" : "auto");
+    for (const image of slides[(current + 1) % slides.length].querySelectorAll("img[data-src]")) loadPreview(image, "low");
   }
   function schedule() {
     clearInterval(timer);
@@ -246,6 +247,29 @@ function initFeaturedSlideshow() {
   stage.querySelector('.featured-grid').classList.add('is-slideshow');
   controls.hidden = false;
   show(0);
+  const warm = () => {
+    if (navigator.connection?.saveData || /(^|-)2g$/.test(navigator.connection?.effectiveType || "")) return;
+    for (const image of stage.querySelectorAll("img[data-src]")) loadPreview(image, "low");
+  };
+  if ("requestIdleCallback" in window) requestIdleCallback(warm, {timeout:2500});
+  else setTimeout(warm, 1200);
   schedule();
 }
 initFeaturedSlideshow();
+
+// Video sources are external watch pages, not downloadable video files.
+// Warm the provider connection only when the visitor expresses intent.
+const warmedVideoOrigins = new Set();
+function warmVideo(event) {
+  const link = event.target.closest('a.featured-video');
+  if (!link || navigator.connection?.saveData) return;
+  const origin = new URL(link.href).origin;
+  if (warmedVideoOrigins.has(origin)) return;
+  warmedVideoOrigins.add(origin);
+  const hint = document.createElement('link');
+  hint.rel = 'preconnect';
+  hint.href = origin;
+  document.head.append(hint);
+}
+document.addEventListener('pointerover', warmVideo);
+document.addEventListener('focusin', warmVideo);

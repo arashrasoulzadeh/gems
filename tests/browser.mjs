@@ -44,6 +44,12 @@ try {
   assert.equal(await page.locator('#grid .card').count(), 12);
   assert.equal(catalogRequests.length, 0, 'initial HTML must not download the browser index');
   await waitForSelect2();
+  assert.equal(await page.locator('.featured-card').count(), 5);
+  assert.equal(await page.locator('.featured-card:visible').count(), 1);
+  await page.locator('[data-slide="next"]').click();
+  assert.equal(await page.locator('.featured-position').innerText(), '2 / 5');
+  await page.locator('[data-slide="prev"]').click();
+  await page.locator('#filters summary').click();
   assert.equal(await page.evaluate(() => Boolean(window.jQuery?.fn?.select2)), true);
   const expectedTotal = Number((await page.locator('#total').innerText()).replace(/,/g,''));
   assert.ok(expectedTotal >= 467);
@@ -163,7 +169,8 @@ try {
     await waitForSelect2();
     assert.equal(await page.locator('html').getAttribute('lang'), lang);
     assert.equal(await page.locator('html').getAttribute('dir'), dir);
-    assert.ok((await page.locator('h1').innerText()).includes(heading));
+    assert.equal(await page.locator('#featured-heading').count(), 1);
+    assert.equal(await page.locator('.featured-card:visible').count(), 1);
     assert.equal(await page.locator('#grid .card').count(), 12);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, lang + ' mobile horizontal overflow');
     if (dir === 'rtl') {
