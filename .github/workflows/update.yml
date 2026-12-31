@@ -30,6 +30,7 @@ jobs:
         run: |
           python3 -m unittest discover -s scripts -p 'test_*.py'
           node --check site/app.js
+          node --test tests/catalog.test.mjs
       - name: Discover and merge games
         env:
           GH_TOKEN: ${{ github.token }}
@@ -55,7 +56,7 @@ jobs:
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: dist
   deploy:
     needs: refresh
     runs-on: ubuntu-latest
@@ -69,3 +70,38 @@ jobs:
       - name: Deploy to Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  audit:
+    name: Live site browser tests & Lighthouse
+    needs: deploy
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install pinned test tools
+        run: npm install --no-save --package-lock=false lighthouse@13.9.1 playwright-core@1.51.1
+      - name: Browser integration tests
+        env:
+          GEMS_URL: https://meetarash.ir/gems/
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node tests/browser.mjs
+      - name: Audit live homepage (mobile and desktop)
+        run: |
+          mkdir -p reports
+          FLAGS="--headless=new --no-sandbox --disable-dev-shm-usage"
+          npx lighthouse https://meetarash.ir/gems/ --quiet --chrome-flags="$FLAGS" --output=json --output-path=reports/mobile.json --only-categories=performance,accessibility,best-practices,seo
+          npx lighthouse https://meetarash.ir/gems/ --quiet --chrome-flags="$FLAGS" --preset=desktop --output=json --output-path=reports/desktop.json --only-categories=performance,accessibility,best-practices,seo
+      - name: Report performance
+        run: python3 scripts/report_performance.py reports/mobile.json reports/desktop.json --minimum 95
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-live
+          path: reports/
+          if-no-files-found: ignore

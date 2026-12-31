@@ -1,40 +1,210 @@
-'use strict';
-const $=s=>document.querySelector(s), repo='https://github.com/arashrasoulzadeh/gems';
-const safeUrl=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}};
-const node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
-const external=(label,url,cls)=>{const a=node('a',cls,label),u=safeUrl(url);if(!u)return null;a.href=u;a.target='_blank';a.rel='noopener noreferrer';return a};
-const detail=(g,label,cls)=>{const a=node('a',cls,label);a.href='game/'+encodeURIComponent(g.slug)+'/';return a};
-const models=g=>Array.isArray(g.models)?g.models:[], tools=g=>[...(g.tools||[]),...(g.engine?[g.engine]:[])], host=g=>{try{return new URL(g.playUrl).hostname.replace(/^www\./,'')}catch{return ''}};
-const family=m=>/^Claude/i.test(m)?'Anthropic · Claude':/^GPT|^ChatGPT|^Codex/i.test(m)?'OpenAI · GPT':/^Gemini/i.test(m)?'Google · Gemini':/^DeepSeek/i.test(m)?'DeepSeek':m==='Model unspecified'?'Unspecified':'Other';
-const collection=g=>g.recognition==='Adamental Gaming video selection'?'Video picks':g.recognition==='Frontier Games selection'?'Frontier Games':g.recognition==='AgentPlugins curated selection'?'AgentPlugins':g.origin==='manual'?'Manual / curated':'GitHub discovery';
-const filters=['search','model','family','genre','engine','host','origin','license','preview','stars','forks','sort'];
-let all=[],mode='all',limit=24,saved=new Set(),list=false,loaded=false;
-try{saved=new Set(JSON.parse(localStorage.getItem('gems.saved')||'[]'));list=localStorage.getItem('gems.view')==='list'}catch{}
-const colors={Adventure:['#38522e','#b3e57b','✦'],Simulation:['#214b57','#8ce0e4','◈'],Action:['#663d37','#f4a98e','✹'],Strategy:['#41365d','#c9b0ff','♟'],RPG:['#523b69','#d3a8ff','◉'],Racing:['#684b2e','#ffbd6e','»'],Puzzle:['#365264','#9cd6ef','◇'],Arcade:['#64385f','#ff9cdb','✚'],Sports:['#545c28','#dce879','◎'],Other:['#35473f','#b8e5ca','◆']};
-function updateBookmark(btn,g){const active=saved.has(g.id);btn.classList.toggle('saved',active);btn.textContent=active?'♥':'♡';btn.setAttribute('aria-pressed',String(active));btn.setAttribute('aria-label',(active?'Remove from':'Add to')+' saved games: '+g.title)}
-function card(g){const a=node('article','card'),cover=node('div','cover');const [accent,ink,symbol]=colors[g.genre]||colors.Other;cover.style.setProperty('--cover',accent);cover.style.setProperty('--ink-cover',ink);cover.dataset.symbol=symbol;
- cover.append(node('span','cover-label','No preview'),node('span','genre',g.genre||'Other'));
- if(safeUrl(g.imageUrl)){const img=node('img');img.loading='lazy';img.decoding='async';img.alt=g.title+' preview';img.referrerPolicy='no-referrer';cover.classList.add('has-image');img.addEventListener('error',()=>{img.remove();cover.classList.remove('has-image')});img.src=safeUrl(g.imageUrl);cover.prepend(img)}
- const mark=node('button','bookmark');mark.type='button';updateBookmark(mark,g);mark.addEventListener('click',()=>{saved.has(g.id)?saved.delete(g.id):saved.add(g.id);try{localStorage.setItem('gems.saved',JSON.stringify([...saved]))}catch{}if(mode==='saved')render();else updateBookmark(mark,g);savedNav()});cover.append(mark);a.append(cover);
- const body=node('div','card-body'),title=node('h3','card-title');title.append(detail(g,g.title));const creator=node('div','creator',g.creator||'Unknown creator');body.append(title,creator);
- if(g.description&&!g.description.startsWith('Playable game with AI')&&!g.description.startsWith('Playable project credited')&&!g.description.startsWith('Playable '))body.append(node('p','desc',g.description));
- const tags=node('div','tags');for(const m of models(g).length?models(g):['Model unspecified'])tags.append(node('span','tag model',m));if(g.engine)tags.append(node('span','tag',g.engine));else if(g.tools?.[0])tags.append(node('span','tag',g.tools[0]));body.append(tags);
- const meta=node('div','meta');const website=external(host(g)+' ↗',g.playUrl,'host');if(website)meta.append(website);
- const stats=[];if(Number.isInteger(g.stars))stats.push('★ '+g.stars.toLocaleString());if(Number.isInteger(g.forks))stats.push('⑂ '+g.forks.toLocaleString());if(stats.length){const metric=external(stats.join(' · '),g.repoUrl||g.sourceUrl,'stats')||node('span','stats',stats.join(' · '));metric.title='Repository stars and forks (not game ratings)';meta.append(metric)}
- body.append(meta);const actions=node('div','actions'),play=external('▶ Play',g.playUrl,'btn primary');if(play)actions.append(play);const source=external('⌘ Source',g.sourceUrl,'btn secondary');if(source)actions.append(source);actions.append(detail(g,'Details','btn secondary details'));body.append(actions);a.append(body);return a}
-function savedNav(){$('#nav-saved').textContent='♡ Saved'+(saved.size?' ('+saved.size+')':'')}
-function options(id,items){const select=$('#'+id),counts=new Map();for(const value of items.filter(Boolean))counts.set(value,(counts.get(value)||0)+1);for(const [value,count] of [...counts].sort((a,b)=>a[0].localeCompare(b[0]))){const o=node('option',null,value+' ('+count+')');o.value=value;select.append(o)}}
-function setMode(value){mode=['all','source','featured','video','saved'].includes(value)?value:'all';document.querySelectorAll('[data-filter]').forEach(el=>{const active=el.dataset.filter===mode;el.classList.toggle('active',active);el.setAttribute('aria-pressed',String(active))})}
-function setView(value){list=value;$('#grid').classList.toggle('list',list);$('#view').textContent=list?'☰ List':'▦ Grid';$('#view').setAttribute('aria-pressed',String(list));try{localStorage.setItem('gems.view',list?'list':'grid')}catch{}}
-function syncUrl(){const p=new URLSearchParams();for(const k of filters){const v=$('#'+k).value;if(v&&!(k==='sort'&&v==='featured'))p.set(k,v)}if(mode!=='all'&&mode!=='saved')p.set('collection',mode);try{history.replaceState(null,'',location.pathname+(p.size?'?'+p.toString():'')+location.hash)}catch{}}
-function restore(){const p=new URLSearchParams(location.search);for(const k of filters){const v=p.get(k);if(v!==null)$('#'+k).value=v}if(!$('#sort').value)$('#sort').value='featured';setMode(p.get('collection')||'all');setView(list)}
-function render(){if(!loaded)return;const f=Object.fromEntries(filters.map(k=>[k,$('#'+k).value])),q=f.search.trim().toLowerCase().split(/\s+/).filter(Boolean);
- let games=all.filter(g=>{const text=[g.title,g.creator,g.description,g.genre,g.subgenre,host(g),g.language,...models(g),...tools(g)].join(' ').toLowerCase();return q.every(word=>text.includes(word))&&(!f.model||models(g).includes(f.model))&&(!f.family||models(g).some(m=>family(m)===f.family))&&(!f.genre||g.genre===f.genre)&&(!f.engine||tools(g).includes(f.engine))&&(!f.host||host(g)===f.host)&&(!f.origin||collection(g)===f.origin)&&(!f.license||g.license===f.license)&&(!f.preview||(f.preview==='yes')===!!safeUrl(g.imageUrl))&&(!f.stars||Number.isInteger(g.stars)&&g.stars>=Number(f.stars))&&(!f.forks||Number.isInteger(g.forks)&&g.forks>=Number(f.forks))&&(mode==='all'||mode==='source'&&safeUrl(g.sourceUrl)||mode==='featured'&&g.featured||mode==='video'&&g.recognition==='Adamental Gaming video selection'||mode==='saved'&&saved.has(g.id))});
- const title=(a,b)=>a.title.localeCompare(b.title),date=(a,b)=>(b.addedAt||'').localeCompare(a.addedAt||''),stars=(a,b)=>(b.stars??-1)-(a.stars??-1),forks=(a,b)=>(b.forks??-1)-(a.forks??-1),updated=(a,b)=>(b.githubUpdatedAt||'').localeCompare(a.githubUpdatedAt||'');
- games.sort(f.sort==='name'?title:f.sort==='newest'?(a,b)=>date(a,b)||title(a,b):f.sort==='stars'?(a,b)=>stars(a,b)||title(a,b):f.sort==='forks'?(a,b)=>forks(a,b)||title(a,b):f.sort==='updated'?(a,b)=>updated(a,b)||title(a,b):(a,b)=>Number(!!b.featured)-Number(!!a.featured)||Number(!!b.imageUrl)-Number(!!a.imageUrl)||stars(a,b)||date(a,b)||title(a,b));
- $('#count').textContent=games.length.toLocaleString()+' of '+all.length.toLocaleString()+' games';const grid=$('#grid');grid.replaceChildren();if(!games.length)grid.append(node('p','empty',mode==='saved'?'No matching saved games. Tap a heart to save a game.':'No matching games. Try clearing filters.'));else games.slice(0,limit).forEach(g=>grid.append(card(g)));$('#more').hidden=games.length<=limit;$('#more').textContent='Load more games ('+Math.max(0,games.length-limit)+' remaining)';const n=filters.filter(k=>k!=='sort'&&k!=='search'&&f[k]).length;$('#filter-count').textContent=n?n+' active':'';syncUrl()}
-for(const id of filters)$('#'+id).addEventListener(id==='search'?'input':'change',()=>{limit=24;render()});
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{setMode(b.dataset.filter);limit=24;render()}));$('#nav-saved').addEventListener('click',()=>{setMode('saved');limit=24;render();$('#games').scrollIntoView({behavior:'smooth'})});$('#more').addEventListener('click',()=>{limit+=24;render()});$('#view').addEventListener('click',()=>setView(!list));$('#reset').addEventListener('click',()=>{for(const k of filters)$('#'+k).value=k==='sort'?'featured':'';setMode('all');limit=24;render()});$('#share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('#feedback').textContent='Link copied.'}catch{$('#feedback').textContent='Copy the URL from your address bar.'}});
-const dlg=$('#dialog');document.querySelectorAll('[data-submit]').forEach(b=>b.addEventListener('click',()=>dlg.showModal()));$('.close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-$('#submission').addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));data.models=data.models.split(',').map(s=>s.trim()).filter(Boolean);for(const field of ['playUrl','evidenceUrl','sourceUrl','imageUrl']){if(data[field]&&!safeUrl(data[field])){$('#form-error').textContent='Please use valid HTTPS links.';return}}if(!data.models.length){$('#form-error').textContent='Enter at least one credited model.';return}$('#form-error').textContent='';const body='GEMS game submission — creator disclosure required.\n\n```json\n'+JSON.stringify(data,null,2)+'\n```';window.open(repo+'/issues/new?'+new URLSearchParams({title:'[Game] '+data.title,body}),'_blank','noopener,noreferrer');dlg.close()});
-(async()=>{try{const response=await fetch('data/games.json',{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();all=data.games.filter(g=>safeUrl(g.playUrl)&&safeUrl(g.evidenceUrl)&&g.slug);$('#total').textContent=all.length.toLocaleString();$('#sourceCount').textContent=all.filter(g=>safeUrl(g.sourceUrl)).length;$('#modelCount').textContent=new Set(all.flatMap(models)).size;$('#imageCount').textContent=all.filter(g=>safeUrl(g.imageUrl)).length;$('#updated').textContent=data.updatedAt?new Date(data.updatedAt).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}):'Not run yet';if(data.discoveryStatus==='partial')$('#updated').title='Some sources could not be refreshed; previous entries were preserved.';options('model',all.flatMap(models));options('family',all.flatMap(g=>[...new Set(models(g).map(family))]));options('genre',all.map(g=>g.genre||'Other'));options('engine',all.flatMap(tools));options('host',all.map(host));options('origin',all.map(collection));options('license',all.map(g=>g.license));savedNav();restore();loaded=true;render()}catch(e){$('#feedback').textContent='Live filters unavailable; static game links are still accessible.';console.error(e)}})();
+import {
+  DEFAULT_FILTERS, FILTER_KEYS, MODES, PAGE_SIZE, filterGames,
+  indexGame, parseState, safeUrl, serializeState, validGame,
+} from './js/catalog.mjs';
+import {$, renderCards, updateBookmark, watchPreviews} from './js/view.mjs';
+
+const REPO = 'https://github.com/arashrasoulzadeh/gems';
+const grid = $('#grid');
+const feedback = $('#feedback');
+const saved = readSavedGames();
+let mode = 'all';
+let limit = PAGE_SIZE;
+let catalogPromise;
+let requestVersion = 0;
+let searchTimer;
+
+function readSavedGames() {
+  try {
+    const items = JSON.parse(localStorage.getItem('gems.saved') || '[]');
+    return new Set(Array.isArray(items) ? items.filter(id => typeof id === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function getFilters() {
+  return Object.fromEntries(FILTER_KEYS.map(key => [key, $('#' + key).value]));
+}
+
+function setMode(value) {
+  mode = MODES.includes(value) ? value : 'all';
+  for (const button of document.querySelectorAll('[data-filter]')) {
+    const active = button.dataset.filter === mode;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  }
+}
+
+function setView(list) {
+  grid.classList.toggle('list', list);
+  $('#view').textContent = list ? '☰ List' : '▦ Grid';
+  $('#view').setAttribute('aria-pressed', String(list));
+  try { localStorage.setItem('gems.view', list ? 'list' : 'grid'); } catch {}
+}
+
+function updateSavedCount() {
+  $('#nav-saved').textContent = '♡ Saved' + (saved.size ? ' (' + saved.size + ')' : '');
+  for (const button of grid.querySelectorAll('[data-game-id]')) updateBookmark(button, saved);
+}
+
+// The static homepage is already fully useful. Fetch the compact, content-hashed
+// browsing index only when a visitor actually needs the full collection.
+function getCatalog() {
+  if (!catalogPromise) {
+    const url = document.documentElement.dataset.catalog;
+    catalogPromise = fetch(url, {cache:'force-cache'})
+      .then(response => {
+        if (!response.ok) throw new Error('Catalog HTTP ' + response.status);
+        return response.json();
+      })
+      .then(data => {
+        if (!Array.isArray(data.games)) throw new Error('Invalid browsing index');
+        return data.games.filter(validGame).map(indexGame);
+      })
+      .catch(error => {
+        catalogPromise = undefined; // allow recovery on the next interaction
+        throw error;
+      });
+  }
+  return catalogPromise;
+}
+
+function syncUrl(filters) {
+  const query = serializeState(filters, mode);
+  history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+}
+
+async function render() {
+  const version = ++requestVersion;
+  grid.setAttribute('aria-busy', 'true');
+  try {
+    const catalog = await getCatalog();
+    if (version !== requestVersion) return;
+    const filters = getFilters();
+    const results = filterGames(catalog, filters, mode, saved);
+    $('#count').textContent = results.length.toLocaleString() + ' of ' +
+      catalog.length.toLocaleString() + ' games';
+    renderCards(grid, results, saved, mode, limit);
+    const remaining = Math.max(0, results.length - limit);
+    $('#more').hidden = remaining === 0;
+    $('#more').textContent = 'Load more games (' + remaining.toLocaleString() + ' remaining)';
+    const active = FILTER_KEYS.filter(key =>
+      key !== 'sort' && key !== 'search' && filters[key]).length;
+    $('#filter-count').textContent = active ? active + ' active' : '';
+    syncUrl(filters);
+    feedback.textContent = '';
+  } catch (error) {
+    if (version === requestVersion) {
+      feedback.textContent = 'Could not load the full catalog. Try again or browse the complete directory.';
+      console.error(error);
+    }
+  } finally {
+    if (version === requestVersion) grid.removeAttribute('aria-busy');
+  }
+}
+
+function resetFilters() {
+  for (const key of FILTER_KEYS) $('#' + key).value = DEFAULT_FILTERS[key];
+  setMode('all');
+  limit = PAGE_SIZE;
+  void render();
+}
+
+function restoreState() {
+  const {filters, mode: initialMode} = parseState(location.search);
+  for (const key of FILTER_KEYS) {
+    const control = $('#' + key);
+    if (control.tagName === 'SELECT') {
+      control.value = [...control.options].some(option => option.value === filters[key])
+        ? filters[key] : DEFAULT_FILTERS[key];
+    } else control.value = filters[key];
+  }
+  setMode(initialMode);
+  try { setView(localStorage.getItem('gems.view') === 'list'); } catch {}
+  updateSavedCount();
+  watchPreviews(grid);
+  if (serializeState(getFilters(), mode)) void render();
+}
+
+function bindFilters() {
+  for (const key of FILTER_KEYS) {
+    $('#' + key).addEventListener(key === 'search' ? 'input' : 'change', () => {
+      limit = PAGE_SIZE;
+      if (key === 'search') {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(render, 100);
+      } else void render();
+    });
+  }
+  for (const button of document.querySelectorAll('[data-filter]')) {
+    button.addEventListener('click', () => {
+      setMode(button.dataset.filter);
+      limit = PAGE_SIZE;
+      void render();
+    });
+  }
+  $('#nav-saved').addEventListener('click', () => {
+    setMode('saved');
+    limit = PAGE_SIZE;
+    void render();
+    $('#games').scrollIntoView({behavior: 'smooth'});
+  });
+  $('#more').addEventListener('click', () => { limit += PAGE_SIZE; void render(); });
+  $('#view').addEventListener('click', () => setView(!grid.classList.contains('list')));
+  $('#reset').addEventListener('click', resetFilters);
+  $('#share').addEventListener('click', async () => {
+    syncUrl(getFilters());
+    try {
+      await navigator.clipboard.writeText(location.href);
+      feedback.textContent = 'Link copied.';
+    } catch {
+      feedback.textContent = 'Copy the URL from your address bar.';
+    }
+  });
+  // Event delegation hydrates the server-rendered cards and every later card.
+  grid.addEventListener('click', event => {
+    const button = event.target.closest('button[data-game-id]');
+    if (!button) return;
+    const id = button.dataset.gameId;
+    if (saved.has(id)) saved.delete(id);
+    else saved.add(id);
+    try { localStorage.setItem('gems.saved', JSON.stringify([...saved])); } catch {}
+    updateSavedCount();
+    if (mode === 'saved') void render();
+  });
+}
+
+function bindSubmission() {
+  const dialog = $('#dialog');
+  for (const button of document.querySelectorAll('[data-submit]')) {
+    button.addEventListener('click', () => dialog.showModal());
+  }
+  $('.close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  $('#submission').addEventListener('submit', event => {
+    event.preventDefault();
+    const data = Object.fromEntries(new FormData(event.target));
+    data.models = data.models.split(',').map(model => model.trim()).filter(Boolean);
+    for (const field of ['playUrl', 'evidenceUrl', 'sourceUrl', 'imageUrl']) {
+      if (data[field] && !safeUrl(data[field])) {
+        $('#form-error').textContent = 'Please use valid HTTPS links.';
+        return;
+      }
+    }
+    if (!data.models.length) {
+      $('#form-error').textContent = 'Enter at least one credited model.';
+      return;
+    }
+    $('#form-error').textContent = '';
+    const body = 'GEMS game submission — creator disclosure required.\n\n```json\n' +
+      JSON.stringify(data, null, 2) + '\n```';
+    const params = new URLSearchParams({title: '[Game] ' + data.title, body});
+    window.open(REPO + '/issues/new?' + params, '_blank', 'noopener,noreferrer');
+    dialog.close();
+  });
+}
+
+bindFilters();
+bindSubmission();
+restoreState();
