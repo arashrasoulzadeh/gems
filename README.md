@@ -9,7 +9,52 @@ A static, evidence-first catalog of games built with AI, hosted at **https://mee
 3. Enable Actions if required, then run **Refresh & deploy GEMS** using **Run workflow**. The scheduled workflow also runs four times per day (00:17, 06:17, 12:17, 18:17 UTC). GitHub may delay scheduled runs.
 4. Create an issue label named `approved` to moderate community submissions.
 
-No API key, backend or npm dependencies are needed. The GitHub Actions-provided token is used only on the runner.
+No API key, backend or npm dependencies are needed for the catalog itself. Eye analytics is optional. The GitHub Actions-provided token is used only on the runner.
+
+
+
+## Optional Eye analytics
+
+GEMS supports [Eye](https://github.com/arashrasoulzadeh/eye) analytics through `site/analytics.js`.
+The bridge automatically loads Eye's versioned CDN SDK **only when** a
+`window.GEMS_EYE_CONFIG` object is provided before `analytics.js` runs.
+Without that configuration there are no Eye network requests, and the catalog
+continues to work normally.
+
+The following config is **illustrative only**; replace these placeholders
+during deployment using a dedicated, rate-limited public ingestion key.
+Do **not** put a private/admin key, an owner-issued secret, or credentials from
+a chat into GitHub commits, static assets, or the public Pages bundle.
+
+```html
+<script>
+  window.GEMS_EYE_CONFIG = {
+    endpoint: 'https://your-eye-collector.example.com',
+    tenant: 'YOUR_TENANT_ID',
+    publicKey: 'DEDICATED_PUBLIC_BROWSER_INGESTION_KEY'
+  };
+</script>
+```
+
+The endpoint must be the **final HTTPS collector URL** (no redirects), be
+reachable from visitors' browsers, and allow the GEMS origin in Eye's CORS
+configuration. The Eye SDK CDN is loaded from
+`https://cdn.jsdelivr.net/gh/arashrasoulzadeh/eye@cdn/eye.min.js`.
+You should review and pin a specific SDK version when deploying production
+tracking. Since GitHub Pages is static, any browser ingestion credential is
+visible to visitors; deploy a limited, rotatable key or use a server-side
+collector relay if secrecy is required.
+
+The integration records page views, exits, scroll milestones, outbound link
+clicks, JavaScript error categories, and catalog interactions
+(`gems_filter_selected`, `gems_view_toggled`, `gems_load_more`,
+`gems_share_link`, `gems_bookmark_toggled`, `gems_submission_opened`,
+`gems_submission_started`, `gems_search_used`, `gems_game_action`).
+It does not transmit search terms, submission fields, personal identifiers,
+or game URLs as custom event data. Eye automatically creates session/device
+metadata; review its privacy settings and your notice/consent obligations
+before enabling it. The key supplied during implementation was deliberately
+**not** committed. Rotate it if it was intended to remain confidential.
 
 ## Data and discovery
 
@@ -65,7 +110,7 @@ Scheduled and manually dispatched Actions run discovery; pushes and approved sub
 - `site/js/catalog.mjs`: pure filtering, ranking and URL state.
 - `site/js/view.mjs` / `site/app.js`: accessible card rendering and UI orchestration.
 
-The homepage ships twelve server-rendered cards, a text-first directory links every game, and the compact, content-hashed browsing index is fetched only on interaction. Preview URLs are assigned by one intersection observer near the viewport; the full JSON and no-JavaScript directory remain available. No external font, analytics script, or frontend framework is required. CSS and ES modules use content hashes.
+The homepage ships twelve server-rendered cards, a text-first directory links every game, and the compact, content-hashed browsing index is fetched only on interaction. Preview URLs are assigned by one intersection observer near the viewport; the full JSON and no-JavaScript directory remain available. No external font or frontend framework is required; the optional Eye analytics bridge loads its SDK only after configuration. CSS and ES modules use content hashes.
 
 ### Verification
 
