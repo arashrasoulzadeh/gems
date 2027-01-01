@@ -1,18 +1,12 @@
-/**
- * Eye analytics bridge for static GitHub Pages.
- *
- * The tenant API key is an ingestion credential: never embed a privately
- * supplied key in public HTML, JS, or a repository commit. At deployment,
- * configure an HTTPS Eye collector endpoint and a dedicated, restricted
- * PUBLIC ingestion key through a trusted deployment process. A static site
- * has no secret store: any browser-side key is visible to visitors.
- *
- * Set window.GEMS_EYE_CONFIG before this module loads, e.g. in a generated
- * deployment-only script (not committed with a private credential):
- * { endpoint: 'https://eye-api.example.com', tenant: 'TENANT_ID',
- *   publicKey: 'BROWSER_INGESTION_KEY' }
- */
-const config = window.GEMS_EYE_CONFIG;
+/** Eye browser analytics: this restricted ingestion key is intentionally public. */
+const productionConfig = {
+  endpoint: 'https://eye-api.meetarash.ir',
+  tenant: '1a55617bed6adefa6a042d8fdda5bb6a',
+  publicKey: 'ed046c715a904dd191c49fa5e28bc724',
+};
+const isProduction = location.origin === 'https://meetarash.ir' &&
+  (location.pathname === '/gems' || location.pathname.startsWith('/gems/'));
+const config = window.GEMS_EYE_CONFIG ?? (isProduction ? productionConfig : null);
 const isHttps = value => {
   try {
     const url = new URL(value);
