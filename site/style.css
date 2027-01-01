@@ -1501,3 +1501,8 @@ dialog {max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:aut
   .filterbar > .select2-container {width:100%!important}
   .grid:not(.list) .card {content-visibility:visible}
 }
+
+/* Build provenance stays readable without competing with navigation. */
+.footer .build-revision {color:var(--muted);white-space:nowrap}
+.footer .build-revision code {font:inherit;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.footer .build-revision:hover {color:var(--text)}

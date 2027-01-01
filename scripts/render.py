@@ -276,9 +276,10 @@ def page_shell(title, description, canonical, stylesheet, body, *,
   {body}
   <footer class="footer"><div class="wrap footer-inner">
     <a class="brand" href="{home}"><span class="brand-gem" aria-hidden="true">◆</span> GEMS<span class="brand-dot">.</span></a>
-    <div class="footer-links"><a href="https://meetarash.ir/">{tx('By Arash Rasoulzadeh', lang)}</a><a href="{esc(SPONSOR)}" lang="fa">تخفیف‌بازار ↗</a></div>
+    <div class="footer-links"><a href="https://meetarash.ir/">{tx('By Arash Rasoulzadeh', lang)}</a><!-- REVISION --><a href="{esc(SPONSOR)}" lang="fa">تخفیف‌بازار ↗</a></div>
   </div></footer>
   {f'<script type="module" src="{asset_prefix}{controls}"></script>' if controls else ""}
+  <script src="{asset_prefix}analytics.js" defer></script>
 </body>
 </html>"""
 
