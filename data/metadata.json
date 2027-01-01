@@ -1922,6 +1922,30 @@
         "githubUpdatedAt": "2026-12-29T19:19:40Z",
         "statsUpdatedAt": "2026-12-31T10:38:44Z"
       }
+    },
+    "agorokh/scenariocraft": {
+      "checkedAt": "2027-01-01T11:14:03Z",
+      "value": {
+        "repoUrl": "https://github.com/agorokh/scenariocraft",
+        "stars": 3,
+        "forks": 0,
+        "language": "Java",
+        "license": "MIT",
+        "githubUpdatedAt": "2026-07-24T07:31:33Z",
+        "statsUpdatedAt": "2027-01-01T11:14:03Z"
+      }
+    },
+    "ravonus/crucible.exe": {
+      "checkedAt": "2027-01-01T11:14:03Z",
+      "value": {
+        "repoUrl": "https://github.com/Ravonus/crucible.exe",
+        "stars": 2,
+        "forks": 0,
+        "language": "C",
+        "license": "MIT",
+        "githubUpdatedAt": "2026-10-06T04:43:08Z",
+        "statsUpdatedAt": "2027-01-01T11:14:03Z"
+      }
     }
   },
   "previews": {
@@ -7028,6 +7052,24 @@
           "JavaScript"
         ],
         "technologyEvidenceUrl": "https://mir176-dragon-warrior.geekcatxx.chatgpt.site/"
+      }
+    },
+    "https://agorokh.github.io/scenariocraft/": {
+      "checkedAt": "2027-01-01T11:14:02Z",
+      "value": {}
+    },
+    "https://crucible.onkeel.io": {
+      "checkedAt": "2027-01-01T11:14:02Z",
+      "value": {
+        "imageUrl": "https://crucible.onkeel.io/opengraph-image.png?d54f7f15e98f12eb",
+        "imageSourceUrl": "https://crucible.onkeel.io",
+        "imageCredit": "Game site link preview",
+        "detectedTechnologies": [
+          "JavaScript"
+        ],
+        "technologyEvidenceUrl": "https://crucible.onkeel.io",
+        "repoCandidate": "https://github.com/Ravonus/crucible.exe",
+        "sourceExplicit": true
       }
     }
   }
