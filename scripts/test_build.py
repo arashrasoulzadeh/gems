@@ -6,6 +6,7 @@ import re
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 from xml.etree import ElementTree
 
 from build import (
@@ -66,7 +67,9 @@ class TestBuild(unittest.TestCase):
             source, output = parent / "source", parent / "dist"
             shutil.copytree(ROOT / "site", source)
             (source / "data/games.json").write_text(json.dumps({"games": games}))
-            metrics = build(source, output)
+            revision = "0123456789abcdef0123456789abcdef01234567"
+            with patch("build.source_revision", return_value=revision):
+                metrics = build(source, output)
             self.assertEqual(metrics["initial_cards"], PAGE_SIZE)
             self.assertLess(metrics["home_bytes"], HOME_HTML_BUDGET)
             self.assertLess(metrics["home_gzip_bytes"], HOME_GZIP_BUDGET)
@@ -78,10 +81,20 @@ class TestBuild(unittest.TestCase):
             self.assertNotIn("<!-- CARDS -->", index)
             self.assertIn("utm_source=gems", index)
             self.assertIn('type="module"', index)
-            self.assertRegex(index, r'analytics\\.[a-f0-9]{12}\\.js')
+            self.assertRegex(index, r'analytics\.[a-f0-9]{12}\.js')
             analytics_assets = list(output.glob("analytics.*.js"))
             self.assertEqual(len(analytics_assets), 1)
-            self.assertNotIn("ed046c715a904dd191c49fa5e28bc724", analytics_assets[0].read_text())
+            self.assertIn("https://eye-api.meetarash.ir", analytics_assets[0].read_text())
+            self.assertIn("1a55617bed6adefa6a042d8fdda5bb6a", analytics_assets[0].read_text())
+            self.assertIn("ed046c715a904dd191c49fa5e28bc724", analytics_assets[0].read_text())
+            for page in output.rglob("index.html"):
+                html = page.read_text()
+                self.assertIn(f"/commit/{revision}", html, str(page))
+                self.assertIn("<code>01234567</code>", html, str(page))
+                self.assertNotIn("<!-- REVISION -->", html, str(page))
+                script = re.search(r'src="([^"]*analytics\.[a-f0-9]{12}\.js)"', html)
+                self.assertIsNotNone(script, str(page))
+                self.assertEqual((page.parent / script.group(1)).resolve(), analytics_assets[0].resolve())
             self.assertIn('<select id="technology" multiple', index)
             self.assertIn('<select id="company" multiple', index)
             self.assertIn('<select id="language-select"', index)
