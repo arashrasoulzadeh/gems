@@ -50,13 +50,14 @@ def build_assets(root):
     app_source = app_source.replace("./js/i18n.mjs", "./js/" + i18n)
     app_source = app_source.replace("./js/controls.mjs", "./js/" + controls)
     app = fingerprint(root, "app.js", app_source.encode())
+    analytics = fingerprint(root, "analytics.js", (root / "analytics.js").read_bytes())
     css_source = (vendor_dir / "select2.min.css").read_text() + "\n" + (root / "style.css").read_text()
     # Source is formatted; remove only indentation and line breaks in the artifact.
     css = fingerprint(root, "style.css", "".join(line.strip() for line in css_source.splitlines()).encode())
     # Production only needs immutable, versioned assets.
-    for original in (root / "app.js", root / "style.css", js_dir / "catalog.mjs", js_dir / "view.mjs", js_dir / "i18n.mjs", js_dir / "controls.mjs", vendor_dir / "jquery.slim.min.js", vendor_dir / "select2.min.js", vendor_dir / "select2.min.css"):
+    for original in (root / "app.js", root / "analytics.js", root / "style.css", js_dir / "catalog.mjs", js_dir / "view.mjs", js_dir / "i18n.mjs", js_dir / "controls.mjs", vendor_dir / "jquery.slim.min.js", vendor_dir / "select2.min.js", vendor_dir / "select2.min.css"):
         original.unlink()
-    return app, css, "js/" + controls
+    return app, css, "js/" + controls, analytics
 
 
 def recommend_key(game):
@@ -113,7 +114,7 @@ def browse_index(root, games, lang="en"):
     return "data/" + name, size
 
 
-def build_home(root, template, data, games, app, css, browse, lang="en", optimized=None):
+def build_home(root, template, data, games, app, css, browse, analytics, lang="en", optimized=None):
     first = games[:PAGE_SIZE]
     featured = select_featured(games)
     optimized = optimized or {}
@@ -154,7 +155,7 @@ def build_home(root, template, data, games, app, css, browse, lang="en", optimiz
         text = text.replace('href="' + resource + '"', 'href="' + prefix + resource + '"')
     for key, value in values.items():
         text = text.replace("<!-- " + key + " -->", value)
-    text = text.replace('"app.js"', '"' + prefix + app + '"').replace('"style.css"', '"' + prefix + css + '"')
+    text = text.replace('"app.js"', '"' + prefix + app + '"').replace('"style.css"', '"' + prefix + css + '"').replace('"analytics.js"', '"' + prefix + analytics + '"')
     content = text.encode()
     compressed = len(gzip.compress(content))
     if len(content) > HOME_HTML_BUDGET or compressed > HOME_GZIP_BUDGET:
@@ -288,7 +289,7 @@ def build(source, output, optimize_media=False):
     template = (output / "index.html").read_text()
     video_file = output / "data/video-picks.json"
     groups = json.loads(video_file.read_text()) if video_file.exists() else []
-    app, css, controls = build_assets(output)
+    app, css, controls, analytics = build_assets(output)
     optimized = optimize_featured(output, games) if optimize_media else {}
     locale_sizes = {}
     for lang in LANGUAGES:
@@ -310,7 +311,7 @@ def build(source, output, optimize_media=False):
         directory = language_root / "all"
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.html").write_text(directory_page(games, css, lang, controls), encoding="utf-8")
-        raw, zipped = build_home(output, template, data, games, app, css, browse, lang, optimized)
+        raw, zipped = build_home(output, template, data, games, app, css, browse, analytics, lang, optimized)
         locale_sizes[lang] = {"html": raw, "gzip": zipped, "browse_gzip": browse_size}
     # Localization source files are not needed at runtime.
     for filename in ("locales.json", "descriptions.json"):
