@@ -53,7 +53,7 @@ function delegatedEvents(event) {
     });
   }
 }
-if (ready) {
+if (ready && !navigator.globalPrivacyControl && navigator.doNotTrack !== '1') {
   const script = document.createElement('script');
   script.src = 'https://cdn.jsdelivr.net/gh/arashrasoulzadeh/eye@cdn/eye.min.js';
   script.async = true;
