@@ -23,22 +23,29 @@ or private key here. Local builds do not send analytics by default.
 
 To test another collector, set `window.GEMS_EYE_CONFIG` before the analytics
 script loads, with `endpoint`, `tenant`, and `publicKey` fields. The endpoint
-must accept the site's origin in its CORS configuration. The SDK is loaded
-from `https://cdn.jsdelivr.net/gh/arashrasoulzadeh/eye@cdn/eye.min.js`.
+must accept the site's origin in its CORS configuration. The browser sends
+requests directly to Eye's documented `/sessions`, `/ingest` and (for
+ambiguous admissions) `/ingest/receipts` endpoints; no CDN dependency is
+required. The existing SDK session storage key is reused across navigation.
+Visible, connected pages send a heartbeat every minute to update Eye's
+last-seen timestamp. Small keepalive requests and a local outbox preserve
+pending event IDs across reloads and retry unsuccessful deliveries with
+backoff. The outbox holds up to 200 events for at most 24 hours; without
+browser storage it is memory-only. Receipt lookup requires a compatible Eye
+API deployment and does not guarantee eventual materialization.
 
 Each generated HTML footer displays the first eight characters of the
 source Git commit, linked to the full revision on GitHub. The build obtains
 the SHA from the checked-out Git HEAD, falling back to `GITHUB_SHA` when Git
 is unavailable; it omits the link if no valid revision is available.
 
-The integration records page views, exits, scroll milestones, outbound link
+The integration records heartbeats, page views, exits, scroll milestones, outbound link
 clicks, JavaScript error categories, and catalog interactions
 (`gems_filter_selected`, `gems_view_toggled`, `gems_load_more`,
 `gems_share_link`, `gems_bookmark_toggled`, `gems_submission_opened`,
 `gems_submission_started`, `gems_search_used`, `gems_game_action`).
 It does not transmit search terms, submission fields, personal identifiers,
-or game URLs as custom event data. Eye automatically creates session/device
-metadata; review its privacy settings and your notice/consent obligations
+or game URLs as custom event data. Eye creates session metadata (with language and viewport dimensions); review its privacy settings and your notice/consent obligations
 as part of your production deployment. Visitors using Global Privacy Control or Do Not Track are excluded.
 
 ## Data and discovery
@@ -60,7 +67,7 @@ python3 scripts/build.py
 python3 -m http.server 8000 --directory dist
 ```
 
-Open http://localhost:8000. To test: `python3 -m unittest discover -s scripts -p 'test_*.py'` and `node --test tests/catalog.test.mjs`.
+Open http://localhost:8000. To test: `python3 -m unittest discover -s scripts -p 'test_*.py'` and `node --test tests/catalog.test.mjs scripts/test_analytics.cjs`.
 
 ## Languages
 
@@ -95,13 +102,13 @@ Scheduled and manually dispatched Actions run discovery; pushes and approved sub
 - `site/js/catalog.mjs`: pure filtering, ranking and URL state.
 - `site/js/view.mjs` / `site/app.js`: accessible card rendering and UI orchestration.
 
-The homepage ships twelve server-rendered cards, a text-first directory links every game, and the compact, content-hashed browsing index is fetched only on interaction. Preview URLs are assigned by one intersection observer near the viewport; the full JSON and no-JavaScript directory remain available. No external font or frontend framework is required; the Eye analytics bridge loads its SDK only on production or with an explicit override. CSS and ES modules use content hashes.
+The homepage ships twelve server-rendered cards, a text-first directory links every game, and the compact, content-hashed browsing index is fetched only on interaction. Preview URLs are assigned by one intersection observer near the viewport; the full JSON and no-JavaScript directory remain available. No external font or frontend framework is required; the Eye analytics bridge sends production requests only on production or with an explicit override. CSS and ES modules use content hashes.
 
 ### Verification
 
 ```sh
 python3 -m unittest discover -s scripts -p 'test_*.py'
-node --test tests/catalog.test.mjs
+node --test tests/catalog.test.mjs scripts/test_analytics.cjs
 python3 scripts/build.py
 ```
 
