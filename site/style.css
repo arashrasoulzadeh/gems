@@ -1487,3 +1487,17 @@ dialog {max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:aut
 @media(prefers-reduced-motion:reduce) {
   .featured-grid.is-slideshow .featured-card {animation:none}
 }
+
+/* Keep logical borders and narrow-screen controls consistent in RTL locales. */
+@media(max-width:760px) {
+  .metrics>div+div {border-left:0}
+  .metrics>div:nth-child(even) {border-inline-start:1px solid var(--line)}
+  html[dir="rtl"] .metrics>div+div {border-right:0}
+  html[dir="rtl"] .metrics>div:nth-child(even) {border-inline-start:1px solid var(--line)}
+  .filterbar > .select2-container {grid-column:1}
+  .filterbar > .view {grid-column:2}
+}
+@media(max-width:520px) {
+  .filterbar > .select2-container {width:100%!important}
+  .grid:not(.list) .card {content-visibility:visible}
+}
