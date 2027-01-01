@@ -5,8 +5,11 @@ from email.utils import format_datetime
 import gzip
 import hashlib
 import json
+import os
+import re
 from pathlib import Path
 import shutil
+import subprocess
 from xml.etree import ElementTree as ET
 
 from render import (
@@ -21,6 +24,34 @@ from i18n import (LANGUAGES, font_preload, hreflang, language_menu, locale_prefi
 HOME_HTML_BUDGET = 85_000
 HOME_GZIP_BUDGET = 20_000
 BROWSE_GZIP_BUDGET = 100_000
+
+
+def source_revision():
+    """Identify the exact checked-out source used for this artifact."""
+    try:
+        revision = subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True,
+            stderr=subprocess.DEVNULL,
+        ).strip()
+    except (OSError, subprocess.CalledProcessError):
+        revision = os.environ.get("GITHUB_SHA", "")
+    return revision if re.fullmatch(r"[a-f0-9]{40}", revision) else ""
+
+
+def revision_link(revision):
+    if not revision:
+        return ""
+    return (
+        f'<a class="build-revision" dir="ltr" title="{revision}" '
+        f'href="https://github.com/arashrasoulzadeh/gems/commit/{revision}">'
+        f'Commit <code>{revision[:8]}</code></a>'
+    )
+
+
+def finalize_page(html, analytics, revision):
+    return html.replace("<!-- REVISION -->", revision_link(revision)).replace(
+        'analytics.js"', f'{analytics}"'
+    )
 
 
 def fingerprint(directory, filename, content):
@@ -114,7 +145,7 @@ def browse_index(root, games, lang="en"):
     return "data/" + name, size
 
 
-def build_home(root, template, data, games, app, css, browse, analytics, lang="en", optimized=None):
+def build_home(root, template, data, games, app, css, browse, analytics, lang="en", optimized=None, revision=""):
     first = games[:PAGE_SIZE]
     featured = select_featured(games)
     optimized = optimized or {}
@@ -156,6 +187,7 @@ def build_home(root, template, data, games, app, css, browse, analytics, lang="e
     for key, value in values.items():
         text = text.replace("<!-- " + key + " -->", value)
     text = text.replace('"app.js"', '"' + prefix + app + '"').replace('"style.css"', '"' + prefix + css + '"').replace('"analytics.js"', '"' + prefix + analytics + '"')
+    text = text.replace("<!-- REVISION -->", revision_link(revision))
     content = text.encode()
     compressed = len(gzip.compress(content))
     if len(content) > HOME_HTML_BUDGET or compressed > HOME_GZIP_BUDGET:
@@ -289,6 +321,7 @@ def build(source, output, optimize_media=False):
     template = (output / "index.html").read_text()
     video_file = output / "data/video-picks.json"
     groups = json.loads(video_file.read_text()) if video_file.exists() else []
+    revision = source_revision()
     app, css, controls, analytics = build_assets(output)
     optimized = optimize_featured(output, games) if optimize_media else {}
     locale_sizes = {}
@@ -299,19 +332,19 @@ def build(source, output, optimize_media=False):
         for game in games:
             destination = language_root / path(game)
             destination.mkdir(parents=True, exist_ok=True)
-            (destination / "index.html").write_text(detail_page(game, css, lang, controls), encoding="utf-8")
+            (destination / "index.html").write_text(finalize_page(detail_page(game, css, lang, controls), analytics, revision), encoding="utf-8")
             markdown = game_markdown(game, lang)
             (destination / "index.md").write_text(markdown, encoding="utf-8")
             markdowns.append(markdown)
         (language_root / "catalog.md").write_text("# GEMS — " + tr("All AI games", lang) + "\n\n" + "\n---\n\n".join(markdowns), encoding="utf-8")
         showcase = language_root / "showcase"
         showcase.mkdir(parents=True, exist_ok=True)
-        (showcase / "index.html").write_text(showcase_page(groups, games, css, lang, controls), encoding="utf-8")
+        (showcase / "index.html").write_text(finalize_page(showcase_page(groups, games, css, lang, controls), analytics, revision), encoding="utf-8")
         (showcase / "index.md").write_text(showcase_markdown(groups, lang), encoding="utf-8")
         directory = language_root / "all"
         directory.mkdir(parents=True, exist_ok=True)
-        (directory / "index.html").write_text(directory_page(games, css, lang, controls), encoding="utf-8")
-        raw, zipped = build_home(output, template, data, games, app, css, browse, analytics, lang, optimized)
+        (directory / "index.html").write_text(finalize_page(directory_page(games, css, lang, controls), analytics, revision), encoding="utf-8")
+        raw, zipped = build_home(output, template, data, games, app, css, browse, analytics, lang, optimized, revision)
         locale_sizes[lang] = {"html": raw, "gzip": zipped, "browse_gzip": browse_size}
     # Localization source files are not needed at runtime.
     for filename in ("locales.json", "descriptions.json"):
