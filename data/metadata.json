@@ -1,7 +1,7 @@
 {
   "repos": {
     "makerjackie/yarn-planet": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/makerjackie/yarn-planet",
         "stars": 29,
@@ -9,11 +9,11 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-01T04:03:19Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "starknightt/wave-ride": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/StarKnightt/wave-ride",
         "stars": 23,
@@ -21,22 +21,22 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-31T17:44:15Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "kerem-turhan/drive-to-2077": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/kerem-turhan/drive-to-2077",
-        "stars": 3,
+        "stars": 4,
         "forks": 3,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-23T16:20:53Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "kerem-turhan/fall-up": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/kerem-turhan/fall-up",
         "stars": 2,
@@ -44,11 +44,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-24T11:02:19Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "spawnite/arcade": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/spawnite/arcade",
         "stars": 41,
@@ -56,34 +56,34 @@
         "language": "TypeScript",
         "license": "MIT-0",
         "githubUpdatedAt": "2026-12-27T06:33:50Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "bedriyan/medkit-app": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/bedriyan/medkit-app",
         "stars": 340,
         "forks": 71,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-04-26T00:40:41Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "billpwchan/sakura-fantasy": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/billpwchan/sakura-fantasy",
-        "stars": 177,
+        "stars": 178,
         "forks": 19,
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-26T08:47:53Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "shellishack/infinite-pokemon": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/Shellishack/infinite-pokemon",
         "stars": 146,
@@ -91,69 +91,69 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-20T19:53:46Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "jbang2004/long-wind": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/jbang2004/long-wind",
         "stars": 137,
         "forks": 54,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-29T07:21:09Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "billpwchan/neon-zenith": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/billpwchan/neon-zenith",
-        "stars": 92,
+        "stars": 94,
         "forks": 13,
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-26T09:31:32Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "oneplus7profan-jpg/tokyo-subway-simulator": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/oneplus7profan-jpg/tokyo-subway-simulator",
-        "stars": 52,
+        "stars": 53,
         "forks": 6,
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-19T12:16:52Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "andyhuo520/grandma-gta": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/andyhuo520/grandma-gta",
-        "stars": 27,
+        "stars": 28,
         "forks": 14,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-10-09T03:47:41Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "bridge-mind/apex-formula": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/bridge-mind/apex-formula",
-        "stars": 15,
+        "stars": 16,
         "forks": 16,
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-02T17:33:40Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "starknightt/mountain-king": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/StarKnightt/mountain-king",
         "stars": 10,
@@ -161,44 +161,44 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-31T17:44:40Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "markets/star-crusade": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/markets/star-crusade",
         "stars": 9,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2025-08-30T13:07:31Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "arnie016/flight-simulator-fable5": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/Arnie016/flight-simulator-fable5",
         "stars": 8,
         "forks": 2,
         "language": "HTML",
         "githubUpdatedAt": "2026-10-01T00:01:48Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "kekel87/pokemon-tactics": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/kekel87/pokemon-tactics",
         "stars": 8,
         "forks": 0,
         "language": "TypeScript",
-        "githubUpdatedAt": "2026-12-31T21:31:35Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "githubUpdatedAt": "2027-01-02T09:10:02Z",
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "starknightt/coast-run": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/StarKnightt/coast-run",
         "stars": 6,
@@ -206,23 +206,23 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-31T17:45:21Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "mehmetraif/osd-os": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/mehmetraif/OSD-OS",
         "stars": 6,
         "forks": 0,
         "language": "C++",
         "license": "GPL-3.0",
-        "githubUpdatedAt": "2027-01-01T06:11:20Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "githubUpdatedAt": "2027-01-01T16:14:20Z",
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "starknightt/sky-whale": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/StarKnightt/sky-whale",
         "stars": 6,
@@ -230,11 +230,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-31T17:45:27Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "ammosu/aurelia-isle-of-light": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/ammosu/aurelia-isle-of-light",
         "stars": 5,
@@ -242,11 +242,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-13T15:02:45Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "alexdevmotion/grand-theft-austerity-open-world": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/alexdevmotion/grand-theft-austerity-open-world",
         "stars": 5,
@@ -254,11 +254,11 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-05T12:28:52Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "datoway/theterminal": {
-      "checkedAt": "2027-01-01T08:39:12Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/Datoway/TheTerminal",
         "stars": 4,
@@ -266,11 +266,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-10-29T08:49:41Z",
-        "statsUpdatedAt": "2027-01-01T08:39:12Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "danteboiz420/tire-money": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/DanteboIz420/tire-money",
         "stars": 4,
@@ -278,11 +278,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-22T16:59:52Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "alexdevmotion/grand-theft-austerity": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/alexdevmotion/grand-theft-austerity",
         "stars": 4,
@@ -290,22 +290,22 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-08-01T13:47:51Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "denisbondare/haldane-4": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/denisbondare/haldane-4",
         "stars": 3,
         "forks": 1,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-05-16T20:52:02Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "starknightt/nine-lives-home": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/StarKnightt/nine-lives-home",
         "stars": 3,
@@ -313,22 +313,22 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-31T17:46:05Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "msveshnikov/gem-swap": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/msveshnikov/gem-swap",
         "stars": 2,
         "forks": 0,
         "language": "GDScript",
         "githubUpdatedAt": "2026-12-17T18:36:57Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "mkorpela/kipina": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/mkorpela/kipina",
         "stars": 2,
@@ -336,11 +336,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-31T07:31:00Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "w84death/turn-and-burn": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/w84death/turn-and-burn",
         "stars": 1,
@@ -348,22 +348,22 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2023-06-11T11:16:59Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "ethan071104/project-origin": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/ETHAN071104/PROJECT-ORIGIN",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-18T10:27:15Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "hermes2507/which-chess-legend": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/hermes2507/which-chess-legend",
         "stars": 0,
@@ -371,66 +371,66 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-03T19:30:59Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "shioa2006-game/one_prompt_worlds": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/shioa2006-game/ONE_PROMPT_WORLDS",
         "stars": 3,
         "forks": 3,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-29T01:02:11Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "jerryliu369/43gg": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/JerryLiu369/43gg",
         "stars": 2,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-31T12:40:52Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "ololo-dev/apex-lap-fable-5-2": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/ololo-dev/apex-lap-fable-5-2",
         "stars": 2,
         "forks": 2,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-16T07:22:39Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "miaai-lab/claude-fable-5.2-html-files": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
         "stars": 154,
         "forks": 34,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-09T22:38:33Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "jamestsetsekas/oneshot-arcade": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/JamesTsetsekas/oneshot-arcade",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-23T02:32:02Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "jason-c-dev/backroad-rally": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/jason-c-dev/backroad-rally",
         "stars": 2,
@@ -438,66 +438,66 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-10-18T14:30:22Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "lazyluigi/baroviastra": {
-      "checkedAt": "2027-01-01T08:39:13Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/LazyLuigi/BaroviAstra",
         "stars": 15,
         "forks": 2,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-12T17:21:23Z",
-        "statsUpdatedAt": "2027-01-01T08:39:13Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "zhgarylu/everyday-game": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/zhgarylu/everyday-game",
         "stars": 8,
         "forks": 4,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-01T06:43:43Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "green-workshop/black-door": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/green-workshop/black-door",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-10T12:47:18Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "flxrnc/black-ice": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/flxrnc/black-ice",
         "stars": 1,
         "forks": 1,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-21T23:27:27Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "jjguai166/black-tide-planet": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/jjguai166/black-tide-planet",
         "stars": 0,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-16T18:38:45Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "hiraeth010/blackwater": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/Hiraeth010/blackwater",
         "stars": 17,
@@ -505,22 +505,22 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-04T19:26:36Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "petyok/blameless": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/petruhonk/blameless",
         "stars": 4,
         "forks": 2,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-22T12:40:59Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "abg5f/boom-brigade": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/abg5f/boom-brigade",
         "stars": 0,
@@ -528,33 +528,33 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-10-01T13:43:13Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "jakozaur/sf_bay_area_transit_fable_5_2_game": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game",
         "stars": 1,
         "forks": 1,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-11-11T16:28:13Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "alesha-pro/bench-portal": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/alesha-pro/bench-portal",
         "stars": 37,
         "forks": 13,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-27T11:49:15Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "openvglab/awesome-opus5.5-frontend-showcases": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases",
         "stars": 21,
@@ -562,11 +562,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-24T13:16:58Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "arjunreddy91100/bumblebee-echo-garden": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/arjunreddy91100/bumblebee-echo-garden",
         "stars": 1,
@@ -574,11 +574,11 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-03T19:54:20Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "tanuu5/bunbetsu-beat": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/bunbetsu-beat",
         "stars": 0,
@@ -586,155 +586,155 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-01T15:26:12Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "gavilanbe/ceba": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/gavilanbe/ceba",
         "stars": 0,
         "forks": 2,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-15T10:54:25Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "mythfinity/carmageddon-neon-4-extra": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/Mythfinity/carmageddon-neon-4-extra",
         "stars": 0,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-20T16:31:29Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "nipale-ai/opus-5-5-overnight-builds": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/Nipale-ai/opus-5-5-overnight-builds",
         "stars": 10,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-29T17:52:17Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "kevintngo/cinderwatch": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/kevintngo/cinderwatch",
-        "stars": 634,
-        "forks": 147,
+        "stars": 635,
+        "forks": 149,
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-24T15:20:31Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "tanuu5/clawd-7-8": {
-      "checkedAt": "2027-01-01T08:39:14Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/clawd-7-8",
         "stars": 1,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-01T15:26:20Z",
-        "statsUpdatedAt": "2027-01-01T08:39:14Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "gradedprompts/cogspire": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:03Z",
       "value": {
         "repoUrl": "https://github.com/gradedprompts/cogspire",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-27T11:37:40Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "mythfinity/crash-quota-fable": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/Mythfinity/crash-quota-fable",
         "stars": 1,
         "forks": 1,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-20T22:04:28Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "riba2534/claude-opus-5-5-demo": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/riba2534/claude-opus-5-5-demo",
-        "stars": 1502,
+        "stars": 1501,
         "forks": 205,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-12T03:54:23Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:03Z"
       }
     },
     "sorrycc/fable-arcade": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/sorrycc/fable-arcade",
         "stars": 19,
         "forks": 4,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-04T07:48:37Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "inonono66/tarkov-customs": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/INONONO66/tarkov-customs",
         "stars": 1,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-02T01:12:39Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "s77ffy/daedalus": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/S77FFY/daedalus",
         "stars": 3,
         "forks": 2,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-10T16:08:27Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "ogrodmichal/advent-of-slop-12-philosophers-fighting": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-13T09:38:56Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "kylebuildsai/driftwing": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/KyleBuildsAI/driftwing",
         "stars": 1,
         "forks": 2,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-26T22:39:33Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "leehongji/last-light-arcade": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/LeeHongji/last-light-arcade",
         "stars": 2,
@@ -742,11 +742,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-21T10:47:32Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "tanuu5/dystopia-meshi": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/dystopia-meshi",
         "stars": 0,
@@ -754,26 +754,26 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:40:09Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "furkiozknn/ebru": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {}
     },
     "futsalife24-bot/echo-play": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/futsalife24-bot/echo-play",
         "stars": 0,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-24T13:49:04Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "cryptopiy/claude-fable-5.1-ai-games": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games",
         "stars": 1,
@@ -781,11 +781,11 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-18T20:20:19Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "mike007jd/eightfront-3d": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/mike007jd/eightfront-3d",
         "stars": 2,
@@ -793,22 +793,22 @@
         "language": "JavaScript",
         "license": "Apache-2.0",
         "githubUpdatedAt": "2026-09-16T03:24:37Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "jerryliu369/noita-benchmark": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/JerryLiu369/noita-benchmark",
         "stars": 1,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-10-30T09:10:05Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "ai-gamez-r-funz/escape-the-fable": {
-      "checkedAt": "2027-01-01T08:39:15Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/ai-gamez-r-funz/escape-the-fable",
         "stars": 1,
@@ -816,55 +816,55 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-16T17:18:55Z",
-        "statsUpdatedAt": "2027-01-01T08:39:15Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "ogrodmichal/advent-of-slop-09-feline-havoc": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-09T12:38:11Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "nablaone/advent-of-slop-09-feline-havoc": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/nablaone/advent-of-slop-09-feline-havoc",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-09T09:37:51Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "jakozaur/advent-of-slop-09-feline-havoc": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/jakozaur/advent-of-slop-09-feline-havoc",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-09T10:42:59Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "starknightt/storm-run": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/StarKnightt/storm-run",
         "stars": 27,
         "forks": 6,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-31T17:44:06Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "vasu-devs/fishslop_opus5.5": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/vasu-devs/FishSlop_Opus5.5",
         "stars": 5,
@@ -872,11 +872,11 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-22T07:02:21Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "tanuu5/fossil-horihori": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/fossil-horihori",
         "stars": 0,
@@ -884,44 +884,44 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:53:38Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "onehundredapps/amar.io": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:04Z",
       "value": {
         "repoUrl": "https://github.com/onehundredapps/amar.io",
         "stars": 1,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-27T10:33:44Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:04Z"
       }
     },
     "gkapusta/advent-of-slop-08-learning-languages": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/gkapusta/advent-of-slop-08-learning-languages",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-08T08:02:30Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "clockendbader/fable-builds": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/clockendbader/fable-builds",
         "stars": 0,
         "forks": 2,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-14T13:37:33Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "petergpt/gogh-strike": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/petergpt/gogh-strike",
         "stars": 17,
@@ -929,33 +929,33 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-05T00:18:01Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanmaykallakuri/gta-sf": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/TanmayKallakuri/gta-sf",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-10-26T05:02:34Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "miaai-lab/claude-opus-5.5-100-html-files": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files",
         "stars": 109,
         "forks": 44,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-22T23:03:41Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "ethanplusai/zombies": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/ethanplusai/zombies",
         "stars": 22,
@@ -963,11 +963,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-13T18:09:50Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanuu5/hakobi-algorithm": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/hakobi-algorithm",
         "stars": 0,
@@ -975,45 +975,45 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:54:50Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tetriss22/harbor-gp": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/Tetriss22/harbor-gp",
         "stars": 0,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-12T18:14:18Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "shubhu121/hitdude": {
-      "checkedAt": "2027-01-01T08:39:16Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/shubhu121/hitdude",
         "stars": 7,
         "forks": 3,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-11T04:29:24Z",
-        "statsUpdatedAt": "2027-01-01T08:39:16Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "rehan-remade/hollow-crown": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/rehan-remade/hollow-crown",
-        "stars": 29,
-        "forks": 4,
+        "stars": 30,
+        "forks": 5,
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-26T06:50:52Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanuu5/ice-morimori": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/ice-morimori",
         "stars": 0,
@@ -1021,22 +1021,22 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:59:09Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "ohylli/indys-adventure-3d": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/ohylli/indys-adventure-3d",
         "stars": 0,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-20T12:31:36Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanuu5/ink-arcade": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/ink-arcade",
         "stars": 2,
@@ -1044,33 +1044,33 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-01T15:26:36Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "juliusbrussee/jazz-jackrabbit-remastered": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/JuliusBrussee/jazz-jackrabbit-remastered",
         "stars": 8,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-23T06:20:38Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "gamesbyai/jiggle-kings": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/gamesbyai/jiggle-kings",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-10-11T18:16:53Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanuu5/kaiju-dokan": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/kaiju-dokan",
         "stars": 1,
@@ -1078,33 +1078,33 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:39:37Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "miaai-lab/gpt-6-astra-100-html-files": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files",
         "stars": 23,
         "forks": 6,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-05T09:08:37Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "burakerdemci/kagit-kart": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/BurakErdemci/kagit-kart",
         "stars": 27,
         "forks": 11,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-26T14:48:45Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanuu5/lantern-night": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/lantern-night",
         "stars": 0,
@@ -1112,22 +1112,22 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-01T15:26:40Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "loktar00/lanternfall": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/loktar00/lanternfall",
         "stars": 18,
         "forks": 9,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-11T06:43:51Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tanuu5/last-courier": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/last-courier",
         "stars": 0,
@@ -1135,77 +1135,77 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-01T17:04:28Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "gordensun/last-firewall": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:05Z",
       "value": {
         "repoUrl": "https://github.com/GordenSun/last-firewall",
         "stars": 2,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-09-23T15:38:47Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:05Z"
       }
     },
     "tomlee2013/last-train-0317": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/tomlee2013/last-train-0317",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-15T12:59:19Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "kevintngo/lumenwake": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/kevintngo/lumenwake",
         "stars": 6,
         "forks": 5,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-11-27T01:53:57Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "threapchills/magiccarpetwizard": {
-      "checkedAt": "2027-01-01T08:39:17Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/threapchills/MagicCarpetWizard",
         "stars": 7,
         "forks": 3,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-09-11T11:04:04Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "gavilanbe/makinamon-pulso": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/gavilanbe/makinamon-pulso",
         "stars": 1,
         "forks": 1,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-15T11:30:41Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "loco306/martian-shooter": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/loco306/martian-shooter",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-06T08:21:43Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "albertoit-23/meridian-line": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/AlbertoIT-23/meridian-line",
         "stars": 0,
@@ -1213,34 +1213,34 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-24T16:58:11Z",
-        "statsUpdatedAt": "2027-01-01T08:39:17Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "mikenevermiss/midnight-grid": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/mikenevermiss/midnight-grid",
         "stars": 2,
-        "forks": 3,
+        "forks": 2,
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-19T08:36:53Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "promptengineer48/claude-opus-5.5-games": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/PromptEngineer48/claude-opus-5.5-games",
         "stars": 6,
         "forks": 3,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-24T04:54:03Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "yhy-coding/fable-works": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/YHY-coding/fable-works",
         "stars": 0,
@@ -1248,56 +1248,56 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-04T05:46:12Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "skibitsky/normal-service": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/skibitsky/normal-service",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-12T11:56:04Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "tanuu5/nova-lancer": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/nova-lancer",
-        "stars": 12,
+        "stars": 13,
         "forks": 9,
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-01T15:25:59Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "gkapusta/advent-of-slop-09-feline-havoc": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/gkapusta/advent-of-slop-09-feline-havoc",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-09T10:46:38Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "rezait00/port-solana": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/RezAIT00/port-solana",
         "stars": 6,
         "forks": 3,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-13T12:45:56Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "tanuu5/out-of-the-box": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/out-of-the-box",
         "stars": 0,
@@ -1305,33 +1305,33 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:39:45Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "vcahlik/palmera-bay": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/vcahlik/palmera-bay",
         "stars": 0,
         "forks": 1,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-09-23T20:10:34Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "shaunprice/soccer-3d": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/ShaunPrice/soccer-3d",
         "stars": 5,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-10T23:44:19Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "tanuu5/ponpoko-kart": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/ponpoko-kart",
         "stars": 3,
@@ -1339,33 +1339,33 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:39:03Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "stared/advent-of-slop-08-learning-languages": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/stared/advent-of-slop-08-learning-languages",
         "stars": 0,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-09T16:09:01Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "lazyluigi/rubcraft": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/LazyLuigi/Rubcraft",
         "stars": 7,
         "forks": 2,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-14T05:33:43Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "bhoult/phone-games": {
-      "checkedAt": "2027-01-01T08:39:18Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/bhoult/phone-games",
         "stars": 1,
@@ -1373,22 +1373,22 @@
         "language": "Rust",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-14T21:35:38Z",
-        "statsUpdatedAt": "2027-01-01T08:39:18Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "mythfinity/saltline-brawl-fable": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:06Z",
       "value": {
         "repoUrl": "https://github.com/Mythfinity/saltline-brawl-fable",
         "stars": 1,
         "forks": 1,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-20T17:19:54Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "chojondocho/single-html-game-bench": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/chojondocho/single-html-game-bench",
         "stars": 11,
@@ -1396,55 +1396,55 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-15T21:04:36Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "thestringtheories/santa-game": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/thestringtheories/Santa-Game",
         "stars": 1,
         "forks": 3,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-11-18T01:32:51Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:06Z"
       }
     },
     "malgorzatapiotrowska-art/advent-of-slop-08-learning-languages": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/malgorzatapiotrowska-art/advent-of-slop-08-learning-languages",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-08T10:08:20Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "bkotrys/advent-of-slop-09-feline-havoc": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/bkotrys/advent-of-slop-09-feline-havoc",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-09T13:55:53Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "dquanbui/shutterpine": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/DQuanBui/shutterpine",
         "stars": 2,
         "forks": 1,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-14T01:31:58Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "tanuu5/signal-dilemma": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/signal-dilemma",
         "stars": 0,
@@ -1452,11 +1452,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:53:18Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "atharva-729/claude-makes-games": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/atharva-729/claude-makes-games",
         "stars": 0,
@@ -1464,121 +1464,121 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-23T09:27:07Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "millzach/skybreak": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/millZach/skybreak",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-13T00:57:23Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "joji228/skyglide": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/Joji228/SkyGlide",
         "stars": 2,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-12T13:39:11Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "kjlkurt/waterslide-game-opus-5.5": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/KJLKurt/waterslide-game-opus-5.5",
         "stars": 2,
         "forks": 1,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-09-25T00:29:13Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "opivankristovi/claude_code_games": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/opivankristovi/Claude_Code_Games",
         "stars": 2,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-29T00:42:16Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "kostikoneuro/astra-6-2-solo": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/KostiKoNeuro/astra-6-2-solo",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-21T09:36:28Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "kjlkurt/waterslide-game-astra": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/KJLKurt/waterslide-game-astra",
         "stars": 3,
         "forks": 2,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-09-23T02:21:37Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "aibengineering/sprout-quest": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/aibengineering/sprout-quest",
         "stars": 6,
         "forks": 1,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-11-04T01:58:28Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "raishaldhawan23/sql-boss-battle-game-": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/raishaldhawan23/SQL-Boss-Battle-Game-",
         "stars": 0,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-09-03T00:21:12Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "rezait00/agent-demos": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/RezAIT00/agent-demos",
-        "stars": 1036,
-        "forks": 136,
+        "stars": 1044,
+        "forks": 138,
         "language": "HTML",
-        "githubUpdatedAt": "2026-12-31T18:35:19Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "githubUpdatedAt": "2027-01-02T00:33:55Z",
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "kevintngo/starglade-astra": {
-      "checkedAt": "2027-01-01T08:39:19Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/kevintngo/starglade-astra",
         "stars": 166,
         "forks": 68,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-12-15T17:28:39Z",
-        "statsUpdatedAt": "2027-01-01T08:39:19Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "wquguru/fable52-fps-repro": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/wquguru/fable52-fps-repro",
         "stars": 144,
@@ -1586,11 +1586,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-11T07:22:50Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "josh-english-2k18/webgl-games": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/josh-english-2k18/webgl-games",
         "stars": 6,
@@ -1598,11 +1598,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-11T23:43:45Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "tanuu5/tanuki-rush": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:07Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/tanuki-rush",
         "stars": 0,
@@ -1610,11 +1610,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-17T01:39:58Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:07Z"
       }
     },
     "nim442/cdmx-eagle": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/nim442/cdmx-eagle",
         "stars": 131,
@@ -1622,33 +1622,33 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-26T07:09:25Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "wimmboo2/terrabrowser": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/Wimmboo2/Terrabrowser",
         "stars": 1,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-09-23T18:41:35Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "miaai-lab/gpt-6.2-astra-100-html-files": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files",
         "stars": 2,
         "forks": 0,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-18T12:38:56Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "themizeguy/fable-5.2-potatobench": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/TheMizeGuy/fable-5.2-potatobench",
         "stars": 2,
@@ -1656,101 +1656,101 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-15T23:33:09Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "sashatchersunov6-rgb/lisenok-game": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/sashatchersunov6-rgb/lisenok-game",
         "stars": 1,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-16T18:52:32Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "lucasmarquesshiva/the-free-game": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/LucasMarquesShiva/the-free-game",
-        "stars": 36,
+        "stars": 37,
         "forks": 8,
         "language": "GDScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-19T16:33:49Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "vheissu/hit-and-run-web": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/Vheissu/hit-and-run-web",
         "stars": 178,
         "forks": 34,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-09-10T03:44:05Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "loktar00/llm-test-pages": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/loktar00/llm-test-pages",
         "stars": 9,
         "forks": 2,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-22T00:09:51Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "dgreenheck/tidewater": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/dgreenheck/tidewater",
-        "stars": 1593,
+        "stars": 1595,
         "forks": 358,
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-25T04:02:40Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "jakozaur/advent-of-slop-10-musical-instrument": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/jakozaur/advent-of-slop-10-musical-instrument",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-12-10T13:48:43Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "alexkli/toon-prix": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/alexkli/toon-prix",
         "stars": 0,
         "forks": 0,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-14T09:00:28Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "kevintngo/dungeon-game": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/kevintngo/dungeon-game",
         "stars": 3,
         "forks": 3,
         "language": "HTML",
         "githubUpdatedAt": "2026-11-23T22:50:41Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "basemazab/tuktuk": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/basemazab/tuktuk",
         "stars": 1,
@@ -1758,69 +1758,69 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-12T04:57:45Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "bridge-mind/turbo-kart-rally": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/bridge-mind/turbo-kart-rally",
-        "stars": 63,
+        "stars": 65,
         "forks": 26,
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-22T17:36:30Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "bridge-mind/turbo-kart-rush": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/bridge-mind/turbo-kart-rush",
-        "stars": 49,
+        "stars": 50,
         "forks": 18,
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-09-01T21:18:39Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "tetriss22/unwritten": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/Tetriss22/unwritten",
         "stars": 1,
         "forks": 3,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-27T13:34:39Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "kevintngo/voidlight": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/kevintngo/voidlight",
         "stars": 9,
         "forks": 7,
         "language": "JavaScript",
         "githubUpdatedAt": "2026-11-26T15:48:07Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "mike007jd/voxel-musou": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/mike007jd/voxel-musou",
-        "stars": 188,
+        "stars": 190,
         "forks": 62,
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-10-18T14:27:08Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "tanuu5/water-game": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/tanuu5/water-game",
         "stars": 0,
@@ -1828,11 +1828,11 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-01T15:27:13Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "mrybok/slopsweeper": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/mrybok/SlopSweeper",
         "stars": 0,
@@ -1840,11 +1840,11 @@
         "language": "TypeScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-22T11:06:24Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "stekhub/webrtc-games": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/stekhub/webrtc-games",
         "stars": 1,
@@ -1852,11 +1852,11 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-22T21:37:35Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "justaboringname/youyuan": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/Justaboringname/youyuan",
         "stars": 0,
@@ -1864,22 +1864,22 @@
         "language": "HTML",
         "license": "MIT",
         "githubUpdatedAt": "2026-12-12T11:37:01Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "ishtian-revee/zig-zag-dash": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/ishtian-revee/zig-zag-dash",
         "stars": 0,
         "forks": 0,
         "language": "TypeScript",
         "githubUpdatedAt": "2026-09-26T16:06:37Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "modelbehavioryt/claude-ai-kart-racer": {
-      "checkedAt": "2027-01-01T08:39:21Z",
+      "checkedAt": "2027-01-02T10:30:09Z",
       "value": {
         "repoUrl": "https://github.com/ModelBehaviorYT/claude-ai-kart-racer",
         "stars": 1,
@@ -1887,29 +1887,29 @@
         "language": "JavaScript",
         "license": "MIT",
         "githubUpdatedAt": "2026-11-22T22:36:55Z",
-        "statsUpdatedAt": "2027-01-01T08:39:21Z"
+        "statsUpdatedAt": "2027-01-02T10:30:09Z"
       }
     },
     "souranyp-stack/midnight-mouse": {
-      "checkedAt": "2027-01-01T08:39:11Z",
+      "checkedAt": "2027-01-02T10:30:01Z",
       "value": {
         "repoUrl": "https://github.com/souranyp-stack/midnight-mouse",
         "stars": 0,
         "forks": 1,
         "language": "HTML",
         "githubUpdatedAt": "2026-12-27T16:50:21Z",
-        "statsUpdatedAt": "2027-01-01T08:39:11Z"
+        "statsUpdatedAt": "2027-01-02T10:30:01Z"
       }
     },
     "diegocp01/experiments_and_benchmarks": {
-      "checkedAt": "2027-01-01T08:39:20Z",
+      "checkedAt": "2027-01-02T10:30:08Z",
       "value": {
         "repoUrl": "https://github.com/diegocp01/experiments_and_benchmarks",
         "stars": 44,
         "forks": 16,
         "language": "HTML",
-        "githubUpdatedAt": "2026-12-31T15:57:39Z",
-        "statsUpdatedAt": "2027-01-01T08:39:20Z"
+        "githubUpdatedAt": "2027-01-01T18:14:53Z",
+        "statsUpdatedAt": "2027-01-02T10:30:08Z"
       }
     },
     "arthurbcanfild/no-flat-ground-bot": {
@@ -1924,7 +1924,7 @@
       }
     },
     "agorokh/scenariocraft": {
-      "checkedAt": "2027-01-01T11:14:03Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/agorokh/scenariocraft",
         "stars": 3,
@@ -1932,11 +1932,11 @@
         "language": "Java",
         "license": "MIT",
         "githubUpdatedAt": "2026-07-24T07:31:33Z",
-        "statsUpdatedAt": "2027-01-01T11:14:03Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     },
     "ravonus/crucible.exe": {
-      "checkedAt": "2027-01-01T11:14:03Z",
+      "checkedAt": "2027-01-02T10:30:02Z",
       "value": {
         "repoUrl": "https://github.com/Ravonus/crucible.exe",
         "stars": 2,
@@ -1944,7 +1944,7 @@
         "language": "C",
         "license": "MIT",
         "githubUpdatedAt": "2026-10-06T04:43:08Z",
-        "statsUpdatedAt": "2027-01-01T11:14:03Z"
+        "statsUpdatedAt": "2027-01-02T10:30:02Z"
       }
     }
   },
